@@ -1,0 +1,42 @@
+3:"$Sreact.fragment"
+4:"/help-center-preview/_next/static/chunks/0ur1gf9pj4r1b.js"
+5:I[339756,["$4"],"default"]
+6:I[837457,["$4"],"default"]
+b:"/help-center-preview/_next/static/chunks/171nwnj7htutt.js"
+c:"/help-center-preview/_next/static/chunks/3meb8zgnq8y74.js"
+d:"/help-center-preview/_next/static/chunks/451l902n5kg7v.js"
+e:"/help-center-preview/_next/static/chunks/19jft-erf1li3.js"
+f:"/help-center-preview/_next/static/chunks/400d6h-qn42m2.js"
+10:"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js"
+11:I[784436,["$4","$b","$c","$d","$e","$f","$10"],"DocsPage"]
+12:I[936010,["$4","$b","$c","$d","$e","$f","$10"],"PageFooter"]
+13:I[189047,["$4","$b","$c","$d","$e","$f","$10"],"ArticlePath"]
+14:I[784436,["$4","$b","$c","$d","$e","$f","$10"],"DocsTitle"]
+15:I[784436,["$4","$b","$c","$d","$e","$f","$10"],"DocsDescription"]
+16:I[784436,["$4","$b","$c","$d","$e","$f","$10"],"DocsBody"]
+17:I[794131,["$4","$b","$c","$d","$e","$f","$10"],"ZoomImage"]
+18:I[775459,["$4","$b","$c","$d","$e","$f","$10"],"TocRail"]
+1d:"ViewportBoundary"
+1e:I[897367,["$4"],"$1d"]
+1f:"MetadataBoundary"
+20:I[897367,["$4"],"$1f"]
+21:"$Sreact.suspense"
+22:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+19:T458,[data-rmiz]{display:block;position:relative}[data-rmiz-ghost]{pointer-events:none;position:absolute}[data-rmiz-btn-zoom],[data-rmiz-btn-unzoom]{display:none}[data-rmiz-content=found] img{cursor:zoom-in}[data-rmiz-modal][open]{background-color:#0000;width:100dvw;max-width:none;height:100dvh;max-height:none;margin:0;padding:0;position:fixed;overflow:hidden}[data-rmiz-modal]:focus-visible{outline:none}[data-rmiz-modal-overlay]{transition:background-color .3s;position:absolute;inset:0}[data-rmiz-modal-overlay=visible]{background-color:var(--color-fd-background)}[data-rmiz-modal-overlay=hidden]{background-color:#0000}[data-rmiz-modal-content]{width:100%;height:100%;position:relative}[data-rmiz-modal]::backdrop{display:none}[data-rmiz-modal-img]{cursor:zoom-out;image-rendering:high-quality;transform-origin:0 0;transition:transform .3s;position:absolute}@media (prefers-reduced-motion:reduce){[data-rmiz-modal-overlay],[data-rmiz-modal-img]{transition-duration:.01ms!important}}::view-transition-old(fd-lightbox){object-fit:cover;height:100%}::view-transition-new(fd-lightbox){object-fit:cover;height:100%}
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L11",null,{"toc":[],"tableOfContentPopover":{"trigger":{"aria-label":"On this page","className":"kb-toc-trigger"}},"breadcrumb":{"enabled":false},"tableOfContent":{"style":"normal","single":true},"slots":{"footer":"$12"},"children":[["$","$L13",null,{"lang":"en","crumbs":[{"href":"/en","title":"All collections"},{"href":"/en/settings","title":"Settings"},{"title":"How to enable notifications"}],"markdownUrl":"/help-center-preview/llms.mdx/en/settings/how-to-enable-notifications.md","pageUrl":"https://zeneduhq.github.io/help-center-preview/en/settings/how-to-enable-notifications","label":"Breadcrumbs"}],["$","$L14",null,{"className":"kb-display","children":"How to enable notifications"}],["$","$L15",null,{"className":"mb-2","children":"About new events on the platform"}],["$","$L16",null,{"children":[["$","p",null,{"children":["Open ",["$","strong",null,{"children":"Settings → Account → Notifications"}]," and turn on the events you want to hear about."]}],"\n",["$","p",null,{"children":["$","$L17",null,{"alt":"Event switches on the Notifications screen","src":{"src":"/help-center-preview/_next/static/media/2ac8775a4a489bffd3f62ea.2de-c9u2hzv3s.jpg","width":1920,"height":1080,"blurWidth":8,"blurHeight":5,"blurDataURL":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAAQABAAD/wAARCAAFAAgDAREAAhEBAxEB/9sAQwAKBwcIBwYKCAgICwoKCw4YEA4NDQ4dFRYRGCMfJSQiHyIhJis3LyYpNCkhIjBBMTQ5Oz4+PiUuRElDPEg3PT47/9sAQwEKCwsODQ4cEBAcOygiKDs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDyN+ZKYH//2Q=="}}]}],"\n",["$","p",null,{"children":"Zenedu sends those notifications to you in Telegram."}],"\n",["$","p",null,{"children":["$","$L17",null,{"alt":"","src":{"src":"/help-center-preview/_next/static/media/d7cd2d90f2c400d391b0e27.1abvuu0ctivpb.png","width":1492,"height":516,"blurWidth":8,"blurHeight":3,"blurDataURL":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAADCAIAAAAhqtkfAAAAQ0lEQVR42k2K2wnAIBAEr41cxBBNVETFZwv2X5Kn+CEMy8IMoAzEtfaWHoUj6AD742MKU2kWYgsCvtpf27jOeORcxQF/pQpq6O1fZAAAAABJRU5ErkJggg=="}}]}]]}],["$","$L18",null,{}]]}],[["$","style","0",{"precedence":"next","href":"/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css","children":"$19"}],"$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$9"}}]]
+2:[["children",{"s":{"n":"slug","t":"oc","k":"settings/how-to-enable-notifications","s":[]},"h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":["fonts","llms-full.txt","llms.mdx","llms.txt","og","search-index.json"]},"h":393216,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"How to enable notifications"}],["$","meta","1",{"name":"description","content":"About new events on the platform"}],["$","link","2",{"rel":"manifest","href":"/help-center-preview/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","link","4",{"rel":"alternate","type":"text/markdown","href":"https://zeneduhq.github.io/help-center-preview/llms.mdx/en/settings/how-to-enable-notifications.md"}],["$","meta","5",{"property":"og:title","content":"How to enable notifications"}],["$","meta","6",{"property":"og:description","content":"About new events on the platform"}],["$","meta","7",{"property":"og:locale","content":"en_US"}],["$","meta","8",{"property":"og:image","content":"https://zeneduhq.github.io/help-center-preview/og/en/settings/how-to-enable-notifications.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"How to enable notifications"}],["$","meta","12",{"property":"og:type","content":"article"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"How to enable notifications"}],["$","meta","15",{"name":"twitter:description","content":"About new events on the platform"}],["$","meta","16",{"name":"twitter:image","content":"https://zeneduhq.github.io/help-center-preview/og/en/settings/how-to-enable-notifications.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"How to enable notifications"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/help-center-preview/favicon.svg","type":"image/svg+xml"}],["$","link","21",{"rel":"icon","href":"/help-center-preview/favicon.ico","sizes":"48x48"}],["$","link","22",{"rel":"apple-touch-icon","href":"/help-center-preview/favicon-180.png","sizes":"180x180","type":"image/png"}],["$","$L22","23",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@23","v":null,"s":"$9"}},"u":"$@24","b":"OvostzdO5U2CxGi0afrcv"}
+25:I[897367,["$4"],"OutletBoundary"]
+1a:["$","script","script-0",{"src":"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js","async":true}]
+1b:["$","$L25",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+24:true
+9:300
+26:null
+9:C
+7:"$undefined"
+23:"$undefined"
+1c:"$undefined"

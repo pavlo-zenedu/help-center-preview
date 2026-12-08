@@ -1,0 +1,443 @@
+# База знаний Zenedu
+
+- О Zenedu
+  - [О Zenedu](/help-center-preview/llms.mdx/ru/zenedu-overview.md)
+  - [Возможности Zenedu](/help-center-preview/llms.mdx/ru/zenedu-overview/zenedu-features.md)
+  - [Тарифы и оплата Zenedu](/help-center-preview/llms.mdx/ru/zenedu-overview/zenedu-plans-and-pricing.md)
+  - [Преимущества видеоплеера Telegram](/help-center-preview/llms.mdx/ru/zenedu-overview/advantages-of-the-telegram-video-player.md)
+  - [Как переехать на Zenedu с другой платформы](/help-center-preview/llms.mdx/ru/zenedu-overview/how-to-move-to-zenedu-from-another-platform.md)
+  - [Как стать партнёром Zenedu](/help-center-preview/llms.mdx/ru/zenedu-overview/how-to-become-a-zenedu-partner.md)
+- Начало работы
+  - [Начало работы](/help-center-preview/llms.mdx/ru/get-started.md): Выберите маршрут запуска курса или платного канала.
+  - [Как начать работу в Zenedu](/help-center-preview/llms.mdx/ru/get-started/get-started-with-zenedu.md): Подключите бота, создайте продукт и проверьте, как подписчик получает первый урок.
+  - [Что такое воронка в Zenedu](/help-center-preview/llms.mdx/ru/get-started/what-is-a-funnel-in-zenedu.md)
+  - [Как создать свой диджитал-продукт](/help-center-preview/llms.mdx/ru/get-started/how-to-create-your-digital-product.md)
+  - [Как запустить платное комьюнити или Telegram-канал](/help-center-preview/llms.mdx/ru/get-started/how-to-start-a-paid-community-or-telegram-channel.md)
+- Боты
+  - [Боты](/help-center-preview/llms.mdx/ru/bots.md)
+  - [Как создать и добавить бота в Zenedu](/help-center-preview/llms.mdx/ru/bots/how-to-create-and-add-a-bot-in-zenedu.md): За минуту без технических навыков
+  - [Как изменить информацию о боте](/help-center-preview/llms.mdx/ru/bots/how-to-change-bot-information.md)
+  - [Как запретить подписку на бота](/help-center-preview/llms.mdx/ru/bots/how-to-ban-a-bot-from-subscribing.md)
+  - [Как настроить политику и условия пользования бота](/help-center-preview/llms.mdx/ru/bots/how-to-set-up-the-policy-and-terms-and-conditions.md)
+  - [Бот привязан к другому сервису](/help-center-preview/llms.mdx/ru/bots/bot-connected-to-another-service.md): Zenedu останавливает бота, если вебхук Telegram указывает не на Zenedu.
+- Приложение
+  - [Приложение](/help-center-preview/llms.mdx/ru/mini-app.md)
+  - [Приложение: что это и как настроить](/help-center-preview/llms.mdx/ru/mini-app/mini-app-what-it-is-and-how-to-set-it-up.md)
+  - [Как разместить приложение на домашнем экране](/help-center-preview/llms.mdx/ru/mini-app/how-to-add-mini-app-to-the-home-screen.md)
+- Цифровые продукты
+  - [Цифровые продукты](/help-center-preview/llms.mdx/ru/digital-products.md)
+  - Шаги
+    - [Шаги](/help-center-preview/llms.mdx/ru/digital-products/steps.md)
+    - [Как работать с шагами](/help-center-preview/llms.mdx/ru/digital-products/steps/how-to-work-with-steps.md)
+    - [Шаг не приходит подписчику: что проверить](/help-center-preview/llms.mdx/ru/digital-products/steps/step-not-arriving.md): Проверьте предпросмотр, статус бота и продукта, условие отправки и вложения.
+    - [Почему пропала кнопка «Возобновить»](/help-center-preview/llms.mdx/ru/digital-products/steps/resume-button-missing.md): Кнопка есть, только если самый дальний полученный шаг по порядку в продукте — не последний активный.
+    - [Как добавить и редактировать шаг](/help-center-preview/llms.mdx/ru/digital-products/steps/how-to-add-and-edit-a-step.md)
+    - [Как добавить вложения в шаг](/help-center-preview/llms.mdx/ru/digital-products/steps/how-to-add-attachments-to-a-step.md)
+    - [Как добавить кнопки в шаг](/help-center-preview/llms.mdx/ru/digital-products/steps/how-to-add-buttons-to-a-step.md)
+    - [Как добавить тег через кнопку](/help-center-preview/llms.mdx/ru/digital-products/steps/adding-tags-through-buttons.md)
+    - [Как настроить время отправки шага](/help-center-preview/llms.mdx/ru/digital-products/steps/how-to-set-the-step-send-time.md)
+    - [Как отправить шаг вручную](/help-center-preview/llms.mdx/ru/digital-products/steps/how-to-send-a-step-manually.md)
+    - [Как скрыть вложение под спойлер](/help-center-preview/llms.mdx/ru/digital-products/steps/how-to-hide-an-attachment-under-a-spoiler.md)
+    - [Как включить автоудаление шагов](/help-center-preview/llms.mdx/ru/digital-products/steps/how-to-turn-on-auto-delete-steps.md)
+  - Уроки
+    - [Уроки](/help-center-preview/llms.mdx/ru/digital-products/lessons.md)
+    - [Как добавить видео в урок](/help-center-preview/llms.mdx/ru/digital-products/lessons/how-to-add-a-video-to-a-lesson.md)
+  - Задания
+    - [Задания](/help-center-preview/llms.mdx/ru/digital-products/assignments.md)
+    - [Как работать с заданиями](/help-center-preview/llms.mdx/ru/digital-products/assignments/how-to-work-with-assignments.md)
+    - [Как добавить задание](/help-center-preview/llms.mdx/ru/digital-products/assignments/how-to-add-an-assignment.md)
+  - Опросы и тесты
+    - [Опросы и тесты](/help-center-preview/llms.mdx/ru/digital-products/quiz-and-survey.md)
+    - [Как создать тест](/help-center-preview/llms.mdx/ru/digital-products/quiz-and-survey/how-to-create-quiz.md)
+    - [Как создать опрос](/help-center-preview/llms.mdx/ru/digital-products/quiz-and-survey/how-to-create-survey.md)
+    - [Как создать вопрос](/help-center-preview/llms.mdx/ru/digital-products/quiz-and-survey/how-to-create-question.md)
+  - Настройки
+    - [Настройки](/help-center-preview/llms.mdx/ru/digital-products/settings.md)
+    - [Как защитить контент](/help-center-preview/llms.mdx/ru/digital-products/settings/how-to-protect-content.md)
+    - [Как ограничить время доступа к продукту](/help-center-preview/llms.mdx/ru/digital-products/settings/how-to-limit-the-time-of-access-to-the-product.md)
+    - [Как поделиться шаблоном продукта или воронки](/help-center-preview/llms.mdx/ru/digital-products/settings/how-to-share-a-product-or-funnel-template.md)
+  - [Какой тип продукта выбрать: приложение или бот](/help-center-preview/llms.mdx/ru/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot.md)
+  - [Как создать продукт «В кабинете»](/help-center-preview/llms.mdx/ru/digital-products/how-to-create-an-in-the-portal-product.md)
+  - [Как оформлять продукт «В боте»](/help-center-preview/llms.mdx/ru/digital-products/how-to-design-an-in-the-bot-product.md)
+  - [Как создать меню для продукта «В боте»](/help-center-preview/llms.mdx/ru/digital-products/how-to-create-a-bot-menu-for-an-in-the-bot-product.md)
+  - [Как посмотреть статистику подписчиков в продукте](/help-center-preview/llms.mdx/ru/digital-products/how-to-view-subscriber-statistics-in-a-product.md)
+  - [Как добавить модули](/help-center-preview/llms.mdx/ru/digital-products/how-to-add-modules.md)
+- Каналы и группы
+  - [Каналы и группы](/help-center-preview/llms.mdx/ru/chanels-groups.md)
+  - [Как добавить группу или канал в Zenedu](/help-center-preview/llms.mdx/ru/chanels-groups/how-to-add-a-channel-or-group-in-zenedu.md)
+  - [Как ограничить время доступа к каналам и группам](/help-center-preview/llms.mdx/ru/chanels-groups/access-time-to-groups-and-channels.md)
+  - [Как настроить приглашение в группу или канал](/help-center-preview/llms.mdx/ru/chanels-groups/how-to-set-up-an-invite-message-to-a-group-or-channel.md)
+- Воронки
+  - [Воронки](/help-center-preview/llms.mdx/ru/funnels.md)
+  - [Как работать с воронками](/help-center-preview/llms.mdx/ru/funnels/how-to-work-with-funnels.md)
+  - [Как собирать контакты подписчиков](/help-center-preview/llms.mdx/ru/funnels/how-to-collect-contacts-of-subscribers.md)
+  - [Как работать с лендингами для воронок](/help-center-preview/llms.mdx/ru/funnels/funnel-lendings.md)
+- Рассылки
+  - [Рассылки](/help-center-preview/llms.mdx/ru/broadcasts.md)
+  - [Как создать рассылку](/help-center-preview/llms.mdx/ru/broadcasts/how-to-create-a-broadcast.md)
+- Партнёрка
+  - [Партнёрка](/help-center-preview/llms.mdx/ru/affiliates.md)
+  - [Как запустить партнёрку](/help-center-preview/llms.mdx/ru/affiliates/how-to-launch-an-affiliates.md)
+- Автоматизации
+  - [Автоматизации](/help-center-preview/llms.mdx/ru/automations.md)
+  - [Как настроить автоматизацию](/help-center-preview/llms.mdx/ru/automations/how-to-set-up-automations.md)
+  - [Как настроить условие для автоматизации](/help-center-preview/llms.mdx/ru/automations/how-to-set-up-a-condition-for-automation.md)
+- Продажи
+  - [Продажи](/help-center-preview/llms.mdx/ru/sales.md)
+  - Магазин
+    - [Магазин](/help-center-preview/llms.mdx/ru/sales/store.md)
+    - [Магазин: что это и как настроить](/help-center-preview/llms.mdx/ru/sales/store/store-what-it-is-and-how-to-set-it-up.md)
+  - Тарифы
+    - [Тарифы](/help-center-preview/llms.mdx/ru/sales/offers.md)
+    - [Как работать с тарифами](/help-center-preview/llms.mdx/ru/sales/offers/how-to-work-with-offers.md)
+    - [Как настроить автодожим оплат](/help-center-preview/llms.mdx/ru/sales/offers/how-to-set-up-payment-recovery.md)
+    - [Как работать с лендингами](/help-center-preview/llms.mdx/ru/sales/offers/how-to-work-with-landings.md)
+    - [Как настроить ограниченный доступ к тарифу](/help-center-preview/llms.mdx/ru/sales/offers/restrictions-on-access-to-the-offer.md)
+    - [Как использовать ссылки для добавления](/help-center-preview/llms.mdx/ru/sales/offers/access-links.md)
+    - [Как работать с тарифами по подписке](/help-center-preview/llms.mdx/ru/sales/offers/how-to-work-with-subscription-plans.md)
+    - [Повторные списания по подписке](/help-center-preview/llms.mdx/ru/sales/offers/subscription-retry-schedule.md): Как Zenedu выбирает дни повторных попыток после неуспешного планового списания.
+  - Заказы
+    - [Заказы](/help-center-preview/llms.mdx/ru/sales/orders.md)
+    - [Как работать с заказами](/help-center-preview/llms.mdx/ru/sales/orders/how-to-work-with-payments.md)
+    - [Как сделать допродажу к основному продукту](/help-center-preview/llms.mdx/ru/sales/orders/how-to-create-an-upsell-for-your-main-product.md)
+    - [Покупатель оплатил, но не получил доступ](/help-center-preview/llms.mdx/ru/sales/orders/paid-no-access.md): Найдите заказ и проверьте, какой доступ получил подписчик.
+    - [Повторная покупка и доступ ученика](/help-center-preview/llms.mdx/ru/sales/orders/repeat-purchase-and-access.md): Новая оплата продлевает доступ и не запускает завершённый продукт с начала.
+  - Способы оплаты
+    - [Способы оплаты](/help-center-preview/llms.mdx/ru/sales/payment-method.md)
+    - [Как подключить WayForPay](/help-center-preview/llms.mdx/ru/sales/payment-method/how-to-connect-wayforpay.md)
+    - [Как подключить Stripe](/help-center-preview/llms.mdx/ru/sales/payment-method/how-to-connect-stripe.md)
+    - [Как подключить PayPal](/help-center-preview/llms.mdx/ru/sales/payment-method/how-to-connect-paypal.md)
+    - [Как подключить plata by mono](/help-center-preview/llms.mdx/ru/sales/payment-method/how-to-connect-plata-by-mono.md)
+    - [Как подключить Mollie](/help-center-preview/llms.mdx/ru/sales/payment-method/how-to-connect-mollie.md)
+    - [Как добавить ручной способ оплаты](/help-center-preview/llms.mdx/ru/sales/payment-method/how-to-add-a-manual-payment-method.md)
+    - [Как подключить NOWPayments](/help-center-preview/llms.mdx/ru/sales/payment-method/how-to-connect-nowpayments.md)
+    - [Как подключить Whitepay](/help-center-preview/llms.mdx/ru/sales/payment-method/how-to-connect-whitepay.md)
+    - [Как подключить Telegram Stars](/help-center-preview/llms.mdx/ru/sales/payment-method/how-to-connect-telegram-stars.md)
+    - [Как подключить LiqPay](/help-center-preview/llms.mdx/ru/sales/payment-method/how-to-connect-liqpay.md)
+    - [Как выбрать способ оплаты и сделать первую продажу](/help-center-preview/llms.mdx/ru/sales/payment-method/article-16800448.md): Выберите способ оплаты и проверьте, что после покупки появился заказ и покупатель получил доступ.
+  - [Как принимать платежи через Zenedu](/help-center-preview/llms.mdx/ru/sales/how-to-accept-payments-in-zenedu.md): Автоматическим и ручным способом
+  - [Как использовать промокоды](/help-center-preview/llms.mdx/ru/sales/how-to-use-coupons.md)
+  - [Как использовать UTM-метки](/help-center-preview/llms.mdx/ru/sales/how-to-use-utm-tags.md)
+- Zenedu Web
+  - [Zenedu Web](/help-center-preview/llms.mdx/ru/zenedu-web.md)
+  - [Что такое Zenedu Web](/help-center-preview/llms.mdx/ru/zenedu-web/what-is-zenedu-web.md)
+- Аудитория
+  - [Аудитория](/help-center-preview/llms.mdx/ru/audience.md)
+  - [Как выглядит профиль подписчика](/help-center-preview/llms.mdx/ru/audience/how-the-profile-of-a-subscriber-looks-like.md)
+  - [Как экспортировать подписчиков](/help-center-preview/llms.mdx/ru/audience/how-to-export-subscribers-data.md)
+  - [Как выполнять массовые действия с подписчиками](/help-center-preview/llms.mdx/ru/audience/how-to-do-mass-actions-with-subscribers.md)
+- Чаты
+  - [Чаты](/help-center-preview/llms.mdx/ru/chats.md)
+  - [Как написать сообщение подписчику](/help-center-preview/llms.mdx/ru/chats/how-to-send-a-message-to-a-specific-subscriber.md)
+  - [Как отвечать на сообщения в Telegram](/help-center-preview/llms.mdx/ru/chats/how-to-reply-to-messages-from-subscribers-in-telegram.md)
+  - [Как удалить или отредактировать сообщение](/help-center-preview/llms.mdx/ru/chats/how-to-delete-or-edit-a-message-in-a-chat.md)
+- Интеграции
+  - [Интеграции](/help-center-preview/llms.mdx/ru/integrations.md)
+  - [Zenedu API и вебхуки](/help-center-preview/llms.mdx/ru/integrations/zenedu-api-webhooks.md)
+  - [Как интегрировать Zenedu с другими сервисами через Zapier](/help-center-preview/llms.mdx/ru/integrations/how-to-integrate-zenedu-with-zapier-apps.md)
+  - [Как подключить Google Analytics](/help-center-preview/llms.mdx/ru/integrations/how-to-connect-google-analytics-to-zenedu.md)
+  - [Как подключить Meta Pixel и САPI](/help-center-preview/llms.mdx/ru/integrations/how-to-connect-meta-pixel-and-capi.md)
+  - [Google Tag Manager](/help-center-preview/llms.mdx/ru/integrations/google-tag-manager.md)
+  - [Интеграция Google Sheets](/help-center-preview/llms.mdx/ru/integrations/google-sheets.md)
+  - [Zenedu MCP](/help-center-preview/llms.mdx/ru/integrations/zenedu-mcp.md)
+- Настройки
+  - [Настройки](/help-center-preview/llms.mdx/ru/settings.md)
+  - [Как включить уведомления](/help-center-preview/llms.mdx/ru/settings/how-to-enable-notifications.md)
+  - [Как добавить сотрудника](/help-center-preview/llms.mdx/ru/settings/how-to-add-an-employee.md)
+  - [Как включить автоответ в нерабочее время](/help-center-preview/llms.mdx/ru/settings/how-to-enable-away-message.md)
+
+# База знань Zenedu
+
+- Про Zenedu
+  - [Про Zenedu](/help-center-preview/llms.mdx/uk/zenedu-overview.md)
+  - [Можливості Zenedu](/help-center-preview/llms.mdx/uk/zenedu-overview/zenedu-features.md)
+  - [Тарифи та оплата Zenedu](/help-center-preview/llms.mdx/uk/zenedu-overview/zenedu-plans-and-pricing.md)
+  - [Переваги відеоплеєра Telegram](/help-center-preview/llms.mdx/uk/zenedu-overview/advantages-of-the-telegram-video-player.md)
+  - [Як переїхати на Zenedu з іншої платформи](/help-center-preview/llms.mdx/uk/zenedu-overview/how-to-move-to-zenedu-from-another-platform.md)
+  - [Як стати партнером Zenedu](/help-center-preview/llms.mdx/uk/zenedu-overview/how-to-become-a-zenedu-partner.md)
+- Початок роботи
+  - [Початок роботи](/help-center-preview/llms.mdx/uk/get-started.md): Виберіть, як запустити курс або платний канал.
+  - [Як розпочати роботу в Zenedu](/help-center-preview/llms.mdx/uk/get-started/get-started-with-zenedu.md): Підключіть бота, створіть продукт і перевірте, як підписник отримує перший урок.
+  - [Що таке воронка в Zenedu](/help-center-preview/llms.mdx/uk/get-started/what-is-a-funnel-in-zenedu.md)
+  - [Як створити свій діджитал-продукт](/help-center-preview/llms.mdx/uk/get-started/how-to-create-your-digital-product.md)
+  - [Як запустити платне ком'юніті або Telegram-канал](/help-center-preview/llms.mdx/uk/get-started/how-to-start-a-paid-community-or-telegram-channel.md)
+- Боти
+  - [Боти](/help-center-preview/llms.mdx/uk/bots.md)
+  - [Як створити та додати бота в Zenedu](/help-center-preview/llms.mdx/uk/bots/how-to-create-and-add-a-bot-in-zenedu.md): За хвилину без технічних навичок
+  - [Як змінити інформацію про бота](/help-center-preview/llms.mdx/uk/bots/how-to-change-bot-information.md)
+  - [Як заборонити підписуватись на бота](/help-center-preview/llms.mdx/uk/bots/how-to-ban-a-bot-from-subscribing.md)
+  - [Як налаштувати політику та умови використання бота](/help-center-preview/llms.mdx/uk/bots/how-to-set-up-the-policy-and-terms-and-conditions.md)
+  - [Бот прив’язаний до іншого сервісу](/help-center-preview/llms.mdx/uk/bots/bot-connected-to-another-service.md): Zenedu зупиняє бота, якщо вебхук Telegram вказує не на Zenedu.
+- Додаток
+  - [Додаток](/help-center-preview/llms.mdx/uk/mini-app.md)
+  - [Додаток: що це та як налаштувати](/help-center-preview/llms.mdx/uk/mini-app/mini-app-what-it-is-and-how-to-set-it-up.md)
+  - [Як розмістити додаток на домашньому екрані](/help-center-preview/llms.mdx/uk/mini-app/how-to-add-mini-app-to-the-home-screen.md)
+- Цифрові продукти
+  - [Цифрові продукти](/help-center-preview/llms.mdx/uk/digital-products.md)
+  - Кроки
+    - [Кроки](/help-center-preview/llms.mdx/uk/digital-products/steps.md)
+    - [Як працювати з кроками](/help-center-preview/llms.mdx/uk/digital-products/steps/how-to-work-with-steps.md)
+    - [Крок не приходить підписнику: що перевірити](/help-center-preview/llms.mdx/uk/digital-products/steps/step-not-arriving.md): Перевірте попередній перегляд, статус бота і продукту, умову надсилання та вкладення.
+    - [Чому зникла кнопка «Відновити»](/help-center-preview/llms.mdx/uk/digital-products/steps/resume-button-missing.md): Кнопка є, лише якщо найдальший отриманий крок за порядком у продукті — не останній активний.
+    - [Як додати та редагувати крок](/help-center-preview/llms.mdx/uk/digital-products/steps/how-to-add-and-edit-a-step.md)
+    - [Як додати вкладення до кроку](/help-center-preview/llms.mdx/uk/digital-products/steps/how-to-add-attachments-to-a-step.md)
+    - [Як додати кнопки до кроку](/help-center-preview/llms.mdx/uk/digital-products/steps/how-to-add-buttons-to-a-step.md)
+    - [Як додати тег через кнопки](/help-center-preview/llms.mdx/uk/digital-products/steps/adding-tags-through-buttons.md)
+    - [Як налаштувати час відправки кроку](/help-center-preview/llms.mdx/uk/digital-products/steps/how-to-set-the-step-send-time.md)
+    - [Як відправити крок вручну](/help-center-preview/llms.mdx/uk/digital-products/steps/how-to-send-a-step-manually.md)
+    - [Як приховати вкладення під спойлер](/help-center-preview/llms.mdx/uk/digital-products/steps/how-to-hide-an-attachment-under-a-spoiler.md)
+    - [Як увімкнути автовидалення кроків](/help-center-preview/llms.mdx/uk/digital-products/steps/how-to-turn-on-auto-delete-steps.md)
+  - Уроки
+    - [Уроки](/help-center-preview/llms.mdx/uk/digital-products/lessons.md)
+    - [Як додати відео до уроку](/help-center-preview/llms.mdx/uk/digital-products/lessons/how-to-add-a-video-to-a-lesson.md)
+  - Завдання
+    - [Завдання](/help-center-preview/llms.mdx/uk/digital-products/assignments.md)
+    - [Як працювати із завданнями](/help-center-preview/llms.mdx/uk/digital-products/assignments/how-to-work-with-assignments.md)
+    - [Як додати завдання](/help-center-preview/llms.mdx/uk/digital-products/assignments/how-to-add-an-assignment.md)
+  - Опитування та тести
+    - [Опитування та тести](/help-center-preview/llms.mdx/uk/digital-products/quiz-and-survey.md)
+    - [Як створити тест](/help-center-preview/llms.mdx/uk/digital-products/quiz-and-survey/how-to-create-quiz.md)
+    - [Як створити опитування](/help-center-preview/llms.mdx/uk/digital-products/quiz-and-survey/how-to-create-survey.md)
+    - [Як створити питання](/help-center-preview/llms.mdx/uk/digital-products/quiz-and-survey/how-to-create-question.md)
+  - Налаштування
+    - [Налаштування](/help-center-preview/llms.mdx/uk/digital-products/settings.md)
+    - [Як захистити контент](/help-center-preview/llms.mdx/uk/digital-products/settings/how-to-protect-content.md)
+    - [Як обмежити час доступу до продукту](/help-center-preview/llms.mdx/uk/digital-products/settings/how-to-limit-the-time-of-access-to-the-product.md)
+    - [Як поділитись шаблоном продукту чи воронки](/help-center-preview/llms.mdx/uk/digital-products/settings/how-to-share-a-product-or-funnel-template.md)
+  - [Який тип продукту обрати: У кабінеті чи у боті](/help-center-preview/llms.mdx/uk/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot.md)
+  - [Як створити продукт «У кабінеті»](/help-center-preview/llms.mdx/uk/digital-products/how-to-create-an-in-the-portal-product.md)
+  - [Як оформляти продукт «У боті»](/help-center-preview/llms.mdx/uk/digital-products/how-to-design-an-in-the-bot-product.md)
+  - [Як створити меню для продукту «У боті»](/help-center-preview/llms.mdx/uk/digital-products/how-to-create-a-bot-menu-for-an-in-the-bot-product.md)
+  - [Як переглянути статистику підписників у продукті](/help-center-preview/llms.mdx/uk/digital-products/how-to-view-subscriber-statistics-in-a-product.md)
+  - [Як додати модулі](/help-center-preview/llms.mdx/uk/digital-products/how-to-add-modules.md)
+- Канали і групи
+  - [Канали і групи](/help-center-preview/llms.mdx/uk/chanels-groups.md)
+  - [Як додати  групу чи канал в Zenedu](/help-center-preview/llms.mdx/uk/chanels-groups/how-to-add-a-channel-or-group-in-zenedu.md)
+  - [Як обмежити час доступу до груп та каналів](/help-center-preview/llms.mdx/uk/chanels-groups/access-time-to-groups-and-channels.md)
+  - [Як налаштувати запрошення у групу чи канал](/help-center-preview/llms.mdx/uk/chanels-groups/how-to-set-up-an-invite-message-to-a-group-or-channel.md)
+- Воронки
+  - [Воронки](/help-center-preview/llms.mdx/uk/funnels.md)
+  - [Як працювати з воронками](/help-center-preview/llms.mdx/uk/funnels/how-to-work-with-funnels.md)
+  - [Як збирати контакти підписників](/help-center-preview/llms.mdx/uk/funnels/how-to-collect-contacts-of-subscribers.md)
+  - [Лендінги для воронок](/help-center-preview/llms.mdx/uk/funnels/funnel-lendings.md)
+- Розсилки
+  - [Розсилки](/help-center-preview/llms.mdx/uk/broadcasts.md)
+  - [Як створити розсилку](/help-center-preview/llms.mdx/uk/broadcasts/how-to-create-a-broadcast.md)
+- Партнерка
+  - [Партнерка](/help-center-preview/llms.mdx/uk/affiliates.md)
+  - [Як запустити партнерку](/help-center-preview/llms.mdx/uk/affiliates/how-to-launch-an-affiliates.md)
+- Автоматизації
+  - [Автоматизації](/help-center-preview/llms.mdx/uk/automations.md)
+  - [Як налаштувати автоматизацію](/help-center-preview/llms.mdx/uk/automations/how-to-set-up-automations.md)
+  - [Як налаштувати умову для автоматизації](/help-center-preview/llms.mdx/uk/automations/how-to-set-up-a-condition-for-automation.md)
+- Продажі
+  - [Продажі](/help-center-preview/llms.mdx/uk/sales.md)
+  - Магазин
+    - [Магазин](/help-center-preview/llms.mdx/uk/sales/store.md)
+    - [Магазин: що це і як налаштувати](/help-center-preview/llms.mdx/uk/sales/store/store-what-it-is-and-how-to-set-it-up.md)
+  - Тарифи
+    - [Тарифи](/help-center-preview/llms.mdx/uk/sales/offers.md)
+    - [Як працювати з тарифами](/help-center-preview/llms.mdx/uk/sales/offers/how-to-work-with-offers.md)
+    - [Як налаштувати автодожим оплат](/help-center-preview/llms.mdx/uk/sales/offers/how-to-set-up-payment-recovery.md)
+    - [Як працювати з лендінгами](/help-center-preview/llms.mdx/uk/sales/offers/how-to-work-with-landings.md)
+    - [Як налаштувати обмежений доступ до тарифу](/help-center-preview/llms.mdx/uk/sales/offers/restrictions-on-access-to-the-offer.md)
+    - [Як працювати з посиланнями для додавання](/help-center-preview/llms.mdx/uk/sales/offers/access-links.md)
+    - [Як працювати з тарифами за підпискою](/help-center-preview/llms.mdx/uk/sales/offers/how-to-work-with-subscription-plans.md)
+    - [Повторні списання за підпискою](/help-center-preview/llms.mdx/uk/sales/offers/subscription-retry-schedule.md): Як Zenedu обирає дні повторних спроб після невдалого планового списання.
+  - Замовлення
+    - [Замовлення](/help-center-preview/llms.mdx/uk/sales/orders.md)
+    - [Як працювати із замовленнями](/help-center-preview/llms.mdx/uk/sales/orders/how-to-work-with-payments.md)
+    - [Як зробити допродаж до основного продукту](/help-center-preview/llms.mdx/uk/sales/orders/how-to-create-an-upsell-for-your-main-product.md)
+    - [Покупець оплатив, але не отримав доступу](/help-center-preview/llms.mdx/uk/sales/orders/paid-no-access.md): Знайдіть замовлення та перевірте, до чого підписник отримав доступ.
+    - [Повторна покупка і доступ учня](/help-center-preview/llms.mdx/uk/sales/orders/repeat-purchase-and-access.md): Нова оплата подовжує доступ і не запускає завершений продукт спочатку.
+  - Способи оплати
+    - [Способи оплати](/help-center-preview/llms.mdx/uk/sales/payment-method.md)
+    - [Як підключити WayForPay](/help-center-preview/llms.mdx/uk/sales/payment-method/how-to-connect-wayforpay.md)
+    - [Як підключити Stripe](/help-center-preview/llms.mdx/uk/sales/payment-method/how-to-connect-stripe.md)
+    - [Як підключити PayPal](/help-center-preview/llms.mdx/uk/sales/payment-method/how-to-connect-paypal.md)
+    - [Як підключити plata by mono](/help-center-preview/llms.mdx/uk/sales/payment-method/how-to-connect-plata-by-mono.md)
+    - [Як підключити Mollie](/help-center-preview/llms.mdx/uk/sales/payment-method/how-to-connect-mollie.md)
+    - [Як додати ручний спосіб оплати](/help-center-preview/llms.mdx/uk/sales/payment-method/how-to-add-a-manual-payment-method.md)
+    - [Як підключити NOWPaymants](/help-center-preview/llms.mdx/uk/sales/payment-method/how-to-connect-nowpayments.md)
+    - [Як підключити Whitepay](/help-center-preview/llms.mdx/uk/sales/payment-method/how-to-connect-whitepay.md)
+    - [Як підключити Telegram Stars](/help-center-preview/llms.mdx/uk/sales/payment-method/how-to-connect-telegram-stars.md)
+    - [Як підключити LiqPay](/help-center-preview/llms.mdx/uk/sales/payment-method/how-to-connect-liqpay.md)
+    - [Як обрати спосіб оплати та зробити першу продаж](/help-center-preview/llms.mdx/uk/sales/payment-method/article-16800448.md): Виберіть спосіб оплати й перевірте, чи після покупки з’явилося замовлення і чи покупець отримав доступ.
+  - [Як приймати платежі через Zenedu](/help-center-preview/llms.mdx/uk/sales/how-to-accept-payments-in-zenedu.md): Автоматичним чи ручним способом
+  - [Як використовувати промокод](/help-center-preview/llms.mdx/uk/sales/how-to-use-coupons.md)
+  - [Як використовувати UTM-мітки](/help-center-preview/llms.mdx/uk/sales/how-to-use-utm-tags.md)
+- Zenedu Web
+  - [Zenedu Web](/help-center-preview/llms.mdx/uk/zenedu-web.md)
+  - [Що таке Zenedu Web](/help-center-preview/llms.mdx/uk/zenedu-web/what-is-zenedu-web.md)
+- Аудиторія
+  - [Аудиторія](/help-center-preview/llms.mdx/uk/audience.md)
+  - [Як виглядає профіль підписника](/help-center-preview/llms.mdx/uk/audience/how-the-profile-of-a-subscriber-looks-like.md)
+  - [Як експортувати підписників](/help-center-preview/llms.mdx/uk/audience/how-to-export-subscribers-data.md)
+  - [Як виконувати масові дії з підписниками](/help-center-preview/llms.mdx/uk/audience/how-to-do-mass-actions-with-subscribers.md)
+- Чати
+  - [Чати](/help-center-preview/llms.mdx/uk/chats.md)
+  - [Як надіслати повідомлення підписнику](/help-center-preview/llms.mdx/uk/chats/how-to-send-a-message-to-a-specific-subscriber.md)
+  - [Як відповідати на повідомлення в Telegram](/help-center-preview/llms.mdx/uk/chats/how-to-reply-to-messages-from-subscribers-in-telegram.md)
+  - [Як видалити або редагувати повідомлення](/help-center-preview/llms.mdx/uk/chats/how-to-delete-or-edit-a-message-in-a-chat.md)
+- Інтеграції
+  - [Інтеграції](/help-center-preview/llms.mdx/uk/integrations.md)
+  - [Zenedu API та вебхуки](/help-center-preview/llms.mdx/uk/integrations/zenedu-api-webhooks.md)
+  - [Як інтегрувати Zenedu з іншими сервісами через Zapier](/help-center-preview/llms.mdx/uk/integrations/how-to-integrate-zenedu-with-zapier-apps.md)
+  - [Як підключити Google Analytics](/help-center-preview/llms.mdx/uk/integrations/how-to-connect-google-analytics-to-zenedu.md)
+  - [Як підключити Meta Pixel і САPI](/help-center-preview/llms.mdx/uk/integrations/how-to-connect-meta-pixel-and-capi.md)
+  - [Google Tag Manager](/help-center-preview/llms.mdx/uk/integrations/google-tag-manager.md)
+  - [Інтеграція Google Sheets](/help-center-preview/llms.mdx/uk/integrations/google-sheets.md)
+  - [Zenedu MCP](/help-center-preview/llms.mdx/uk/integrations/zenedu-mcp.md)
+- Налаштування
+  - [Налаштування](/help-center-preview/llms.mdx/uk/settings.md)
+  - [Як увімкнути сповіщення](/help-center-preview/llms.mdx/uk/settings/how-to-enable-notifications.md)
+  - [Як додати співробітника](/help-center-preview/llms.mdx/uk/settings/how-to-add-an-employee.md)
+  - [Як увімкнути автовідповідь у неробочий час](/help-center-preview/llms.mdx/uk/settings/how-to-enable-away-message.md)
+
+# Zenedu Help Center
+
+- Zenedu overview
+  - [Zenedu overview](/help-center-preview/llms.mdx/en/zenedu-overview.md)
+  - [Zenedu features](/help-center-preview/llms.mdx/en/zenedu-overview/zenedu-features.md)
+  - [Zenedu plans and pricing](/help-center-preview/llms.mdx/en/zenedu-overview/zenedu-plans-and-pricing.md)
+  - [Advantages of the Telegram video player](/help-center-preview/llms.mdx/en/zenedu-overview/advantages-of-the-telegram-video-player.md)
+  - [How to move to Zenedu from another platform](/help-center-preview/llms.mdx/en/zenedu-overview/how-to-move-to-zenedu-from-another-platform.md)
+  - [How to become a Zenedu partner](/help-center-preview/llms.mdx/en/zenedu-overview/how-to-become-a-zenedu-partner.md)
+- Get started
+  - [Get started](/help-center-preview/llms.mdx/en/get-started.md): Choose a guide to launch a course or paid channel.
+  - [Get started with Zenedu](/help-center-preview/llms.mdx/en/get-started/get-started-with-zenedu.md): Connect a bot, create a product, and check that a subscriber receives the first lesson.
+  - [What is a funnel in Zenedu](/help-center-preview/llms.mdx/en/get-started/what-is-a-funnel-in-zenedu.md)
+  - [How to create your digital product](/help-center-preview/llms.mdx/en/get-started/how-to-create-your-digital-product.md)
+  - [How to start a paid community or Telegram channel](/help-center-preview/llms.mdx/en/get-started/how-to-start-a-paid-community-or-telegram-channel.md)
+- Bots
+  - [Bots](/help-center-preview/llms.mdx/en/bots.md)
+  - [How to create and add a bot in Zenedu](/help-center-preview/llms.mdx/en/bots/how-to-create-and-add-a-bot-in-zenedu.md): In a minute without technical skills
+  - [How to change bot information](/help-center-preview/llms.mdx/en/bots/how-to-change-bot-information.md)
+  - [How to ban a bot from subscribing](/help-center-preview/llms.mdx/en/bots/how-to-ban-a-bot-from-subscribing.md)
+  - [How to set up the policy and terms and conditions](/help-center-preview/llms.mdx/en/bots/how-to-set-up-the-policy-and-terms-and-conditions.md)
+  - [The bot is connected to another service](/help-center-preview/llms.mdx/en/bots/bot-connected-to-another-service.md): Zenedu stops the bot when the Telegram webhook no longer points to Zenedu.
+- Mini App
+  - [Mini App](/help-center-preview/llms.mdx/en/mini-app.md)
+  - [Mini App: what it is and how to set it up](/help-center-preview/llms.mdx/en/mini-app/mini-app-what-it-is-and-how-to-set-it-up.md)
+  - [How to add Mini App to the home screen](/help-center-preview/llms.mdx/en/mini-app/how-to-add-mini-app-to-the-home-screen.md)
+- Digital products
+  - [Digital products](/help-center-preview/llms.mdx/en/digital-products.md)
+  - Steps
+    - [Steps](/help-center-preview/llms.mdx/en/digital-products/steps.md)
+    - [How to work with steps](/help-center-preview/llms.mdx/en/digital-products/steps/how-to-work-with-steps.md)
+    - [A step is not arriving: what to check](/help-center-preview/llms.mdx/en/digital-products/steps/step-not-arriving.md): Check the preview, the bot and product status, the send condition, and the attachments.
+    - [Why the Resume button disappeared](/help-center-preview/llms.mdx/en/digital-products/steps/resume-button-missing.md): The button is shown only when the furthest step a subscriber received, by order in the product, is not the last active step.
+    - [How to add and edit a step](/help-center-preview/llms.mdx/en/digital-products/steps/how-to-add-and-edit-a-step.md)
+    - [How to add attachments to a step](/help-center-preview/llms.mdx/en/digital-products/steps/how-to-add-attachments-to-a-step.md)
+    - [How to add buttons to a step](/help-center-preview/llms.mdx/en/digital-products/steps/how-to-add-buttons-to-a-step.md)
+    - [Adding tags through buttons](/help-center-preview/llms.mdx/en/digital-products/steps/adding-tags-through-buttons.md)
+    - [How to set the step send time](/help-center-preview/llms.mdx/en/digital-products/steps/how-to-set-the-step-send-time.md)
+    - [How to send a step manually](/help-center-preview/llms.mdx/en/digital-products/steps/how-to-send-a-step-manually.md)
+    - [How to hide an attachment under a spoiler](/help-center-preview/llms.mdx/en/digital-products/steps/how-to-hide-an-attachment-under-a-spoiler.md)
+    - [How to turn on auto-delete steps](/help-center-preview/llms.mdx/en/digital-products/steps/how-to-turn-on-auto-delete-steps.md)
+  - Lessons
+    - [Lessons](/help-center-preview/llms.mdx/en/digital-products/lessons.md)
+    - [How to add a video to a lesson](/help-center-preview/llms.mdx/en/digital-products/lessons/how-to-add-a-video-to-a-lesson.md)
+  - Assignments
+    - [Assignments](/help-center-preview/llms.mdx/en/digital-products/assignments.md)
+    - [How to work with assignments](/help-center-preview/llms.mdx/en/digital-products/assignments/how-to-work-with-assignments.md)
+    - [How to add an assignment](/help-center-preview/llms.mdx/en/digital-products/assignments/how-to-add-an-assignment.md)
+  - Quiz and survey
+    - [Quiz and survey](/help-center-preview/llms.mdx/en/digital-products/quiz-and-survey.md)
+    - [How to create quiz](/help-center-preview/llms.mdx/en/digital-products/quiz-and-survey/how-to-create-quiz.md)
+    - [How to create survey](/help-center-preview/llms.mdx/en/digital-products/quiz-and-survey/how-to-create-survey.md)
+    - [How to create question](/help-center-preview/llms.mdx/en/digital-products/quiz-and-survey/how-to-create-question.md)
+  - Settings
+    - [Settings](/help-center-preview/llms.mdx/en/digital-products/settings.md)
+    - [How to protect content](/help-center-preview/llms.mdx/en/digital-products/settings/how-to-protect-content.md)
+    - [How to limit the time of access to the product](/help-center-preview/llms.mdx/en/digital-products/settings/how-to-limit-the-time-of-access-to-the-product.md)
+    - [How to share a product or funnel template](/help-center-preview/llms.mdx/en/digital-products/settings/how-to-share-a-product-or-funnel-template.md)
+  - [Which product type to choose: In the portal or in the bot](/help-center-preview/llms.mdx/en/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot.md)
+  - [How to Create an "In the portal" product](/help-center-preview/llms.mdx/en/digital-products/how-to-create-an-in-the-portal-product.md)
+  - [How to design an «In the bot» product](/help-center-preview/llms.mdx/en/digital-products/how-to-design-an-in-the-bot-product.md)
+  - [How to create a bot menu for an «In the bot» product](/help-center-preview/llms.mdx/en/digital-products/how-to-create-a-bot-menu-for-an-in-the-bot-product.md)
+  - [How to view subscriber statistics in a product](/help-center-preview/llms.mdx/en/digital-products/how-to-view-subscriber-statistics-in-a-product.md)
+  - [How to add modules](/help-center-preview/llms.mdx/en/digital-products/how-to-add-modules.md): To combine multiple steps together.
+- Channels & groups
+  - [Channels & groups](/help-center-preview/llms.mdx/en/chanels-groups.md)
+  - [How to add a channel or group in Zenedu](/help-center-preview/llms.mdx/en/chanels-groups/how-to-add-a-channel-or-group-in-zenedu.md)
+  - [Access time to groups and channels](/help-center-preview/llms.mdx/en/chanels-groups/access-time-to-groups-and-channels.md)
+  - [How to set up an invite message to a group or channel](/help-center-preview/llms.mdx/en/chanels-groups/how-to-set-up-an-invite-message-to-a-group-or-channel.md)
+- Funnels
+  - [Funnels](/help-center-preview/llms.mdx/en/funnels.md)
+  - [How to work with funnels](/help-center-preview/llms.mdx/en/funnels/how-to-work-with-funnels.md)
+  - [How to collect contacts of subscribers](/help-center-preview/llms.mdx/en/funnels/how-to-collect-contacts-of-subscribers.md)
+  - [Funnel lendings](/help-center-preview/llms.mdx/en/funnels/funnel-lendings.md)
+- Broadcasts
+  - [Broadcasts](/help-center-preview/llms.mdx/en/broadcasts.md)
+  - [How to create a broadcast](/help-center-preview/llms.mdx/en/broadcasts/how-to-create-a-broadcast.md)
+- Affiliates
+  - [Affiliates](/help-center-preview/llms.mdx/en/affiliates.md)
+  - [How to launch an affiliates](/help-center-preview/llms.mdx/en/affiliates/how-to-launch-an-affiliates.md)
+- Automations
+  - [Automations](/help-center-preview/llms.mdx/en/automations.md)
+  - [How to set up automations](/help-center-preview/llms.mdx/en/automations/how-to-set-up-automations.md)
+  - [How to set up a condition for automation](/help-center-preview/llms.mdx/en/automations/how-to-set-up-a-condition-for-automation.md)
+- Sales
+  - [Sales](/help-center-preview/llms.mdx/en/sales.md)
+  - Store
+    - [Store](/help-center-preview/llms.mdx/en/sales/store.md): Your offers to sell
+    - [Store: what it is and how to set it up](/help-center-preview/llms.mdx/en/sales/store/store-what-it-is-and-how-to-set-it-up.md)
+  - Offers
+    - [Offers](/help-center-preview/llms.mdx/en/sales/offers.md)
+    - [How to work with offers](/help-center-preview/llms.mdx/en/sales/offers/how-to-work-with-offers.md)
+    - [How to set up payment recovery](/help-center-preview/llms.mdx/en/sales/offers/how-to-set-up-payment-recovery.md)
+    - [How to work with landings](/help-center-preview/llms.mdx/en/sales/offers/how-to-work-with-landings.md)
+    - [Restrictions on access to the offer](/help-center-preview/llms.mdx/en/sales/offers/restrictions-on-access-to-the-offer.md)
+    - [Access links](/help-center-preview/llms.mdx/en/sales/offers/access-links.md)
+    - [How to work with subscription plans](/help-center-preview/llms.mdx/en/sales/offers/how-to-work-with-subscription-plans.md): Create subscription plans, set up paid trials and payment recovery, and manage cancellations, subscription prices, and next payment dates.
+    - [Subscription payment retries](/help-center-preview/llms.mdx/en/sales/offers/subscription-retry-schedule.md): How Zenedu chooses the days of retry attempts after a scheduled subscription charge fails.
+  - Orders
+    - [Orders](/help-center-preview/llms.mdx/en/sales/orders.md)
+    - [How to work with orders](/help-center-preview/llms.mdx/en/sales/orders/how-to-work-with-payments.md)
+    - [How to create an upsell for your main product](/help-center-preview/llms.mdx/en/sales/orders/how-to-create-an-upsell-for-your-main-product.md)
+    - [A customer paid but cannot access their purchase](/help-center-preview/llms.mdx/en/sales/orders/paid-no-access.md): Find the order and check which product the customer can access.
+    - [A repeat purchase and the student’s access](/help-center-preview/llms.mdx/en/sales/orders/repeat-purchase-and-access.md): A new payment extends access and does not start a finished product over.
+  - Payment method
+    - [Payment method](/help-center-preview/llms.mdx/en/sales/payment-method.md)
+    - [How to choose a payment method and make your first sale](/help-center-preview/llms.mdx/en/sales/payment-method/article-16800448.md): Choose a payment method, then verify that the purchase creates an order and grants the customer access.
+    - [How to connect Wayforpay](/help-center-preview/llms.mdx/en/sales/payment-method/how-to-connect-wayforpay.md)
+    - [How to connect Stripe](/help-center-preview/llms.mdx/en/sales/payment-method/how-to-connect-stripe.md)
+    - [How to connect PayPal](/help-center-preview/llms.mdx/en/sales/payment-method/how-to-connect-paypal.md)
+    - [How to connect plata by mono](/help-center-preview/llms.mdx/en/sales/payment-method/how-to-connect-plata-by-mono.md)
+    - [How to connect Mollie](/help-center-preview/llms.mdx/en/sales/payment-method/how-to-connect-mollie.md)
+    - [How to add a manual payment method](/help-center-preview/llms.mdx/en/sales/payment-method/how-to-add-a-manual-payment-method.md)
+    - [How to connect NOWPayments](/help-center-preview/llms.mdx/en/sales/payment-method/how-to-connect-nowpayments.md)
+    - [How to connect Whitepay](/help-center-preview/llms.mdx/en/sales/payment-method/how-to-connect-whitepay.md)
+    - [How to connect Telegram Stars](/help-center-preview/llms.mdx/en/sales/payment-method/how-to-connect-telegram-stars.md)
+    - [How to connect LiqPay](/help-center-preview/llms.mdx/en/sales/payment-method/how-to-connect-liqpay.md)
+  - [How to accept payments in Zenedu](/help-center-preview/llms.mdx/en/sales/how-to-accept-payments-in-zenedu.md): Automatically or manually
+  - [How to use coupons](/help-center-preview/llms.mdx/en/sales/how-to-use-coupons.md)
+  - [How to use UTM-tags](/help-center-preview/llms.mdx/en/sales/how-to-use-utm-tags.md)
+- Zenedu Web
+  - [Zenedu Web](/help-center-preview/llms.mdx/en/zenedu-web.md)
+  - [What is Zenedu Web](/help-center-preview/llms.mdx/en/zenedu-web/what-is-zenedu-web.md)
+- Audience
+  - [Audience](/help-center-preview/llms.mdx/en/audience.md)
+  - [How the profile of a subscriber looks like](/help-center-preview/llms.mdx/en/audience/how-the-profile-of-a-subscriber-looks-like.md)
+  - [How to export subscribers' data](/help-center-preview/llms.mdx/en/audience/how-to-export-subscribers-data.md)
+  - [How to do mass actions with subscribers](/help-center-preview/llms.mdx/en/audience/how-to-do-mass-actions-with-subscribers.md)
+- Chats
+  - [Chats](/help-center-preview/llms.mdx/en/chats.md)
+  - [How to send a message to a specific subscriber](/help-center-preview/llms.mdx/en/chats/how-to-send-a-message-to-a-specific-subscriber.md)
+  - [How to reply to messages from subscribers in Telegram](/help-center-preview/llms.mdx/en/chats/how-to-reply-to-messages-from-subscribers-in-telegram.md)
+  - [How to delete or edit a message in a chat?](/help-center-preview/llms.mdx/en/chats/how-to-delete-or-edit-a-message-in-a-chat.md)
+- Integrations
+  - [Integrations](/help-center-preview/llms.mdx/en/integrations.md)
+  - [Zenedu API & Webhooks](/help-center-preview/llms.mdx/en/integrations/zenedu-api-webhooks.md): Connect Zenedu to other services using API and webhooks.
+  - [How to integrate Zenedu with Zapier apps](/help-center-preview/llms.mdx/en/integrations/how-to-integrate-zenedu-with-zapier-apps.md)
+  - [How to connect Google Analytics to Zenedu](/help-center-preview/llms.mdx/en/integrations/how-to-connect-google-analytics-to-zenedu.md)
+  - [How to connect Meta Pixel and CAPI](/help-center-preview/llms.mdx/en/integrations/how-to-connect-meta-pixel-and-capi.md)
+  - [Google Tag Manager](/help-center-preview/llms.mdx/en/integrations/google-tag-manager.md)
+  - [Google Sheets](/help-center-preview/llms.mdx/en/integrations/google-sheets.md)
+  - [Zenedu MCP](/help-center-preview/llms.mdx/en/integrations/zenedu-mcp.md)
+- Settings
+  - [Settings](/help-center-preview/llms.mdx/en/settings.md)
+  - [How to enable notifications](/help-center-preview/llms.mdx/en/settings/how-to-enable-notifications.md): About new events on the platform
+  - [How to add an employee](/help-center-preview/llms.mdx/en/settings/how-to-add-an-employee.md)
+  - [How to enable "Away message"](/help-center-preview/llms.mdx/en/settings/how-to-enable-away-message.md)

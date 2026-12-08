@@ -1,0 +1,8 @@
+:HL["/help-center-preview/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/help-center-preview/_next/static/media/76b70a1dbe058eb5-s.p.1y4-pdgsjb-pw.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/help-center-preview/assets/img/logo.svg","image"]
+:HL["/help-center-preview/assets/img/logo-white.svg","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"oc","k":"digital-products/steps","s":[]},"h":131136,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":["fonts","llms-full.txt","llms.mdx","llms.txt","og","search-index.json"]},"h":393216,"c":"$Q2"}]]
+0:{"b":"OvostzdO5U2CxGi0afrcv","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
