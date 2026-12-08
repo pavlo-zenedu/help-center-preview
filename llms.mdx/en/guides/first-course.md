@@ -13,9 +13,9 @@ For a trial run, use an [access link without payment](/en/sales/offers/access-li
 
 [Connect your bot](/en/bots/how-to-create-and-add-a-bot-in-zenedu/). Create a product [in the portal](/en/digital-products/how-to-create-an-in-the-portal-product/) or [in the bot](/en/get-started/how-to-create-your-digital-product/). For the portal, add a lesson that opens immediately. For the bot, add a step and set it to send when the student is added if it should arrive immediately.
 
-## Set up access and open the course [#set-up-access-and-open-the-course]
+## Set up your first sale [#set-up-your-first-sale]
 
-Add the product to a [buyer offer](/en/sales/offers/how-to-work-with-offers/) and check how long access lasts. To sell the course, [connect a payment method](/en/sales/how-to-accept-payments-in-zenedu/). [Activate the product](/en/get-started/get-started-with-zenedu/#h_1c6dde5305), publish the portal lesson or verify that the bot step is ready, then copy the student link.
+Add the product to a [buyer offer](/en/sales/offers/how-to-work-with-offers/) and check how long access lasts. To sell the course, [connect a payment method](/en/sales/how-to-accept-payments-in-zenedu/). [Activate the product](/en/get-started/get-started-with-zenedu/#h_1c6dde5305), publish the portal lesson or verify that the bot step is ready, then copy the student link. [First sale and buyer access](/en/sales/payment-method/article-16800448/).
 
 ## Test the buyer journey [#test-the-buyer-journey]
 

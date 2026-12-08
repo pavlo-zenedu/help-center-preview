@@ -4,11 +4,14 @@
   - [Сценарии](/help-center-preview/llms.mdx/ru/guides.md): Выберите задачу и пройдите путь от первого решения до проверки результата.
   - [Запустить и продать первый курс](/help-center-preview/llms.mdx/ru/guides/first-course.md): Подготовьте один урок и пройдите путь от ссылки до обучения с аккаунта покупателя.
   - [Запустить платный клуб или Telegram-канал](/help-center-preview/llms.mdx/ru/guides/paid-community.md): Настройте оплату клуба и проверьте вступление и окончание доступа.
+  - [Собрать контакты и предложить курс](/help-center-preview/llms.mdx/ru/guides/collect-contacts.md): Выдайте PDF после регистрации и остановите серию для тех, кто купил курс.
+  - [Запустить новый поток курса](/help-center-preview/llms.mdx/ru/guides/new-cohort.md): Задайте расписание для новичков и проверьте доступ и прогресс предыдущей группы.
+  - [Перенести проект на Zenedu](/help-center-preview/llms.mdx/ru/guides/move-to-zenedu.md): Разделите контент, аудиторию, доступ и платежи, затем проверьте переезд на небольшой группе.
   - [Выбрать формат курса](/help-center-preview/llms.mdx/ru/guides/choose-course-format.md): Сравните библиотеку уроков в кабинете и сообщения в Telegram.
 - Для учеников
   - [Для учеников](/help-center-preview/llms.mdx/ru/students.md): Вход, первый урок, доступ после оплаты и управление подпиской.
   - [Войти в курс](/help-center-preview/llms.mdx/ru/students/sign-in.md): Откройте ссылку школы с аккаунта Telegram, на который выдан доступ.
-  - [Открыть первый урок](/help-center-preview/llms.mdx/ru/students/open-first-lesson.md): Найдите урок в библиотеке курса или получите первый шаг в Telegram.
+  - [Открыть первый урок](/help-center-preview/llms.mdx/ru/students/open-first-lesson.md): Если ученик не видит урок, проверьте доступ, способ входа и дату старта.
   - [Получить доступ после оплаты](/help-center-preview/llms.mdx/ru/students/access-after-payment.md): Найдите приглашение, проверьте Telegram-аккаунт и сообщите автору, если курс не открылся.
   - [Отменить подписку на курс или клуб](/help-center-preview/llms.mdx/ru/students/cancel-subscription.md): Остановите будущие списания через Telegram-бота и проверьте дату окончания доступа.
 - [Все функции](/help-center-preview/llms.mdx/ru/functions.md): Полный каталог инструкций и настроек Zenedu.
@@ -107,6 +110,7 @@
     - [Как работать с лендингами](/help-center-preview/llms.mdx/ru/sales/offers/how-to-work-with-landings.md)
     - [Как настроить ограниченный доступ к тарифу](/help-center-preview/llms.mdx/ru/sales/offers/restrictions-on-access-to-the-offer.md)
     - [Как использовать ссылки для добавления](/help-center-preview/llms.mdx/ru/sales/offers/access-links.md)
+    - [Выдать доступ после внешней оплаты](/help-center-preview/llms.mdx/ru/sales/offers/access-after-external-payment.md): Откройте курс ученику, который оплатил на другом сайте, и проверьте выдачу.
     - [Как работать с тарифами по подписке](/help-center-preview/llms.mdx/ru/sales/offers/how-to-work-with-subscription-plans.md)
     - [Повторные списания по подписке](/help-center-preview/llms.mdx/ru/sales/offers/subscription-retry-schedule.md): Как Zenedu выбирает дни повторных попыток после неуспешного планового списания.
   - Заказы
@@ -165,11 +169,14 @@
   - [Сценарії](/help-center-preview/llms.mdx/uk/guides.md): Виберіть задачу й пройдіть шлях від першого рішення до перевірки результату.
   - [Запустити й продати перший курс](/help-center-preview/llms.mdx/uk/guides/first-course.md): Підготуйте один урок і пройдіть шлях від посилання до навчання з акаунта покупця.
   - [Запустити платний клуб або Telegram-канал](/help-center-preview/llms.mdx/uk/guides/paid-community.md): Налаштуйте оплату клубу й перевірте вступ і завершення доступу.
+  - [Зібрати контакти й запропонувати курс](/help-center-preview/llms.mdx/uk/guides/collect-contacts.md): Видайте PDF після реєстрації та зупиніть серію для тих, хто купив курс.
+  - [Запустити новий потік курсу](/help-center-preview/llms.mdx/uk/guides/new-cohort.md): Задайте розклад для новачків і перевірте доступ та прогрес попередньої групи.
+  - [Перенести проєкт на Zenedu](/help-center-preview/llms.mdx/uk/guides/move-to-zenedu.md): Розділіть контент, аудиторію, доступ і платежі, а потім перевірте переїзд із малою групою.
   - [Вибрати формат курсу](/help-center-preview/llms.mdx/uk/guides/choose-course-format.md): Порівняйте бібліотеку уроків у кабінеті та повідомлення в Telegram.
 - Для учнів
   - [Для учнів](/help-center-preview/llms.mdx/uk/students.md): Вхід, перший урок, доступ після оплати й керування підпискою.
   - [Увійти в курс](/help-center-preview/llms.mdx/uk/students/sign-in.md): Відкрийте посилання школи з акаунта Telegram, на який видано доступ.
-  - [Відкрити перший урок](/help-center-preview/llms.mdx/uk/students/open-first-lesson.md): Знайдіть урок у бібліотеці курсу або отримайте перший крок у Telegram.
+  - [Відкрити перший урок](/help-center-preview/llms.mdx/uk/students/open-first-lesson.md): Якщо учень не бачить урок, перевірте доступ, спосіб входу й дату старту.
   - [Отримати доступ після оплати](/help-center-preview/llms.mdx/uk/students/access-after-payment.md): Знайдіть запрошення, перевірте акаунт Telegram і повідомте автору, якщо курс не відкрився.
   - [Скасувати підписку на курс або клуб](/help-center-preview/llms.mdx/uk/students/cancel-subscription.md): Зупиніть майбутні списання через Telegram-бота й перевірте дату завершення доступу.
 - [Усі функції](/help-center-preview/llms.mdx/uk/functions.md): Повний каталог інструкцій і налаштувань Zenedu.
@@ -268,6 +275,7 @@
     - [Як працювати з лендінгами](/help-center-preview/llms.mdx/uk/sales/offers/how-to-work-with-landings.md)
     - [Як налаштувати обмежений доступ до тарифу](/help-center-preview/llms.mdx/uk/sales/offers/restrictions-on-access-to-the-offer.md)
     - [Як працювати з посиланнями для додавання](/help-center-preview/llms.mdx/uk/sales/offers/access-links.md)
+    - [Видати доступ після зовнішньої оплати](/help-center-preview/llms.mdx/uk/sales/offers/access-after-external-payment.md): Відкрийте курс учневі, який сплатив на іншому сайті, й перевірте видачу.
     - [Як працювати з тарифами за підпискою](/help-center-preview/llms.mdx/uk/sales/offers/how-to-work-with-subscription-plans.md)
     - [Повторні списання за підпискою](/help-center-preview/llms.mdx/uk/sales/offers/subscription-retry-schedule.md): Як Zenedu обирає дні повторних спроб після невдалого планового списання.
   - Замовлення
@@ -288,7 +296,7 @@
     - [Як підключити Whitepay](/help-center-preview/llms.mdx/uk/sales/payment-method/how-to-connect-whitepay.md)
     - [Як підключити Telegram Stars](/help-center-preview/llms.mdx/uk/sales/payment-method/how-to-connect-telegram-stars.md)
     - [Як підключити LiqPay](/help-center-preview/llms.mdx/uk/sales/payment-method/how-to-connect-liqpay.md)
-    - [Як обрати спосіб оплати та зробити першу продаж](/help-center-preview/llms.mdx/uk/sales/payment-method/article-16800448.md): Виберіть спосіб оплати й перевірте, чи після покупки з’явилося замовлення і чи покупець отримав доступ.
+    - [Як обрати спосіб оплати та здійснити перший продаж](/help-center-preview/llms.mdx/uk/sales/payment-method/article-16800448.md): Виберіть спосіб оплати й перевірте, чи після покупки з’явилося замовлення і чи покупець отримав доступ.
   - [Як приймати платежі через Zenedu](/help-center-preview/llms.mdx/uk/sales/how-to-accept-payments-in-zenedu.md): Автоматичним чи ручним способом
   - [Як використовувати промокод](/help-center-preview/llms.mdx/uk/sales/how-to-use-coupons.md)
   - [Як використовувати UTM-мітки](/help-center-preview/llms.mdx/uk/sales/how-to-use-utm-tags.md)
@@ -326,11 +334,14 @@
   - [Guides](/help-center-preview/llms.mdx/en/guides.md): Choose a task and work through it from the first decision to a check of the result.
   - [Launch and sell your first course](/help-center-preview/llms.mdx/en/guides/first-course.md): Prepare one lesson and test the path from the link to the lesson as a buyer.
   - [Launch a paid club or Telegram channel](/help-center-preview/llms.mdx/en/guides/paid-community.md): Set up club payments and test how members join and when access ends.
+  - [Collect contacts and offer a course](/help-center-preview/llms.mdx/en/guides/collect-contacts.md): Send a PDF after signup and stop the sequence for people who buy the course.
+  - [Start a new course cohort](/help-center-preview/llms.mdx/en/guides/new-cohort.md): Set the schedule for new students and check the previous group’s access and progress.
+  - [Move a project to Zenedu](/help-center-preview/llms.mdx/en/guides/move-to-zenedu.md): Plan content, audience, access, and payments separately, then test with a small group.
   - [Choose a course format](/help-center-preview/llms.mdx/en/guides/choose-course-format.md): Compare a lesson library in the portal with messages in Telegram.
 - For students
   - [For students](/help-center-preview/llms.mdx/en/students.md): Sign in, open a lesson, get access after payment, or manage a subscription.
   - [Sign in to your course](/help-center-preview/llms.mdx/en/students/sign-in.md): Open the school’s link with the Telegram account that received access.
-  - [Open your first lesson](/help-center-preview/llms.mdx/en/students/open-first-lesson.md): Find the lesson in the course library or receive the first step in Telegram.
+  - [Open your first lesson](/help-center-preview/llms.mdx/en/students/open-first-lesson.md): If a student can’t see a lesson, check access, sign-in, and the start date.
   - [Get access after payment](/help-center-preview/llms.mdx/en/students/access-after-payment.md): Find the invitation, check your Telegram account, and contact the author if the course is missing.
   - [Cancel a course or club subscription](/help-center-preview/llms.mdx/en/students/cancel-subscription.md): Stop future charges in the Telegram bot and check when access ends.
 - [All features](/help-center-preview/llms.mdx/en/functions.md): Browse instructions and settings by feature in Zenedu.
@@ -429,6 +440,7 @@
     - [How to work with landings](/help-center-preview/llms.mdx/en/sales/offers/how-to-work-with-landings.md)
     - [Restrictions on access to the offer](/help-center-preview/llms.mdx/en/sales/offers/restrictions-on-access-to-the-offer.md)
     - [Access links](/help-center-preview/llms.mdx/en/sales/offers/access-links.md)
+    - [Grant access after external payment](/help-center-preview/llms.mdx/en/sales/offers/access-after-external-payment.md): Give a learner access after a purchase on another site and verify that the course opens.
     - [How to work with subscription plans](/help-center-preview/llms.mdx/en/sales/offers/how-to-work-with-subscription-plans.md): Create subscription plans, set up paid trials and payment recovery, and manage cancellations, subscription prices, and next payment dates.
     - [Subscription payment retries](/help-center-preview/llms.mdx/en/sales/offers/subscription-retry-schedule.md): How Zenedu chooses the days of retry attempts after a scheduled subscription charge fails.
   - Orders

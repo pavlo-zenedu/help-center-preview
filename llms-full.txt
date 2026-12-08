@@ -3856,6 +3856,35 @@ URL: /help-center-preview/ru/guides/choose-course-format
 
 [Продолжить настройку первого курса](/ru/guides/first-course/).
 
+# Собрать контакты и предложить курс
+URL: /help-center-preview/ru/guides/collect-contacts
+
+Выдайте PDF после регистрации и остановите серию для тех, кто купил курс.
+
+## Выберите, где подписчик оставит контакт [#выберите-где-подписчик-оставит-контакт]
+
+Используйте дополнительную ссылку на воронку, если хотите запросить email перед добавлением. Лендинг пригодится, если нужно сначала объяснить, что человек получит. Для первого запуска хватит ссылки, одного PDF и одного предложения.
+
+Воронка отправляет шаги по порядку. Автоматизация реагирует на событие, например оплаченный заказ. [Рассылка](/ru/broadcasts/how-to-create-a-broadcast/) пригодится для разового анонса тем, кто уже есть в боте.
+
+## Как выдать PDF после регистрации [#как-выдать-pdf-после-регистрации]
+
+[Создайте воронку](/ru/funnels/how-to-work-with-funnels/) и добавьте первый активный шаг с отправкой «Сразу». [Прикрепите PDF](/ru/digital-products/steps/how-to-add-attachments-to-a-step/) и объясните в сообщении, что внутри файла. Активируйте воронку и создайте [дополнительную ссылку с запросом email](/ru/funnels/how-to-collect-contacts-of-subscribers/).
+
+## Запланируйте предложение и выход после покупки [#запланируйте-предложение-и-выход-после-покупки]
+
+Добавьте следующий шаг с предложением курса. Например, [назначьте отправку](/ru/digital-products/steps/how-to-set-the-step-send-time/) через сутки после PDF и вставьте [ссылку на оплату тарифа](/ru/sales/offers/how-to-work-with-offers/).
+
+В [автоматизации](/ru/automations/how-to-set-up-automations/) выберите событие оплаты заказа для конкретного тарифа и действие удаления из этой воронки. Если серия должна завершаться и при ручной выдаче доступа, используйте событие оплаты или выдачи тарифа. Если у вас несколько способов оплаты, проверьте событие на том пути, который пройдёт покупатель.
+
+## Проверьте путь подписчика и покупателя [#проверьте-путь-подписчика-и-покупателя]
+
+1. Откройте ссылку с отдельного аккаунта. Убедитесь, что email появился в профиле, а файл открывается в Telegram.
+2. Дождитесь предложения и откройте ссылку. Для проверки используйте короткую задержку в тестовой воронке.
+3. Во втором тесте купите курс до отправки предложения, например по той же платёжной ссылке вне воронки. Проверьте, что подписчик вышел из воронки и шаг не пришёл после задержки.
+
+Если шаг не пришёл, [проверьте отправку шага](/ru/digital-products/steps/step-not-arriving/).
+
 # Запустить и продать первый курс
 URL: /help-center-preview/ru/guides/first-course
 
@@ -3871,9 +3900,9 @@ URL: /help-center-preview/ru/guides/first-course
 
 [Подключите бота](/ru/bots/how-to-create-and-add-a-bot-in-zenedu/). Создайте продукт [в кабинете](/ru/digital-products/how-to-create-an-in-the-portal-product/) или [в боте](/ru/get-started/how-to-create-your-digital-product/). В кабинете добавьте урок с доступом «Сразу». В боте добавьте первый шаг и настройте отправку при добавлении, если он должен прийти сразу.
 
-## Настройте доступ и откройте курс [#настройте-доступ-и-откройте-курс]
+## Настройте первую продажу [#настройте-первую-продажу]
 
-Добавьте продукт в [тариф покупателя](/ru/sales/offers/how-to-work-with-offers/) и проверьте срок доступа. Для продажи подключите [способ приёма платежей](/ru/sales/how-to-accept-payments-in-zenedu/). [Активируйте продукт](/ru/get-started/get-started-with-zenedu/#h_a1d4dc4ab4), опубликуйте урок в кабинете или проверьте, что шаг в боте готов к отправке. Скопируйте ссылку для ученика.
+Добавьте продукт в [тариф покупателя](/ru/sales/offers/how-to-work-with-offers/) и проверьте срок доступа. Для продажи подключите [способ приёма платежей](/ru/sales/how-to-accept-payments-in-zenedu/). [Активируйте продукт](/ru/get-started/get-started-with-zenedu/#h_a1d4dc4ab4), опубликуйте урок в кабинете или проверьте, что шаг в боте готов к отправке. Скопируйте ссылку для ученика. [Первая продажа и доступ покупателя](/ru/sales/payment-method/article-16800448/).
 
 ## Проверьте путь покупателя [#проверьте-путь-покупателя]
 
@@ -3887,6 +3916,61 @@ URL: /help-center-preview/ru/guides/first-course
 URL: /help-center-preview/ru/guides
 
 Выберите задачу и пройдите путь от первого решения до проверки результата.
+
+# Перенести проект на Zenedu
+URL: /help-center-preview/ru/guides/move-to-zenedu
+
+Разделите контент, аудиторию, доступ и платежи, затем проверьте переезд на небольшой группе.
+
+## Разделите то, что переносите [#разделите-то-что-переносите]
+
+| Что переносите | Как подготовить |
+| --- | --- |
+| Контент | Составьте список курсов, уроков, вложений и расписаний. Создайте продукты и добавьте материалы в Zenedu. |
+| Аудитория | Для учеников с другой платформы подготовьте приглашение. Если сохраняете существующего Telegram-бота, согласуйте порядок переноса с поддержкой. |
+| Доступ | Зафиксируйте, кто оплатил, какие продукты входят в покупку и до какой даты действует доступ. Для уже оплативших подготовьте ссылку без оплаты. |
+| Регулярные платежи | Сверьте статусы и даты следующих списаний в прежней системе. Согласуйте с поддержкой и провайдером порядок перехода и необходимость нового согласия участников. Доступ к курсу и регулярное списание проверяются отдельно. |
+
+## Подготовьте принимающий проект [#подготовьте-принимающий-проект]
+
+Следуйте [инструкции по переезду](/ru/zenedu-overview/how-to-move-to-zenedu-from-another-platform/). Соберите продукты, проверьте порядок уроков и [сроки доступа](/ru/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/). Для уже оплативших создайте [ссылку без оплаты](/ru/sales/offers/access-links/) и настройте ограничения ссылки. Если нужно сохранить доступ только у определённых клиентов, согласуйте выдачу с [поддержкой](/ru/help/).
+
+## Проведите пробный переход [#проведите-пробный-переход]
+
+Выберите небольшую группу, которая покрывает разные условия, например разовую покупку и действующую подписку. Сверьте переносимые материалы, доступ и состояние оплат с исходным списком. Попросите каждого участника открыть первый урок и отметьте, сохранился ли нужный срок доступа.
+
+## Сообщите остальным ученикам [#сообщите-остальным-ученикам]
+
+Когда пробная группа пройдёт проверку, отправьте остальным новую ссылку, дату перехода и [инструкцию по входу](/ru/students/sign-in/). Для подписчиков отдельно укажите, где теперь управлять продлением. Сохраните список проверенных материалов, выданных доступов и состояний оплат, чтобы разобрать обращения после переезда.
+
+# Запустить новый поток курса
+URL: /help-center-preview/ru/guides/new-cohort
+
+Задайте расписание для новичков и проверьте доступ и прогресс предыдущей группы.
+
+## Выберите расписание и правила для прежней группы [#выберите-расписание-и-правила-для-прежней-группы]
+
+| Как начинается обучение | Настройка |
+| --- | --- |
+| Весь поток начинает в один день | Для уроков в кабинете выберите «По дате», для шагов в боте — «В точную дату». |
+| Каждый начинает после вступления | Для кабинета выберите «Сразу» или «Через N дней». Для бота настройте первый шаг «Сразу» и задержки следующих шагов. |
+
+Сначала запишите, до какой даты предыдущие ученики сохраняют доступ и должны ли они продолжить с прежнего места. Если меняются общие даты уроков или шагов, подготовьте отдельный продукт для нового потока. Изменение времени отправки в общем продукте может затронуть тех, кто уже ждёт шаг. Если расписание отсчитывается от вступления и правила обучения те же, можно оставить тот же продукт и использовать отдельный тариф или ссылку для нового набора.
+
+## Подготовьте продукт и вход нового потока [#подготовьте-продукт-и-вход-нового-потока]
+
+[Настройте открытие уроков](/ru/digital-products/how-to-create-an-in-the-portal-product/) или [время отправки шагов](/ru/digital-products/steps/how-to-set-the-step-send-time/). Проверьте дату, время и часовой пояс первого урока. Укажите в [тарифе](/ru/sales/offers/how-to-work-with-offers/) нужный продукт и [срок доступа](/ru/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/). Сохраните отдельную ссылку для нового набора.
+
+## Подготовьте сообщения [#подготовьте-сообщения]
+
+Запишите дату старта, куда входить и как получить помощь. Если у урока в кабинете есть уведомление об открытии, проверьте его текст. Для разового объявления [выберите получателей рассылки](/ru/broadcasts/how-to-create-a-broadcast/) и проверьте, что в выборке только нужный поток.
+
+## Проверьте нового и прежнего ученика [#проверьте-нового-и-прежнего-ученика]
+
+- С нового аккаунта откройте ссылку и проверьте даты уроков, приглашение и срок доступа. Дождитесь первого доступного урока или шага.
+- С аккаунта, который уже начал обучение, проверьте видимость материалов, [прогресс](/ru/digital-products/how-to-view-subscriber-statistics-in-a-product/) и дату окончания доступа. Если результаты отличаются от записанных правил, исправьте настройку до рассылки.
+
+Если урок не виден или шаг не пришёл, [откройте диагностику](/ru/help/).
 
 # Запустить платный клуб или Telegram-канал
 URL: /help-center-preview/ru/guides/paid-community
@@ -3920,10 +4004,11 @@ URL: /help-center-preview/ru/help
 
 ## Выберите, что произошло [#выберите-что-произошло]
 
-- **Оплата прошла, а курс не открылся.** Ученику поможет [проверка доступа после оплаты](/ru/students/access-after-payment/). Автору нужно [проверить заказ, состав тарифа и профиль подписчика](/ru/sales/orders/paid-no-access/).
+- **Оплата прошла, а курс не открылся.** Ученику поможет [проверка доступа после оплаты](/ru/students/access-after-payment/). Автору нужно [проверить заказ, состав тарифа и профиль подписчика](/ru/sales/orders/paid-no-access/). Если покупатель оплатил на другом сайте, [выдайте доступ по внешней оплате](/ru/sales/offers/access-after-external-payment/).
 - **Курс виден, а урок закрыт.** Проверьте [дату старта и расписание уроков](/ru/students/open-first-lesson/).
 - **Шаг не пришёл в Telegram.** [Проверьте расписание и статус отправки](/ru/digital-products/steps/step-not-arriving/).
 - **Не получается оплатить платформу.** [Проверьте способ оплаты подписки Zenedu](/ru/zenedu-overview/zenedu-plans-and-pricing/#h_872c53f8f0). С вопросом об оплате курса обратитесь к его автору.
+- **Видео не воспроизводится.** Попросите ученика сообщить, в каком уроке и на каком устройстве возникла проблема. Откройте тот же урок с тестового аккаунта и [проверьте видео в уроке](/ru/digital-products/lessons/how-to-add-a-video-to-a-lesson/).
 
 ## Если нужна помощь [#если-нужна-помощь]
 
@@ -5221,6 +5306,25 @@ URL: /help-center-preview/ru/sales
 - [Как использовать промокоды](/ru/sales/how-to-use-coupons/)
 - [Как использовать UTM-метки](/ru/sales/how-to-use-utm-tags/)
 
+# Выдать доступ после внешней оплаты
+URL: /help-center-preview/ru/sales/offers/access-after-external-payment
+
+Откройте курс ученику, который оплатил на другом сайте, и проверьте выдачу.
+
+## Выберите способ выдачи [#выберите-способ-выдачи]
+
+Для небольшого числа подтверждённых покупок используйте [ссылку без оплаты](/ru/sales/offers/access-links/). Для регулярного потока внешних покупок настройте интеграцию, которая выдаёт нужный тариф после подтверждения платежа. Условия внешнего заказа и выдачу в Zenedu проверяйте отдельно.
+
+## Подготовьте доступ [#подготовьте-доступ]
+
+1. Сверьте статус покупки у внешнего провайдера, данные покупателя и купленный продукт.
+2. В Zenedu [выберите или создайте тариф](/ru/sales/offers/how-to-work-with-offers/) с нужным продуктом и сроком. Создайте ссылку без оплаты с подходящими ограничениями по сроку и числу добавлений и отправьте её покупателю.
+3. Если выдачу выполняет интеграция, проверьте соответствие внешнего товара тарифу и что повторное уведомление о той же оплате не выдаёт доступ повторно. [Документация API и вебхуков](/ru/integrations/zenedu-api-webhooks/).
+
+## Проверьте выдачу [#проверьте-выдачу]
+
+Откройте профиль подписчика и проверьте продукт и срок доступа. Попросите ученика [открыть первый урок](/ru/students/open-first-lesson/). Оплату подтверждайте по записи во внешней системе, а доступ — по профилю в Zenedu.
+
 # Как использовать ссылки для добавления
 URL: /help-center-preview/ru/sales/offers/access-links
 
@@ -6031,7 +6135,7 @@ URL: /help-center-preview/ru/sales/payment-method/article-16800448
 
 ![Выбор платёжной системы](</help-center-preview/_next/static/media/41b809a6e35f4e43d25a4c4c.1n-_lhqotzu6d.jpg>)
 
-3. Нажмите «Добавить». Убедитесь, что способ оплаты появился в списке и доступен для выбора в тарифе. [здесь](/uk/sales/payment-method/).
+3. Нажмите «Добавить». Убедитесь, что способ оплаты появился в списке и доступен для выбора в тарифе.
 
 ### **Шаг 3. Создайте тариф** [#h_a9e2e00a83]
 
@@ -6978,11 +7082,13 @@ URL: /help-center-preview/ru/students
 # Открыть первый урок
 URL: /help-center-preview/ru/students/open-first-lesson
 
-Найдите урок в библиотеке курса или получите первый шаг в Telegram.
+Если ученик не видит урок, проверьте доступ, способ входа и дату старта.
 
 1. Откройте приглашение автора или ссылку из сообщения после оплаты.
 2. В библиотеке выберите курс и первый доступный урок. Если материалы приходят сообщениями, проверьте чат с ботом или меню курса, если автор его добавил.
 3. Если урок закрыт, проверьте дату старта. Некоторые уроки открываются по расписанию или после завершения предыдущего.
+
+## Если ученик не видит урок [#если-ученик-не-видит-урок]
 
 Если сам курс не виден, [проверьте доступ после оплаты](/ru/students/access-after-payment/). Если урок должен быть открыт, отправьте автору название курса и скриншот.
 
@@ -11495,6 +11601,35 @@ URL: /help-center-preview/uk/guides/choose-course-format
 
 [Продовжити налаштування першого курсу](/uk/guides/first-course/).
 
+# Зібрати контакти й запропонувати курс
+URL: /help-center-preview/uk/guides/collect-contacts
+
+Видайте PDF після реєстрації та зупиніть серію для тих, хто купив курс.
+
+## Виберіть, де підписник залишить контакт [#виберіть-де-підписник-залишить-контакт]
+
+Скористайтеся додатковим посиланням на воронку, якщо хочете запросити email перед додаванням. Лендинг стане в пригоді, якщо спочатку треба пояснити, що людина отримає. Для першого запуску достатньо посилання, одного PDF і однієї пропозиції.
+
+Воронка надсилає кроки за порядком. Автоматизація реагує на подію, наприклад оплачене замовлення. [Розсилка](/uk/broadcasts/how-to-create-a-broadcast/) стане в пригоді для разового анонсу тим, хто вже є в боті.
+
+## Як видати PDF після реєстрації [#як-видати-pdf-після-реєстрації]
+
+[Створіть воронку](/uk/funnels/how-to-work-with-funnels/) й додайте перший активний крок із надсиланням «Одразу». [Прикріпіть PDF](/uk/digital-products/steps/how-to-add-attachments-to-a-step/) і поясніть у повідомленні, що у файлі. Активуйте воронку й створіть [додаткове посилання із запитом email](/uk/funnels/how-to-collect-contacts-of-subscribers/).
+
+## Заплануйте пропозицію й вихід після покупки [#заплануйте-пропозицію-й-вихід-після-покупки]
+
+Додайте наступний крок із пропозицією курсу. Наприклад, [налаштуйте надсилання](/uk/digital-products/steps/how-to-set-the-step-send-time/) за добу після PDF і вставте [посилання на оплату тарифу](/uk/sales/offers/how-to-work-with-offers/).
+
+В [автоматизації](/uk/automations/how-to-set-up-automations/) виберіть подію оплати замовлення для конкретного тарифу й дію видалення із цієї воронки. Якщо серія має завершуватися й після ручної видачі доступу, використайте подію оплати або видачі тарифу. Якщо у вас кілька способів оплати, перевірте подію на тому шляху, який пройде покупець.
+
+## Перевірте шлях підписника й покупця [#перевірте-шлях-підписника-й-покупця]
+
+1. Відкрийте посилання з окремого акаунта. Переконайтеся, що email з’явився в профілі, а файл відкривається в Telegram.
+2. Дочекайтеся пропозиції й відкрийте посилання. Для перевірки використайте коротку затримку в тестовій воронці.
+3. У другому тесті купіть курс до надсилання пропозиції, наприклад за тим самим платіжним посиланням поза воронкою. Перевірте, що підписник вийшов із воронки, а крок не надійшов після затримки.
+
+Якщо крок не надійшов, [перевірте надсилання кроку](/uk/digital-products/steps/step-not-arriving/).
+
 # Запустити й продати перший курс
 URL: /help-center-preview/uk/guides/first-course
 
@@ -11510,9 +11645,9 @@ URL: /help-center-preview/uk/guides/first-course
 
 [Підключіть бота](/uk/bots/how-to-create-and-add-a-bot-in-zenedu/). Створіть продукт [у кабінеті](/uk/digital-products/how-to-create-an-in-the-portal-product/) або [в боті](/uk/get-started/how-to-create-your-digital-product/). У кабінеті додайте урок із доступом «Одразу». У боті додайте перший крок і налаштуйте надсилання під час додавання, якщо він має надійти одразу.
 
-## Налаштуйте доступ і відкрийте курс [#налаштуйте-доступ-і-відкрийте-курс]
+## Налаштуйте перший продаж [#налаштуйте-перший-продаж]
 
-Додайте продукт до [тарифу покупця](/uk/sales/offers/how-to-work-with-offers/) і перевірте строк доступу. Для продажу підключіть [спосіб приймання платежів](/uk/sales/how-to-accept-payments-in-zenedu/). [Активуйте продукт](/uk/get-started/get-started-with-zenedu/#h_a2660408de), опублікуйте урок у кабінеті або перевірте готовність кроку в боті. Скопіюйте посилання для учня.
+Додайте продукт до [тарифу покупця](/uk/sales/offers/how-to-work-with-offers/) і перевірте строк доступу. Для продажу підключіть [спосіб приймання платежів](/uk/sales/how-to-accept-payments-in-zenedu/). [Активуйте продукт](/uk/get-started/get-started-with-zenedu/#h_a2660408de), опублікуйте урок у кабінеті або перевірте готовність кроку в боті. Скопіюйте посилання для учня. [Перший продаж і доступ покупця](/uk/sales/payment-method/article-16800448/).
 
 ## Перевірте шлях покупця [#перевірте-шлях-покупця]
 
@@ -11526,6 +11661,61 @@ URL: /help-center-preview/uk/guides/first-course
 URL: /help-center-preview/uk/guides
 
 Виберіть задачу й пройдіть шлях від першого рішення до перевірки результату.
+
+# Перенести проєкт на Zenedu
+URL: /help-center-preview/uk/guides/move-to-zenedu
+
+Розділіть контент, аудиторію, доступ і платежі, а потім перевірте переїзд із малою групою.
+
+## Розділіть те, що переносите [#розділіть-те-що-переносите]
+
+| Що переносите | Як підготувати |
+| --- | --- |
+| Контент | Складіть список курсів, уроків, вкладень і розкладів. Створіть продукти й додайте матеріали в Zenedu. |
+| Аудиторія | Для учнів з іншої платформи підготуйте запрошення. Якщо залишаєте наявного Telegram-бота, узгодьте порядок перенесення з підтримкою. |
+| Доступ | Зафіксуйте, хто сплатив, які продукти входять до покупки й до якої дати діє доступ. Для тих, хто вже сплатив, підготуйте посилання без оплати. |
+| Регулярні платежі | Звірте статуси й дати наступних списань у попередній системі. Узгодьте з підтримкою та провайдером порядок переходу й потребу в новій згоді учасників. Доступ до курсу й регулярне списання перевіряйте окремо. |
+
+## Підготуйте приймальний проєкт [#підготуйте-приймальний-проєкт]
+
+Скористайтеся [інструкцією з переїзду](/uk/zenedu-overview/how-to-move-to-zenedu-from-another-platform/). Зберіть продукти, перевірте порядок уроків і [строки доступу](/uk/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/). Для тих, хто вже сплатив, створіть [посилання без оплати](/uk/sales/offers/access-links/) та налаштуйте його обмеження. Якщо треба залишити доступ лише визначеним клієнтам, узгодьте видачу з [підтримкою](/uk/help/).
+
+## Проведіть пробний перехід [#проведіть-пробний-перехід]
+
+Виберіть малу групу з різними умовами, наприклад разовою покупкою й чинною підпискою. Звірте перенесені матеріали, доступ і стани оплат із початковим списком. Попросіть кожного учасника відкрити перший урок і відмітьте, чи зберігся потрібний строк доступу.
+
+## Повідомте решту учнів [#повідомте-решту-учнів]
+
+Коли пробна група пройде перевірку, надішліть решті нове посилання, дату переходу й [інструкцію для входу](/uk/students/sign-in/). Для підписників окремо вкажіть, де тепер керувати продовженням. Збережіть список перевірених матеріалів, виданих доступів і станів оплат для звернень після переїзду.
+
+# Запустити новий потік курсу
+URL: /help-center-preview/uk/guides/new-cohort
+
+Задайте розклад для новачків і перевірте доступ та прогрес попередньої групи.
+
+## Виберіть розклад і правила для попередньої групи [#виберіть-розклад-і-правила-для-попередньої-групи]
+
+| Як починається навчання | Налаштування |
+| --- | --- |
+| Увесь потік починає в один день | Для уроків у кабінеті відкривайте доступ за датою, для кроків у боті надсилайте їх у точну дату. |
+| Кожен починає після вступу | Для кабінету відкривайте уроки одразу або через заданий час. Для бота налаштуйте перший крок одразу й затримки наступних кроків. |
+
+Спочатку запишіть, до якої дати учні попередньої групи зберігають доступ і чи мають продовжити з попереднього місця. Якщо змінюються спільні дати уроків або кроків, підготуйте окремий продукт для нового потоку. Зміна часу надсилання в спільному продукті може зачепити підписників, які вже чекають на крок. Якщо розклад відлічується від вступу й правила навчання ті самі, можна залишити той самий продукт і використати окремий тариф або посилання для нового набору.
+
+## Підготуйте продукт і вхід нового потоку [#підготуйте-продукт-і-вхід-нового-потоку]
+
+[Налаштуйте відкриття уроків](/uk/digital-products/how-to-create-an-in-the-portal-product/) або [час надсилання кроків](/uk/digital-products/steps/how-to-set-the-step-send-time/). Перевірте дату, час і часовий пояс першого уроку. Укажіть у [тарифі](/uk/sales/offers/how-to-work-with-offers/) потрібний продукт і [строк доступу](/uk/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/). Збережіть окреме посилання для нового набору.
+
+## Підготуйте повідомлення [#підготуйте-повідомлення]
+
+Запишіть дату старту, куди входити та як отримати допомогу. Якщо для уроку в кабінеті налаштовано сповіщення про відкриття, перевірте його текст. Для разового оголошення [виберіть одержувачів розсилки](/uk/broadcasts/how-to-create-a-broadcast/) і перевірте, що у вибірці лише потрібний потік.
+
+## Перевірте нового й попереднього учня [#перевірте-нового-й-попереднього-учня]
+
+- З нового акаунта відкрийте посилання й перевірте дати уроків, запрошення та строк доступу. Дочекайтеся першого доступного уроку або кроку.
+- З акаунта, який уже почав навчання, перевірте видимість матеріалів, [прогрес](/uk/digital-products/how-to-view-subscriber-statistics-in-a-product/) і дату завершення доступу. Якщо результати відрізняються від записаних правил, виправте налаштування до розсилки.
+
+Якщо уроку не видно або крок не надійшов, [відкрийте діагностику](/uk/help/).
 
 # Запустити платний клуб або Telegram-канал
 URL: /help-center-preview/uk/guides/paid-community
@@ -11559,10 +11749,11 @@ URL: /help-center-preview/uk/help
 
 ## Виберіть, що сталося [#виберіть-що-сталося]
 
-- **Оплата пройшла, а курс не відкрився.** Учневі допоможе [перевірка доступу після оплати](/uk/students/access-after-payment/). Автору варто [перевірити замовлення, склад тарифу й профіль підписника](/uk/sales/orders/paid-no-access/).
+- **Оплата пройшла, а курс не відкрився.** Учневі допоможе [перевірка доступу після оплати](/uk/students/access-after-payment/). Автору варто [перевірити замовлення, склад тарифу й профіль підписника](/uk/sales/orders/paid-no-access/). Якщо покупець сплатив на іншому сайті, [видайте доступ після зовнішньої оплати](/uk/sales/offers/access-after-external-payment/).
 - **Курс видно, а урок закритий.** Перевірте [дату старту й розклад уроків](/uk/students/open-first-lesson/).
 - **Крок не надійшов у Telegram.** [Перевірте розклад і статус надсилання](/uk/digital-products/steps/step-not-arriving/).
 - **Не вдається оплатити платформу.** [Перевірте спосіб оплати підписки Zenedu](/uk/zenedu-overview/zenedu-plans-and-pricing/#h_561649496d). З питанням про оплату курсу зверніться до його автора.
+- **Відео не відтворюється.** Попросіть учня повідомити, у якому уроці та на якому пристрої виникла проблема. Відкрийте той самий урок із тестового акаунта й [перевірте відео в уроці](/uk/digital-products/lessons/how-to-add-a-video-to-a-lesson/).
 
 ## Якщо потрібна допомога [#якщо-потрібна-допомога]
 
@@ -12872,6 +13063,25 @@ URL: /help-center-preview/uk/sales
 - [Як використовувати промокод](/uk/sales/how-to-use-coupons/)
 - [Як використовувати UTM-мітки](/uk/sales/how-to-use-utm-tags/)
 
+# Видати доступ після зовнішньої оплати
+URL: /help-center-preview/uk/sales/offers/access-after-external-payment
+
+Відкрийте курс учневі, який сплатив на іншому сайті, й перевірте видачу.
+
+## Виберіть спосіб видачі [#виберіть-спосіб-видачі]
+
+Для невеликої кількості підтверджених покупок використайте [посилання без оплати](/uk/sales/offers/access-links/). Для регулярного потоку зовнішніх покупок налаштуйте інтеграцію, яка видає потрібний тариф після підтвердження платежу. Умови зовнішнього замовлення й видачу в Zenedu перевіряйте окремо.
+
+## Підготуйте доступ [#підготуйте-доступ]
+
+1. Звірте статус покупки в зовнішнього провайдера, дані покупця й придбаний продукт.
+2. У Zenedu [виберіть або створіть тариф](/uk/sales/offers/how-to-work-with-offers/) із потрібним продуктом і строком. Створіть посилання без оплати з потрібними обмеженнями за строком і кількістю додавань та надішліть його покупцеві.
+3. Якщо видачу виконує інтеграція, перевірте відповідність зовнішнього товару тарифу й те, що повторне сповіщення про ту саму оплату не видає доступ знову. [Документація API та вебхуків](/uk/integrations/zenedu-api-webhooks/).
+
+## Перевірте видачу [#перевірте-видачу]
+
+Відкрийте профіль підписника та перевірте продукт і строк доступу. Попросіть учня [відкрити перший урок](/uk/students/open-first-lesson/). Підтверджуйте оплату за записом у зовнішній системі, а доступ — за профілем у Zenedu.
+
 # Як працювати з посиланнями для додавання
 URL: /help-center-preview/uk/sales/offers/access-links
 
@@ -13611,7 +13821,7 @@ URL: /help-center-preview/uk/sales/orders/repeat-purchase-and-access
 
 Для учнів, які мають лишитися на своєму місці, залиште перезапуск вимкненим. Повторна оплата сама по собі продукт не перезапускає.
 
-# Як обрати спосіб оплати та зробити першу продаж
+# Як обрати спосіб оплати та здійснити перший продаж
 URL: /help-center-preview/uk/sales/payment-method/article-16800448
 
 Виберіть спосіб оплати й перевірте, чи після покупки з’явилося замовлення і чи покупець отримав доступ.
@@ -14573,11 +14783,13 @@ URL: /help-center-preview/uk/students
 # Відкрити перший урок
 URL: /help-center-preview/uk/students/open-first-lesson
 
-Знайдіть урок у бібліотеці курсу або отримайте перший крок у Telegram.
+Якщо учень не бачить урок, перевірте доступ, спосіб входу й дату старту.
 
 1. Відкрийте запрошення автора або посилання з повідомлення після оплати.
 2. У бібліотеці виберіть курс і перший доступний урок. Якщо матеріали надходять повідомленнями, перевірте чат із ботом або меню курсу, якщо автор його додав.
 3. Якщо урок закритий, перевірте дату старту. Деякі уроки відкриваються за розкладом або після завершення попереднього.
+
+## Якщо учень не бачить урок [#якщо-учень-не-бачить-урок]
 
 Якщо самого курсу не видно, [перевірте доступ після оплати](/uk/students/access-after-payment/). Якщо урок мав відкритися, надішліть автору назву курсу й знімок екрана.
 
@@ -19026,6 +19238,35 @@ For the portal, choose the student’s entry point. The [Mini App](/en/mini-app/
 
 [Continue setting up your first course](/en/guides/first-course/).
 
+# Collect contacts and offer a course
+URL: /help-center-preview/en/guides/collect-contacts
+
+Send a PDF after signup and stop the sequence for people who buy the course.
+
+## Choose where people share their contact details [#choose-where-people-share-their-contact-details]
+
+Use an additional funnel link to ask for an email before adding a subscriber. A landing page helps when you want to explain what the person will receive. For your first run, start with one link, one PDF, and one offer.
+
+A funnel delivers steps in sequence. An automation responds to an event, such as a paid order. Use a [broadcast](/en/broadcasts/how-to-create-a-broadcast/) for a one-off announcement to people already in the bot.
+
+## Send a PDF after signup [#send-a-pdf-after-signup]
+
+[Create a funnel](/en/funnels/how-to-work-with-funnels/) and add an active first step that sends immediately. [Attach the PDF](/en/digital-products/steps/how-to-add-attachments-to-a-step/) and say what the file contains. Activate the funnel and create an [additional link that asks for an email address](/en/funnels/how-to-collect-contacts-of-subscribers/).
+
+## Schedule the offer and stop the sequence after a purchase [#schedule-the-offer-and-stop-the-sequence-after-a-purchase]
+
+Add a follow-up step with the course offer. For example, [schedule it](/en/digital-products/steps/how-to-set-the-step-send-time/) for one day after the PDF and insert the [offer payment link](/en/sales/offers/how-to-work-with-offers/).
+
+In [Automations](/en/automations/how-to-set-up-automations/), choose **Order paid** for the specific offer and **Remove from funnel** as the action. If you also want to end the sequence when you grant access manually, choose **Offer paid or granted**. If you have multiple payment methods, verify the event on the path buyers will use.
+
+## Test the subscriber and buyer journeys [#test-the-subscriber-and-buyer-journeys]
+
+1. Open the link with a separate account. Confirm the email appears in the subscriber profile and the PDF opens in Telegram.
+2. Wait for the offer and open its link. Use a short delay in your test funnel.
+3. In a second test, buy the course before the offer step is sent, such as through the same checkout link outside the funnel. Check that the buyer leaves the funnel and the step stays unsent after the delay.
+
+If a step is missing, [troubleshoot delivery](/en/digital-products/steps/step-not-arriving/).
+
 # Launch and sell your first course
 URL: /help-center-preview/en/guides/first-course
 
@@ -19041,9 +19282,9 @@ For a trial run, use an [access link without payment](/en/sales/offers/access-li
 
 [Connect your bot](/en/bots/how-to-create-and-add-a-bot-in-zenedu/). Create a product [in the portal](/en/digital-products/how-to-create-an-in-the-portal-product/) or [in the bot](/en/get-started/how-to-create-your-digital-product/). For the portal, add a lesson that opens immediately. For the bot, add a step and set it to send when the student is added if it should arrive immediately.
 
-## Set up access and open the course [#set-up-access-and-open-the-course]
+## Set up your first sale [#set-up-your-first-sale]
 
-Add the product to a [buyer offer](/en/sales/offers/how-to-work-with-offers/) and check how long access lasts. To sell the course, [connect a payment method](/en/sales/how-to-accept-payments-in-zenedu/). [Activate the product](/en/get-started/get-started-with-zenedu/#h_1c6dde5305), publish the portal lesson or verify that the bot step is ready, then copy the student link.
+Add the product to a [buyer offer](/en/sales/offers/how-to-work-with-offers/) and check how long access lasts. To sell the course, [connect a payment method](/en/sales/how-to-accept-payments-in-zenedu/). [Activate the product](/en/get-started/get-started-with-zenedu/#h_1c6dde5305), publish the portal lesson or verify that the bot step is ready, then copy the student link. [First sale and buyer access](/en/sales/payment-method/article-16800448/).
 
 ## Test the buyer journey [#test-the-buyer-journey]
 
@@ -19057,6 +19298,61 @@ If you can’t open the lesson, [troubleshoot access](/en/help/). After launch, 
 URL: /help-center-preview/en/guides
 
 Choose a task and work through it from the first decision to a check of the result.
+
+# Move a project to Zenedu
+URL: /help-center-preview/en/guides/move-to-zenedu
+
+Plan content, audience, access, and payments separately, then test with a small group.
+
+## Decide what needs to move [#decide-what-needs-to-move]
+
+| What needs to move | How to prepare |
+| --- | --- |
+| Content | List courses, lessons, files, and schedules. Create the products and add the materials in Zenedu. |
+| Audience | Prepare an invitation for learners from the old platform. If you’re keeping an existing Telegram bot, confirm the transfer process with support. |
+| Access | Record who paid, what they bought, and when access ends. Prepare an access link without payment for people who already paid. |
+| Recurring payments | Confirm statuses and upcoming charge dates in the old system. Coordinate the changeover and any new consent requirements with support and the payment provider. Check course access and recurring billing separately. |
+
+## Prepare the new project [#prepare-the-new-project]
+
+Follow the [migration instructions](/en/zenedu-overview/how-to-move-to-zenedu-from-another-platform/). Build the products, confirm the lesson order, and set the [access periods](/en/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/). For people who already paid, create a [link without payment](/en/sales/offers/access-links/) and configure its limits. If you need to restrict access to specific existing customers, coordinate with [support](/en/help/).
+
+## Run a small pilot [#run-a-small-pilot]
+
+Choose a small group with different arrangements, such as a one-time purchase and an active subscription. Check the materials, access, and payment states against your original list. Ask each participant to open the first lesson and verify that their access lasts as expected.
+
+## Notify the rest of the students [#notify-the-rest-of-the-students]
+
+After the pilot checks pass, send the new link, the changeover date, and [sign-in instructions](/en/students/sign-in/). Tell subscribers where to manage their renewals. Keep your record of verified materials, access, and payment statuses for questions after the move.
+
+# Start a new course cohort
+URL: /help-center-preview/en/guides/new-cohort
+
+Set the schedule for new students and check the previous group’s access and progress.
+
+## Choose the schedule and rules for the previous group [#choose-the-schedule-and-rules-for-the-previous-group]
+
+| How the course starts | Settings |
+| --- | --- |
+| The whole cohort starts on the same day | Open portal lessons on a specific date, or schedule bot steps for an exact date. |
+| Each student starts when they join | Open portal lessons immediately or after a delay. In the bot, send the first step immediately and set delays for later steps. |
+
+Write down how long previous students should keep access and whether they should resume from where they left off. If the shared dates for lessons or steps change, set up a separate product for the new cohort. Changing the send time in a shared product may affect people already waiting for a step. If the schedule is relative to enrollment and the course rules stay the same, you can keep the same product and use a separate offer or link for the new intake.
+
+## Set up the product and enrollment for the new cohort [#set-up-the-product-and-enrollment-for-the-new-cohort]
+
+[Set when portal lessons open](/en/digital-products/how-to-create-an-in-the-portal-product/) or [schedule bot steps](/en/digital-products/steps/how-to-set-the-step-send-time/). Check the first lesson’s date, time, and time zone. In the [offer](/en/sales/offers/how-to-work-with-offers/), select the right product and [access period](/en/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/). Keep a separate link for the new intake.
+
+## Prepare the start message [#prepare-the-start-message]
+
+Tell students when the course starts, where to sign in, and how to get help. If the portal lesson sends a notification when it opens, check the text. For a one-off announcement, [filter your broadcast audience](/en/broadcasts/how-to-create-a-broadcast/) and confirm it contains the intended cohort.
+
+## Test both a new and a returning student [#test-both-a-new-and-a-returning-student]
+
+- With a new account, open the link and check the lesson dates, invitation, and access period. Wait for the first available lesson or step.
+- With an account that already started, check visible materials, [progress](/en/digital-products/how-to-view-subscriber-statistics-in-a-product/), and the access expiration date. If results differ from the rules you recorded, update the setup before sending the announcement.
+
+If a lesson is missing or a step doesn’t arrive, [open troubleshooting](/en/help/).
 
 # Launch a paid club or Telegram channel
 URL: /help-center-preview/en/guides/paid-community
@@ -19090,10 +19386,11 @@ Check access, payments, and message delivery, or contact support.
 
 ## What happened? [#what-happened]
 
-- **Payment went through, but the course didn’t open.** Students can [check their access after payment](/en/students/access-after-payment/). Authors can [check the order, offer contents, and subscriber profile](/en/sales/orders/paid-no-access/).
+- **Payment went through, but the course didn’t open.** Students can [check their access after payment](/en/students/access-after-payment/). Authors can [check the order, offer contents, and subscriber profile](/en/sales/orders/paid-no-access/). If the buyer paid on a different site, [grant access after external payment](/en/sales/offers/access-after-external-payment/).
 - **The course appears, but a lesson is locked.** Check the [lesson schedule and start date](/en/students/open-first-lesson/).
 - **A Telegram step didn’t arrive.** [Check the schedule and delivery status](/en/digital-products/steps/step-not-arriving/).
 - **A payment for the Zenedu platform failed.** [Check your Zenedu subscription payment method](/en/zenedu-overview/zenedu-plans-and-pricing/#h_e6fdbdcf68). For questions about a course payment, contact the course author.
+- **A video won’t play.** Ask the student which lesson and device they used. Open the lesson with a test account and [check the video in the lesson](/en/digital-products/lessons/how-to-add-a-video-to-a-lesson/).
 
 ## Get help [#get-help]
 
@@ -20308,6 +20605,25 @@ URL: /help-center-preview/en/sales
 - [How to accept payments in Zenedu](/en/sales/how-to-accept-payments-in-zenedu/)
 - [How to use coupons](/en/sales/how-to-use-coupons/)
 - [How to use UTM-tags](/en/sales/how-to-use-utm-tags/)
+
+# Grant access after external payment
+URL: /help-center-preview/en/sales/offers/access-after-external-payment
+
+Give a learner access after a purchase on another site and verify that the course opens.
+
+## Choose how to grant access [#choose-how-to-grant-access]
+
+For a small number of confirmed purchases, use a [link without payment](/en/sales/offers/access-links/). If purchases regularly come from an external provider, use an integration to grant the correct offer after payment confirmation. Check the external order and Zenedu access separately.
+
+## Prepare access [#prepare-access]
+
+1. Verify the purchase status with your external provider, the buyer’s details, and the product they ordered.
+2. In Zenedu, [select or create an offer](/en/sales/offers/how-to-work-with-offers/) with the correct product and duration. Create a link without payment, set its expiry and usage limits as needed, then share it with the buyer.
+3. If an integration grants access, verify the mapping from the external item to the offer and confirm that repeated notifications for the same payment only grant access once. [API and webhook reference](/en/integrations/zenedu-api-webhooks/).
+
+## Verify access [#verify-access]
+
+Open the subscriber profile to check the product and access period. Ask the student to [open the first lesson](/en/students/open-first-lesson/). Use the record in the external system to confirm payment and the Zenedu profile to confirm access.
 
 # Access links
 URL: /help-center-preview/en/sales/offers/access-links
@@ -21811,11 +22127,13 @@ Sign in, open a lesson, get access after payment, or manage a subscription.
 # Open your first lesson
 URL: /help-center-preview/en/students/open-first-lesson
 
-Find the lesson in the course library or receive the first step in Telegram.
+If a student can’t see a lesson, check access, sign-in, and the start date.
 
 1. Open the author’s invitation or the link from your confirmation message.
 2. If you see a library, select your course and open the first available lesson. If the course sends lessons as messages, check your chat with the bot or the course menu if the author added one.
 3. If the lesson is locked, check the course start date. Some lessons open on a schedule or after you finish the previous one.
+
+## If a student can’t see a lesson [#if-a-student-cant-see-a-lesson]
 
 If the course itself is missing, [check your access after payment](/en/students/access-after-payment/). If the lesson should already be open, send the course name and a screenshot to the author.
 
