@@ -38,14 +38,14 @@ Orders and recurring subscriptions are available to view and analyze. Revoking p
 
 You need a Zenedu account and an AI service that supports remote MCP servers and OAuth. The MCP server is included in your Zenedu plan. The AI service is billed under its own terms. MCP does not expand your plan’s capabilities: Pro features still require Pro when used through an agent.
 
-The connection gives the agent access to the selected project within your permissions. Create a separate connection for another project. Step-by-step instructions for supported clients are available in the [MCP documentation](https://api.zenedu.io/en/mcp-server). Team members connect using their own accounts and work within the permissions granted to them.
+The connection gives the agent access to the selected project within your permissions. Create a separate connection for another project. Step-by-step instructions for supported clients are available in the [MCP documentation](https://api.zenedu.io/mcp-server). Team members connect using their own accounts and work within the permissions granted to them.
 
 ---
 
 ## **How to set up** [#h_3159533621]
 
 1. In Zenedu, open **Settings → Account → MCP**.
-2. In the **Connections** section, click **Copy prompt** and send the copied prompt to your AI agent. The agent will help set up the connection. If your AI service requires manual setup, open the [setup guide](https://api.zenedu.io/en/mcp-server) and follow the instructions for your service.
+2. In the **Connections** section, click **Copy prompt** and send the copied prompt to your AI agent. The agent will help set up the connection. If your AI service requires manual setup, open the [setup guide](https://api.zenedu.io/mcp-server) and follow the instructions for your service.
 
    ![Connections and Copy prompt in MCP settings](</help-center-preview/_next/static/media/e641c770d3f483569ccc2ce.3iddse-w_shvp.jpg>)
 3. Follow your AI agent’s setup steps and approve adding the MCP server if prompted. The agent or AI service will open the Zenedu sign-in page in your browser. Sign in to your Zenedu account if you are not already signed in.
@@ -205,7 +205,7 @@ Yes. Each team member connects using their own account and receives access withi
 <details>
 <summary id="mcp-faq-tools">What if the tools do not appear after sign-in?</summary>
 
-Refresh the MCP server list in your AI service or start a new session. If an action is still unavailable, check your user permissions, Zenedu plan, and the AI service’s capabilities. If you are asked to sign in again, reauthorize the connection. Client-specific setup instructions are available in the [MCP documentation](https://api.zenedu.io/en/mcp-server).
+Refresh the MCP server list in your AI service or start a new session. If an action is still unavailable, check your user permissions, Zenedu plan, and the AI service’s capabilities. If you are asked to sign in again, reauthorize the connection. Client-specific setup instructions are available in the [MCP documentation](https://api.zenedu.io/mcp-server).
 </details>
 
 <details>
@@ -222,4 +222,4 @@ In Zenedu, open **Settings → Account → MCP** and revoke the relevant connect
 
 ---
 
-[MCP Documentation →](https://api.zenedu.io/en/mcp-server) · [API Documentation →](https://api.zenedu.io/en)
+[MCP Documentation →](https://api.zenedu.io/mcp-server) · [API Documentation →](https://api.zenedu.io/)

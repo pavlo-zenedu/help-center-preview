@@ -8,4 +8,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"broadcasts/how-to-create-a-broadcast","s":[]},"h":131136,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"uk","s":["fonts","llms-full.txt","llms.mdx","llms.txt","og","search-index.json"]},"h":393216,"c":"$Q2"}]]
-0:{"b":"CRJq_43UCZajL6i0LsfNw","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"Hc3cNtquaeooRl3JJjFit","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

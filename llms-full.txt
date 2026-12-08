@@ -3885,6 +3885,36 @@ URL: /help-center-preview/ru/guides/collect-contacts
 
 Если шаг не пришёл, [проверьте отправку шага](/ru/digital-products/steps/step-not-arriving/).
 
+# Подключить ИИ к Zenedu
+URL: /help-center-preview/ru/guides/connect-ai
+
+Подключите ИИ через MCP, чтобы создавать курсы и управлять проектом из чата.
+
+## Выберите первую задачу [#выберите-первую-задачу]
+
+- **Создать курс.** Передайте ИИ-агенту программу и попросите собрать в Zenedu черновик с уроками.
+- **Управлять проектом.** Попросите проверить, какие уроки опубликованы и когда они открываются. По итогам проверки выберите, какие настройки изменить.
+
+## Подключите MCP [#подключите-mcp]
+
+Выберите ИИ-сервис с поддержкой удалённых MCP-серверов и OAuth. В Zenedu откройте **Настройки → Аккаунт → MCP**, нажмите **Скопировать промпт** и отправьте его своему ИИ-агенту. Когда откроется страница авторизации, проверьте аккаунт, выберите нужный проект и нажмите **Разрешить доступ**. Агент получит доступ в пределах ваших прав в этом проекте.
+
+Если нужна ручная настройка, откройте [инструкцию по подключению Zenedu MCP](/ru/integrations/zenedu-mcp/#h_ae4a96f85a).
+
+## Проверьте подключение [#проверьте-подключение]
+
+> Покажи список ботов, к которым у тебя есть доступ. Пока только просмотр.
+
+Убедитесь, что в списке есть бот нужного проекта. Укажите его название в следующем запросе, чтобы агент знал, где создать курс или проверить настройки.
+
+## Соберите черновик и откройте его в Zenedu [#соберите-черновик-и-откройте-его-в-zenedu]
+
+> В боте [название бота] создай выключенный продукт «В кабинете» с названием [название курса]. Добавь два скрытых урока по этой программе: [программа]. Напиши, что получилось и где это найти.
+
+Откройте **Продукты** у выбранного бота и проверьте название курса, порядок и видимость уроков. При работе с действующим курсом попросите агента перечислить изменения, которые он собирается внести, и после выполнения сверьте настройки в кабинете. Перед созданием рассылки или автоматизации согласуйте получателей, условия и действия.
+
+[Другие примеры запросов для работы с Zenedu MCP](/ru/integrations/zenedu-mcp/#h_bea0b8d8f9).
+
 # Запустить и продать первый курс
 URL: /help-center-preview/ru/guides/first-course
 
@@ -11630,6 +11660,36 @@ URL: /help-center-preview/uk/guides/collect-contacts
 
 Якщо крок не надійшов, [перевірте надсилання кроку](/uk/digital-products/steps/step-not-arriving/).
 
+# Підключити ШІ до Zenedu
+URL: /help-center-preview/uk/guides/connect-ai
+
+Підключіть ШІ через MCP, щоб створювати курси й керувати проєктом із чату.
+
+## Виберіть першу задачу [#виберіть-першу-задачу]
+
+- **Створити курс.** Передайте ШІ-агенту програму й попросіть зібрати в Zenedu чернетку з уроками.
+- **Керувати проєктом.** Попросіть перевірити, які уроки опубліковано й коли вони відкриваються. За результатом перевірки виберіть, які налаштування змінити.
+
+## Підключіть MCP [#підключіть-mcp]
+
+Виберіть ШІ-сервіс із підтримкою віддалених MCP-серверів і OAuth. У Zenedu відкрийте **Налаштування → Акаунт → MCP**, натисніть **Скопіювати промпт** і надішліть його своєму ШІ-агенту. Коли відкриється сторінка авторизації, перевірте акаунт, виберіть потрібний проєкт і натисніть **Дозволити доступ**. Агент отримає доступ у межах ваших прав у цьому проєкті.
+
+Якщо потрібне ручне налаштування, відкрийте [інструкцію з підключення Zenedu MCP](/uk/integrations/zenedu-mcp/#h_15446bbd4b).
+
+## Перевірте підключення [#перевірте-підключення]
+
+> Покажи список ботів, до яких у тебе є доступ. Поки лише перегляд.
+
+Переконайтеся, що в списку є бот потрібного проєкту. Вкажіть його назву в наступному запиті, щоб агент знав, де створити курс або перевірити налаштування.
+
+## Зберіть чернетку й відкрийте її в Zenedu [#зберіть-чернетку-й-відкрийте-її-в-zenedu]
+
+> У боті [назва бота] створи вимкнений продукт «У кабінеті» з назвою [назва курсу]. Додай два приховані уроки за цією програмою: [програма]. Напиши, що вдалося зробити і де це знайти.
+
+Відкрийте **Продукти** у вибраному боті й перевірте назву курсу, порядок і видимість уроків. Під час роботи з чинним курсом попросіть агента перелічити заплановані зміни, а після виконання звірте налаштування в кабінеті. Перед створенням розсилки або автоматизації погодьте одержувачів, умови й дії.
+
+[Інші приклади запитів для роботи із Zenedu MCP](/uk/integrations/zenedu-mcp/#h_62c6829d3c).
+
 # Запустити й продати перший курс
 URL: /help-center-preview/uk/guides/first-course
 
@@ -19267,6 +19327,36 @@ In [Automations](/en/automations/how-to-set-up-automations/), choose **Order pai
 
 If a step is missing, [troubleshoot delivery](/en/digital-products/steps/step-not-arriving/).
 
+# Connect AI to Zenedu
+URL: /help-center-preview/en/guides/connect-ai
+
+Connect AI through MCP to create courses and manage your project from a chat.
+
+## Choose your first task [#choose-your-first-task]
+
+- **Create a course.** Share your outline with the AI agent and ask it to build a draft with lessons in Zenedu.
+- **Manage your project.** Ask the agent to check which lessons are published and when they open. Use the results to decide which settings to change.
+
+## Connect MCP [#connect-mcp]
+
+Choose an AI service that supports remote MCP servers and OAuth. In Zenedu, go to **Settings → Account → MCP**, click **Copy prompt**, and send it to your AI agent. When the authorization page opens, check the account, select your project, then click **Allow access**. The agent can work in that project within your permissions.
+
+If your AI service requires manual setup, follow the [Zenedu MCP setup instructions](/en/integrations/zenedu-mcp/#h_3159533621).
+
+## Check the connection [#check-the-connection]
+
+> Show me the bots you can access. For now, just list them.
+
+Make sure the list includes the bot for your project. Name that bot in your next request so the agent knows where to create the course or check its settings.
+
+## Create a draft and review it in Zenedu [#create-a-draft-and-review-it-in-zenedu]
+
+> In the bot [bot name], create an inactive **In the portal** product called [course name]. Add two hidden lessons from this outline: [outline]. Tell me what you created and where to find it.
+
+Open **Products** for that bot. Check the course name, lesson order, and lesson visibility. When working on an existing course, ask the agent to list the proposed changes first, then verify the settings in Zenedu after it applies them. Agree on recipients, conditions, and actions before creating a broadcast or automation.
+
+[More prompts for working with Zenedu MCP](/en/integrations/zenedu-mcp/#h_947f1009c2).
+
 # Launch and sell your first course
 URL: /help-center-preview/en/guides/first-course
 
@@ -19924,14 +20014,14 @@ Orders and recurring subscriptions are available to view and analyze. Revoking p
 
 You need a Zenedu account and an AI service that supports remote MCP servers and OAuth. The MCP server is included in your Zenedu plan. The AI service is billed under its own terms. MCP does not expand your plan’s capabilities: Pro features still require Pro when used through an agent.
 
-The connection gives the agent access to the selected project within your permissions. Create a separate connection for another project. Step-by-step instructions for supported clients are available in the [MCP documentation](https://api.zenedu.io/en/mcp-server). Team members connect using their own accounts and work within the permissions granted to them.
+The connection gives the agent access to the selected project within your permissions. Create a separate connection for another project. Step-by-step instructions for supported clients are available in the [MCP documentation](https://api.zenedu.io/mcp-server). Team members connect using their own accounts and work within the permissions granted to them.
 
 ---
 
 ## **How to set up** [#h_3159533621]
 
 1. In Zenedu, open **Settings → Account → MCP**.
-2. In the **Connections** section, click **Copy prompt** and send the copied prompt to your AI agent. The agent will help set up the connection. If your AI service requires manual setup, open the [setup guide](https://api.zenedu.io/en/mcp-server) and follow the instructions for your service.
+2. In the **Connections** section, click **Copy prompt** and send the copied prompt to your AI agent. The agent will help set up the connection. If your AI service requires manual setup, open the [setup guide](https://api.zenedu.io/mcp-server) and follow the instructions for your service.
 
    ![Connections and Copy prompt in MCP settings](</help-center-preview/_next/static/media/e641c770d3f483569ccc2ce.3iddse-w_shvp.jpg>)
 3. Follow your AI agent’s setup steps and approve adding the MCP server if prompted. The agent or AI service will open the Zenedu sign-in page in your browser. Sign in to your Zenedu account if you are not already signed in.
@@ -20091,7 +20181,7 @@ Yes. Each team member connects using their own account and receives access withi
 <details>
 <summary id="mcp-faq-tools">What if the tools do not appear after sign-in?</summary>
 
-Refresh the MCP server list in your AI service or start a new session. If an action is still unavailable, check your user permissions, Zenedu plan, and the AI service’s capabilities. If you are asked to sign in again, reauthorize the connection. Client-specific setup instructions are available in the [MCP documentation](https://api.zenedu.io/en/mcp-server).
+Refresh the MCP server list in your AI service or start a new session. If an action is still unavailable, check your user permissions, Zenedu plan, and the AI service’s capabilities. If you are asked to sign in again, reauthorize the connection. Client-specific setup instructions are available in the [MCP documentation](https://api.zenedu.io/mcp-server).
 </details>
 
 <details>
@@ -20108,7 +20198,7 @@ In Zenedu, open **Settings → Account → MCP** and revoke the relevant connect
 
 ---
 
-[MCP Documentation →](https://api.zenedu.io/en/mcp-server) · [API Documentation →](https://api.zenedu.io/en)
+[MCP Documentation →](https://api.zenedu.io/mcp-server) · [API Documentation →](https://api.zenedu.io/)
 
 # How to add Mini App to the home screen
 URL: /help-center-preview/en/mini-app/how-to-add-mini-app-to-the-home-screen
