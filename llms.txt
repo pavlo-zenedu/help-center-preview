@@ -7,7 +7,7 @@
   - [Собрать контакты и предложить курс](/help-center-preview/llms.mdx/ru/guides/collect-contacts.md): Выдайте PDF после регистрации и остановите серию для тех, кто купил курс.
   - [Запустить новый поток курса](/help-center-preview/llms.mdx/ru/guides/new-cohort.md): Задайте расписание для новичков и проверьте доступ и прогресс предыдущей группы.
   - [Перенести проект на Zenedu](/help-center-preview/llms.mdx/ru/guides/move-to-zenedu.md): Разделите контент, аудиторию, доступ и платежи, затем проверьте переезд на небольшой группе.
-  - [Подключить ИИ к Zenedu](/help-center-preview/llms.mdx/ru/guides/connect-ai.md): Подключите ИИ через MCP, чтобы создавать курсы и управлять проектом из чата.
+  - [Подключить ИИ к Zenedu](/help-center-preview/llms.mdx/ru/guides/connect-ai.md): Подключите ChatGPT, Claude или другую ИИ-модель через MCP, чтобы создавать курсы и управлять проектом из чата.
   - [Выбрать формат курса](/help-center-preview/llms.mdx/ru/guides/choose-course-format.md): Сравните библиотеку уроков в кабинете и сообщения в Telegram.
 - Для учеников
   - [Для учеников](/help-center-preview/llms.mdx/ru/students.md): Вход, первый урок, доступ после оплаты и управление подпиской.
@@ -173,7 +173,7 @@
   - [Зібрати контакти й запропонувати курс](/help-center-preview/llms.mdx/uk/guides/collect-contacts.md): Видайте PDF після реєстрації та зупиніть серію для тих, хто купив курс.
   - [Запустити новий потік курсу](/help-center-preview/llms.mdx/uk/guides/new-cohort.md): Задайте розклад для новачків і перевірте доступ та прогрес попередньої групи.
   - [Перенести проєкт на Zenedu](/help-center-preview/llms.mdx/uk/guides/move-to-zenedu.md): Розділіть контент, аудиторію, доступ і платежі, а потім перевірте переїзд із малою групою.
-  - [Підключити ШІ до Zenedu](/help-center-preview/llms.mdx/uk/guides/connect-ai.md): Підключіть ШІ через MCP, щоб створювати курси й керувати проєктом із чату.
+  - [Підключити ШІ до Zenedu](/help-center-preview/llms.mdx/uk/guides/connect-ai.md): Підключіть ChatGPT, Claude або іншу ШІ-модель через MCP, щоб створювати курси й керувати проєктом із чату.
   - [Вибрати формат курсу](/help-center-preview/llms.mdx/uk/guides/choose-course-format.md): Порівняйте бібліотеку уроків у кабінеті та повідомлення в Telegram.
 - Для учнів
   - [Для учнів](/help-center-preview/llms.mdx/uk/students.md): Вхід, перший урок, доступ після оплати й керування підпискою.
@@ -339,7 +339,7 @@
   - [Collect contacts and offer a course](/help-center-preview/llms.mdx/en/guides/collect-contacts.md): Send a PDF after signup and stop the sequence for people who buy the course.
   - [Start a new course cohort](/help-center-preview/llms.mdx/en/guides/new-cohort.md): Set the schedule for new students and check the previous group’s access and progress.
   - [Move a project to Zenedu](/help-center-preview/llms.mdx/en/guides/move-to-zenedu.md): Plan content, audience, access, and payments separately, then test with a small group.
-  - [Connect AI to Zenedu](/help-center-preview/llms.mdx/en/guides/connect-ai.md): Connect AI through MCP to create courses and manage your project from a chat.
+  - [Connect AI to Zenedu](/help-center-preview/llms.mdx/en/guides/connect-ai.md): Connect ChatGPT, Claude, or another AI model through MCP to create courses and manage your project from a chat.
   - [Choose a course format](/help-center-preview/llms.mdx/en/guides/choose-course-format.md): Compare a lesson library in the portal with messages in Telegram.
 - For students
   - [For students](/help-center-preview/llms.mdx/en/students.md): Sign in, open a lesson, get access after payment, or manage a subscription.

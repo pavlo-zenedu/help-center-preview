@@ -1,4 +1,4 @@
-:HL["/help-center-preview/_next/static/chunks/342aq576wcvts.css","style"]
+:HL["/help-center-preview/_next/static/chunks/10jtbm10dmelt.css","style"]
 :HL["/help-center-preview/_next/static/chunks/29aplpmgypggf.css","style"]
 :HL["/help-center-preview/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/help-center-preview/_next/static/media/76b70a1dbe058eb5-s.p.1y4-pdgsjb-pw.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -8,4 +8,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"mini-app/how-to-add-mini-app-to-the-home-screen","s":[]},"h":131136,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"ru","s":["fonts","llms-full.txt","llms.mdx","llms.txt","og","search-index.json"]},"h":393216,"c":"$Q2"}]]
-0:{"b":"U6KxnLWgHWvaZSGp4M3jj","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"QOtm36fMDeQveVpLpZSoC","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

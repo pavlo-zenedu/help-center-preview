@@ -3888,7 +3888,7 @@ URL: /help-center-preview/ru/guides/collect-contacts
 # Подключить ИИ к Zenedu
 URL: /help-center-preview/ru/guides/connect-ai
 
-Подключите ИИ через MCP, чтобы создавать курсы и управлять проектом из чата.
+Подключите ChatGPT, Claude или другую ИИ-модель через MCP, чтобы создавать курсы и управлять проектом из чата.
 
 ## Выберите первую задачу [#выберите-первую-задачу]
 
@@ -11663,7 +11663,7 @@ URL: /help-center-preview/uk/guides/collect-contacts
 # Підключити ШІ до Zenedu
 URL: /help-center-preview/uk/guides/connect-ai
 
-Підключіть ШІ через MCP, щоб створювати курси й керувати проєктом із чату.
+Підключіть ChatGPT, Claude або іншу ШІ-модель через MCP, щоб створювати курси й керувати проєктом із чату.
 
 ## Виберіть першу задачу [#виберіть-першу-задачу]
 
@@ -19330,7 +19330,7 @@ If a step is missing, [troubleshoot delivery](/en/digital-products/steps/step-no
 # Connect AI to Zenedu
 URL: /help-center-preview/en/guides/connect-ai
 
-Connect AI through MCP to create courses and manage your project from a chat.
+Connect ChatGPT, Claude, or another AI model through MCP to create courses and manage your project from a chat.
 
 ## Choose your first task [#choose-your-first-task]
 

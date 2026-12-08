@@ -1,7 +1,7 @@
 # Connect AI to Zenedu
 URL: /help-center-preview/en/guides/connect-ai
 
-Connect AI through MCP to create courses and manage your project from a chat.
+Connect ChatGPT, Claude, or another AI model through MCP to create courses and manage your project from a chat.
 
 ## Choose your first task [#choose-your-first-task]
 
