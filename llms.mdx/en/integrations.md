@@ -1,6 +1,5 @@
 # Integrations
 URL: /help-center-preview/en/integrations
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/integrations/index.mdx
 
 - [Zenedu API &amp; Webhooks](/en/integrations/zenedu-api-webhooks/)
 - [How to integrate Zenedu with Zapier apps](/en/integrations/how-to-integrate-zenedu-with-zapier-apps/)

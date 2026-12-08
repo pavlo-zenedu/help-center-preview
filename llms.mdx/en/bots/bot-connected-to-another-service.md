@@ -1,6 +1,5 @@
 # The bot is connected to another service
 URL: /help-center-preview/en/bots/bot-connected-to-another-service
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/bots/bot-connected-to-another-service.mdx
 
 Zenedu stops the bot when the Telegram webhook no longer points to Zenedu.
 

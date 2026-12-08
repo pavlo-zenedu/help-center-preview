@@ -1,6 +1,5 @@
 # Как добавить модули
 URL: /help-center-preview/ru/digital-products/how-to-add-modules
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/how-to-add-modules.mdx
 
 ## **Зачем нужны модули** [#h_7bbf40b5b4]
 

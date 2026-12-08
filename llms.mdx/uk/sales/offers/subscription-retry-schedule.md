@@ -1,6 +1,5 @@
 # Повторні списання за підпискою
 URL: /help-center-preview/uk/sales/offers/subscription-retry-schedule
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/offers/subscription-retry-schedule.mdx
 
 Як Zenedu обирає дні повторних спроб після невдалого планового списання.
 

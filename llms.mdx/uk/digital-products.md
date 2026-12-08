@@ -1,6 +1,5 @@
 # Цифрові продукти
 URL: /help-center-preview/uk/digital-products
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/index.mdx
 
 - [Кроки](/uk/digital-products/steps/)
 - [Уроки](/uk/digital-products/lessons/)

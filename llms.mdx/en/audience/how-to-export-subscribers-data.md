@@ -1,6 +1,5 @@
 # How to export subscribers' data
 URL: /help-center-preview/en/audience/how-to-export-subscribers-data
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/audience/how-to-export-subscribers-data.mdx
 
 With this feature, you can export a list of your subscribers and orders from your bot.  
 ​

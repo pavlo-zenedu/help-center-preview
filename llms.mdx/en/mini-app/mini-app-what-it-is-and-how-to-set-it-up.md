@@ -1,6 +1,5 @@
 # Mini App: what it is and how to set it up
 URL: /help-center-preview/en/mini-app/mini-app-what-it-is-and-how-to-set-it-up
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/mini-app/mini-app-what-it-is-and-how-to-set-it-up.mdx
 
 A **Mini App** in Zenedu brings learning, materials, and subscriptions together inside Telegram. The selected payment provider may open its own payment page.
 

@@ -1,6 +1,5 @@
 # Zenedu features
 URL: /help-center-preview/en/zenedu-overview/zenedu-features
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/zenedu-overview/zenedu-features.mdx
 
 Zenedu is a platform for selling content and delivering learning in Telegram: courses, subscriptions, payments, and automatic access.
 

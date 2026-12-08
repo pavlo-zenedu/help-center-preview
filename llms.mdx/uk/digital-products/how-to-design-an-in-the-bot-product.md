@@ -1,6 +1,5 @@
 # Як оформляти продукт «У боті»
 URL: /help-center-preview/uk/digital-products/how-to-design-an-in-the-bot-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/how-to-design-an-in-the-bot-product.mdx
 
 ### Юзернейм бота [#h_7c677ed126]
 

@@ -1,6 +1,5 @@
 # How to ban a bot from subscribing
 URL: /help-center-preview/en/bots/how-to-ban-a-bot-from-subscribing
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/bots/how-to-ban-a-bot-from-subscribing.mdx
 
 This setting helps reduce unwanted direct subscriptions, for example from spam accounts. It does not replace content-access settings.
 

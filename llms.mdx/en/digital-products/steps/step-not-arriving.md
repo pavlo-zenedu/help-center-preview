@@ -1,6 +1,5 @@
 # A step is not arriving: what to check
 URL: /help-center-preview/en/digital-products/steps/step-not-arriving
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/step-not-arriving.mdx
 
 Check the preview, the bot and product status, the send condition, and the attachments.
 

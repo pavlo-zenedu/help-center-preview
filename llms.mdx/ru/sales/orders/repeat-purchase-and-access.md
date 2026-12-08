@@ -1,6 +1,5 @@
 # Повторная покупка и доступ ученика
 URL: /help-center-preview/ru/sales/orders/repeat-purchase-and-access
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/orders/repeat-purchase-and-access.mdx
 
 Новая оплата продлевает доступ и не запускает завершённый продукт с начала.
 

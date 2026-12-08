@@ -1,6 +1,5 @@
 # Бот прив’язаний до іншого сервісу
 URL: /help-center-preview/uk/bots/bot-connected-to-another-service
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/bots/bot-connected-to-another-service.mdx
 
 Zenedu зупиняє бота, якщо вебхук Telegram вказує не на Zenedu.
 

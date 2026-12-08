@@ -1,6 +1,5 @@
 # Як приховати вкладення під спойлер
 URL: /help-center-preview/uk/digital-products/steps/how-to-hide-an-attachment-under-a-spoiler
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/how-to-hide-an-attachment-under-a-spoiler.mdx
 
 > **Ця стаття актуальна для вас, якщо у вас продукт «У боті».**
 >

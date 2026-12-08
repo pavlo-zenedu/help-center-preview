@@ -1,6 +1,5 @@
 # Google Tag Manager
 URL: /help-center-preview/en/integrations/google-tag-manager
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/integrations/google-tag-manager.mdx
 
 Google Tag Manager allows you to manage JS codes on your website. It is a free tool that allows you to quickly and easily manage tags on your website or mobile app without having to tamper with the code.
 

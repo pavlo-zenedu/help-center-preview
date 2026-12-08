@@ -1,6 +1,5 @@
 # Цифровые продукты
 URL: /help-center-preview/ru/digital-products
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/index.mdx
 
 - [Шаги](/ru/digital-products/steps/)
 - [Уроки](/ru/digital-products/lessons/)

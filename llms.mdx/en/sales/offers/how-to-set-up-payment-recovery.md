@@ -1,6 +1,5 @@
 # How to set up payment recovery
 URL: /help-center-preview/en/sales/offers/how-to-set-up-payment-recovery
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/offers/how-to-set-up-payment-recovery.mdx
 
 If your subscriber has not completed the payment process — you can set up to send a notification reminding them to pay.  
 ​  

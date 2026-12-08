@@ -1,6 +1,5 @@
 # Как собирать контакты подписчиков
 URL: /help-center-preview/ru/funnels/how-to-collect-contacts-of-subscribers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/funnels/how-to-collect-contacts-of-subscribers.mdx
 
 ## Как работает запрос контактов у подписчиков [#h_9a27b497d6]
 

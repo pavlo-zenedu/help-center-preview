@@ -1,6 +1,5 @@
 # Zenedu API & Webhooks
 URL: /help-center-preview/en/integrations/zenedu-api-webhooks
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/integrations/zenedu-api-webhooks.mdx
 
 Connect Zenedu to other services using API and webhooks.
 

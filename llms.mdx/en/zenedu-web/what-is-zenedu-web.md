@@ -1,6 +1,5 @@
 # What is Zenedu Web
 URL: /help-center-preview/en/zenedu-web/what-is-zenedu-web
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/zenedu-web/what-is-zenedu-web.mdx
 
 **Zenedu Web** is a web platform where your students can undergo training through a regular browser: from a computer, tablet, or phone.
 

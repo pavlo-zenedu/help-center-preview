@@ -1,6 +1,5 @@
 # Как работать с тарифами
 URL: /help-center-preview/ru/sales/offers/how-to-work-with-offers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/offers/how-to-work-with-offers.mdx
 
 Тариф в Zenedu определяет, к каким продуктам, каналам и группам подписчик получит доступ и на каких условиях.
 

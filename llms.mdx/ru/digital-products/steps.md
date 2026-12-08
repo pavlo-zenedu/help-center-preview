@@ -1,6 +1,5 @@
 # Шаги
 URL: /help-center-preview/ru/digital-products/steps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/index.mdx
 
 - [Как работать с шагами](/ru/digital-products/steps/how-to-work-with-steps/)
 - [Шаг не приходит подписчику: что проверить](/ru/digital-products/steps/step-not-arriving/)

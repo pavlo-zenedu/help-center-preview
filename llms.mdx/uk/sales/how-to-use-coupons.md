@@ -1,6 +1,5 @@
 # Як використовувати промокод
 URL: /help-center-preview/uk/sales/how-to-use-coupons
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/how-to-use-coupons.mdx
 
 Для налаштування промокоду виконайте наступне:
 

@@ -1,6 +1,5 @@
 # Інтеграція Google Sheets
 URL: /help-center-preview/uk/integrations/google-sheets
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/integrations/google-sheets.mdx
 
 Інтеграція Zenedu з Google Таблицями дозволяє повністю автоматизувати збір даних про ваших користувачів та продажі. Тепер нові замовлення, оплати, підписки та прогрес студентів по уроках миттєво потраплятимуть до таблиці **без ручного копіювання та експорту**, допомагаючи вам вести аналітику в реальному часі.
 

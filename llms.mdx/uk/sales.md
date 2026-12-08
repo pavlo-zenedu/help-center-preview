@@ -1,6 +1,5 @@
 # Продажі
 URL: /help-center-preview/uk/sales
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/index.mdx
 
 - [Магазин](/uk/sales/store/)
 - [Тарифи](/uk/sales/offers/)

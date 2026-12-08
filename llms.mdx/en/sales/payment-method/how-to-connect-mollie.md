@@ -1,6 +1,5 @@
 # How to connect Mollie
 URL: /help-center-preview/en/sales/payment-method/how-to-connect-mollie
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/payment-method/how-to-connect-mollie.mdx
 
 To connect Mollie to Zenedu, you need to:
 

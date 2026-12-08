@@ -1,6 +1,5 @@
 # What is a funnel in Zenedu
 URL: /help-center-preview/en/get-started/what-is-a-funnel-in-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/get-started/what-is-a-funnel-in-zenedu.mdx
 
 Funnels are a marketing tool on our platform designed for multi-step audience warming. They are launched before the main product to engage users, allow them to see the value of your core offering, and remind them about it.
 

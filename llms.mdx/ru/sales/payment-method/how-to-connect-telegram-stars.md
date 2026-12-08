@@ -1,6 +1,5 @@
 # Как подключить Telegram Stars
 URL: /help-center-preview/ru/sales/payment-method/how-to-connect-telegram-stars
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/payment-method/how-to-connect-telegram-stars.mdx
 
 Telegram представил новую валюту – Telegram Stars, благодаря которой разработчики чат-ботов могут принимать платежи за цифровые товары и услуги.
 

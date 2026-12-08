@@ -1,6 +1,5 @@
 # Как отвечать на сообщения в Telegram
 URL: /help-center-preview/ru/chats/how-to-reply-to-messages-from-subscribers-in-telegram
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chats/how-to-reply-to-messages-from-subscribers-in-telegram.mdx
 
 На сообщения подписчиков можно отвечать прямо в Telegram. В Zenedu откройте «Настройки → Аккаунт → Уведомления» и включите «Новые сообщения» в блоке «Чаты».
 

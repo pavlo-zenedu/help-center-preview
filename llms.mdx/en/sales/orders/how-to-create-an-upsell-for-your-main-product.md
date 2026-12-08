@@ -1,6 +1,5 @@
 # How to create an upsell for your main product
 URL: /help-center-preview/en/sales/orders/how-to-create-an-upsell-for-your-main-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/orders/how-to-create-an-upsell-for-your-main-product.mdx
 
 An important element of your marketing funnel is upselling additional products to your main offering. For example, you may have a core course and want to sell an additional module, consultation, or checklist separately. Let’s walk through how to set this up in Zenedu.
 

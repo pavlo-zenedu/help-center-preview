@@ -1,6 +1,5 @@
 # Як увімкнути сповіщення
 URL: /help-center-preview/uk/settings/how-to-enable-notifications
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/settings/how-to-enable-notifications.mdx
 
 Відкрийте «Налаштування → Акаунт → Сповіщення» та ввімкніть перемикачі біля подій, про які хочете отримувати сповіщення.
 

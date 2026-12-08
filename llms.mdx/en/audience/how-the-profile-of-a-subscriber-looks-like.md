@@ -1,6 +1,5 @@
 # How the profile of a subscriber looks like
 URL: /help-center-preview/en/audience/how-the-profile-of-a-subscriber-looks-like
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/audience/how-the-profile-of-a-subscriber-looks-like.mdx
 
 Subscriber profile — a section of the platform where you can view all relevant information on a particular subscriber.
 

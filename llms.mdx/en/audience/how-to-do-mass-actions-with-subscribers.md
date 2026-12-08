@@ -1,6 +1,5 @@
 # How to do mass actions with subscribers
 URL: /help-center-preview/en/audience/how-to-do-mass-actions-with-subscribers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/audience/how-to-do-mass-actions-with-subscribers.mdx
 
 Mass actions are a handy tool for managing your subscribers.
 

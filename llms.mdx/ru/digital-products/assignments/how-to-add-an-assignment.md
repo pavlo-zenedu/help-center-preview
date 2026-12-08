@@ -1,6 +1,5 @@
 # Как добавить задание
 URL: /help-center-preview/ru/digital-products/assignments/how-to-add-an-assignment
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/assignments/how-to-add-an-assignment.mdx
 
 > Добавить шаг «Задание» можно только в продукт «Бот»
 

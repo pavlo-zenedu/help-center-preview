@@ -1,6 +1,5 @@
 # Як надіслати повідомлення підписнику
 URL: /help-center-preview/uk/chats/how-to-send-a-message-to-a-specific-subscriber
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chats/how-to-send-a-message-to-a-specific-subscriber.mdx
 
 1. Відкрийте профіль підписника, якому ви бажаєте написати повідомлення та натисніть на кнопку **«Почати чат»:**  
 ​

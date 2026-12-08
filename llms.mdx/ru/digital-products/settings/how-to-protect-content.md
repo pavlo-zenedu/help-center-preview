@@ -1,6 +1,5 @@
 # Как защитить контент
 URL: /help-center-preview/ru/digital-products/settings/how-to-protect-content
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/settings/how-to-protect-content.mdx
 
 > **В продукте «В кабинете» можно отдельно включить «Защиту от копирования текста» в настройках продукта. По умолчанию она выключена.** Все уроки и материалы, которые вы добавляете в уроки, будут защищены от скачивания и копирования ссылки на урок или курс.
 

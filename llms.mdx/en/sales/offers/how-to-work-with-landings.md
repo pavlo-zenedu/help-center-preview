@@ -1,6 +1,5 @@
 # How to work with landings
 URL: /help-center-preview/en/sales/offers/how-to-work-with-landings
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/offers/how-to-work-with-landings.mdx
 
 With this feature, you now have the ability to accept payments outside of the bot. And present your project to your future subscribers.
 

@@ -1,6 +1,5 @@
 # How to set up an invite message to a group or channel
 URL: /help-center-preview/en/chanels-groups/how-to-set-up-an-invite-message-to-a-group-or-channel
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/chanels-groups/how-to-set-up-an-invite-message-to-a-group-or-channel.mdx
 
 This feature is needed to send the customer an invitation to a group or channel after payment.
 

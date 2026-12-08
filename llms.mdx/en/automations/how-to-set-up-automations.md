@@ -1,6 +1,5 @@
 # How to set up automations
 URL: /help-center-preview/en/automations/how-to-set-up-automations
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/automations/how-to-set-up-automations.mdx
 
 With this section you can customize rules when performing various actions. This will help you automate routine tasks in a few clicks.
 

@@ -1,6 +1,5 @@
 # Как включить автоответ в нерабочее время
 URL: /help-center-preview/ru/settings/how-to-enable-away-message
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/settings/how-to-enable-away-message.mdx
 
 В боте существует возможность создать автоответ на сообщения от подписчиков, которые приходят в ваше нерабочее время.
 

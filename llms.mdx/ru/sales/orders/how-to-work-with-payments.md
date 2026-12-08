@@ -1,6 +1,5 @@
 # Как работать с заказами
 URL: /help-center-preview/ru/sales/orders/how-to-work-with-payments
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/orders/how-to-work-with-payments.mdx
 
 Заказы — раздел, который позволяет просматривать статистику по покупкам внутри бота.  
 ​

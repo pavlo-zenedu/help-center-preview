@@ -1,6 +1,5 @@
 # Як додати ручний спосіб оплати
 URL: /help-center-preview/uk/sales/payment-method/how-to-add-a-manual-payment-method
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/payment-method/how-to-add-a-manual-payment-method.mdx
 
 Ручний спосіб оплати дає змогу приймати перекази на банківську картку, IBAN, криптогаманець або за іншими реквізитами. Після переказу підписник надсилає квитанцію, а ви перевіряєте її та підтверджуєте оплату в Zenedu.
 

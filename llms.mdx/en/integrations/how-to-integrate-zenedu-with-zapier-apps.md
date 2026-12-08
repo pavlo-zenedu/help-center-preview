@@ -1,6 +1,5 @@
 # How to integrate Zenedu with Zapier apps
 URL: /help-center-preview/en/integrations/how-to-integrate-zenedu-with-zapier-apps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/integrations/how-to-integrate-zenedu-with-zapier-apps.mdx
 
 Use Zapier to pass data from Zenedu to another app. For example, you can add new orders to a spreadsheet or send subscriber contacts to a CRM.
 

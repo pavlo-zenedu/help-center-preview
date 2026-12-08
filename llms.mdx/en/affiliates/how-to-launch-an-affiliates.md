@@ -1,6 +1,5 @@
 # How to launch an affiliates
 URL: /help-center-preview/en/affiliates/how-to-launch-an-affiliates
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/affiliates/how-to-launch-an-affiliates.mdx
 
 **Affiliate Program** — a marketing tool you can use to increase your revenue in Zenedu.  
 ​

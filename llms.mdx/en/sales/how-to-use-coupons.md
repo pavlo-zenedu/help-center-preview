@@ -1,6 +1,5 @@
 # How to use coupons
 URL: /help-center-preview/en/sales/how-to-use-coupons
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/how-to-use-coupons.mdx
 
 To set up a coupon, do the following:
 

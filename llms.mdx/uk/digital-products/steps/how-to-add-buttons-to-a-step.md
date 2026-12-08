@@ -1,6 +1,5 @@
 # Як додати кнопки до кроку
 URL: /help-center-preview/uk/digital-products/steps/how-to-add-buttons-to-a-step
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/how-to-add-buttons-to-a-step.mdx
 
 Ця стаття актуальна для продуктів **«Бот»**. Для продуктів **«Додаток»** вона не підходить. Докладніше — у статті [«Типи продуктів у Zenedu»](/uk/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot/).
 

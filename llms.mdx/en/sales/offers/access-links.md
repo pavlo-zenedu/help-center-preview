@@ -1,6 +1,5 @@
 # Access links
 URL: /help-center-preview/en/sales/offers/access-links
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/offers/access-links.mdx
 
 An access link gives a subscriber free access to the products, channels, and groups included in an offer.
 

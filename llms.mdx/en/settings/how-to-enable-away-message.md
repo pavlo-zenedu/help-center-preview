@@ -1,6 +1,5 @@
 # How to enable "Away message"
 URL: /help-center-preview/en/settings/how-to-enable-away-message
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/settings/how-to-enable-away-message.mdx
 
 This bot allows you to set up an auto-reply for messages from subscribers received out of business hours.
 

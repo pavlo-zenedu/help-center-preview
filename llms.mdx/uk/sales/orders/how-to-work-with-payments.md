@@ -1,6 +1,5 @@
 # Як працювати із замовленнями
 URL: /help-center-preview/uk/sales/orders/how-to-work-with-payments
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/orders/how-to-work-with-payments.mdx
 
 У розділі «Замовлення» можна переглянути статистику продажів, знайти потрібне замовлення та виконати доступні для нього дії.
 

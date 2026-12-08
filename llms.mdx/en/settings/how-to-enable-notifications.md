@@ -1,6 +1,5 @@
 # How to enable notifications
 URL: /help-center-preview/en/settings/how-to-enable-notifications
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/settings/how-to-enable-notifications.mdx
 
 About new events on the platform
 

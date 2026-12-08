@@ -1,6 +1,5 @@
 # Как создать тест
 URL: /help-center-preview/ru/digital-products/quiz-and-survey/how-to-create-quiz
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/quiz-and-survey/how-to-create-quiz.mdx
 
 > Добавить шаг «Тест» можно только в продукт «Бот»
 

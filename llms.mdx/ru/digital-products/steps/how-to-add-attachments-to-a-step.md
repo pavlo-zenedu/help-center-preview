@@ -1,6 +1,5 @@
 # Как добавить вложения в шаг
 URL: /help-center-preview/ru/digital-products/steps/how-to-add-attachments-to-a-step
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/how-to-add-attachments-to-a-step.mdx
 
 ### Как добавить видео вложения в продукте «В кабинете» [#h_7143867e45]
 

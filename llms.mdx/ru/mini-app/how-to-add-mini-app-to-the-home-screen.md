@@ -1,6 +1,5 @@
 # Как разместить приложение на домашнем экране
 URL: /help-center-preview/ru/mini-app/how-to-add-mini-app-to-the-home-screen
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/mini-app/how-to-add-mini-app-to-the-home-screen.mdx
 
 Если добавить ваше **приложение** на **домашний экран**, пользователи смогут открывать приложение в два касания — без поиска бота в чатах и без переходов по меню. Это удобно, потому что:
 

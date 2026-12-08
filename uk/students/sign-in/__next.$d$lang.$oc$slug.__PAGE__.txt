@@ -1,0 +1,40 @@
+3:"$Sreact.fragment"
+4:"/help-center-preview/_next/static/chunks/0ur1gf9pj4r1b.js"
+5:I[339756,["$4"],"default"]
+6:I[837457,["$4"],"default"]
+b:"/help-center-preview/_next/static/chunks/171nwnj7htutt.js"
+c:"/help-center-preview/_next/static/chunks/2ax_oexwdh1i6.js"
+d:"/help-center-preview/_next/static/chunks/19jft-erf1li3.js"
+e:"/help-center-preview/_next/static/chunks/1u7u9t6m-x6t1.js"
+f:"/help-center-preview/_next/static/chunks/3meb8zgnq8y74.js"
+10:"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js"
+11:I[784436,["$4","$b","$c","$d","$e","$f","$10"],"DocsPage"]
+12:I[936010,["$4","$b","$c","$d","$e","$f","$10"],"PageFooter"]
+13:I[189047,["$4","$b","$c","$d","$e","$f","$10"],"ArticlePath"]
+14:I[784436,["$4","$b","$c","$d","$e","$f","$10"],"DocsTitle"]
+15:I[784436,["$4","$b","$c","$d","$e","$f","$10"],"DocsDescription"]
+16:I[784436,["$4","$b","$c","$d","$e","$f","$10"],"DocsBody"]
+17:I[647873,["$4","$b","$c","$d","$e","$f","$10"],"default"]
+18:I[775459,["$4","$b","$c","$d","$e","$f","$10"],"TocRail"]
+1a:I[897367,["$4"],"OutletBoundary"]
+1b:"$Sreact.suspense"
+1e:"ViewportBoundary"
+1f:I[897367,["$4"],"$1e"]
+20:"MetadataBoundary"
+21:I[897367,["$4"],"$20"]
+22:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+19:T458,[data-rmiz]{display:block;position:relative}[data-rmiz-ghost]{pointer-events:none;position:absolute}[data-rmiz-btn-zoom],[data-rmiz-btn-unzoom]{display:none}[data-rmiz-content=found] img{cursor:zoom-in}[data-rmiz-modal][open]{background-color:#0000;width:100dvw;max-width:none;height:100dvh;max-height:none;margin:0;padding:0;position:fixed;overflow:hidden}[data-rmiz-modal]:focus-visible{outline:none}[data-rmiz-modal-overlay]{transition:background-color .3s;position:absolute;inset:0}[data-rmiz-modal-overlay=visible]{background-color:var(--color-fd-background)}[data-rmiz-modal-overlay=hidden]{background-color:#0000}[data-rmiz-modal-content]{width:100%;height:100%;position:relative}[data-rmiz-modal]::backdrop{display:none}[data-rmiz-modal-img]{cursor:zoom-out;image-rendering:high-quality;transform-origin:0 0;transition:transform .3s;position:absolute}@media (prefers-reduced-motion:reduce){[data-rmiz-modal-overlay],[data-rmiz-modal-img]{transition-duration:.01ms!important}}::view-transition-old(fd-lightbox){object-fit:cover;height:100%}::view-transition-new(fd-lightbox){object-fit:cover;height:100%}
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L11",null,{"toc":[],"tableOfContentPopover":{"trigger":{"aria-label":"У цій статті","className":"kb-toc-trigger"}},"breadcrumb":{"enabled":false},"tableOfContent":{"style":"normal","single":true},"slots":{"footer":"$12"},"children":[["$","$L13",null,{"lang":"uk","crumbs":[{"href":"/uk","title":"Головна"},{"href":"/uk/students","title":"Для учнів"},{"title":"Увійти в курс"}],"markdownUrl":"/help-center-preview/llms.mdx/uk/students/sign-in.md","pageUrl":"https://pavlo-zenedu.github.io/help-center-preview/uk/students/sign-in","label":"Шлях до розділу"}],["$","$L14",null,{"className":"kb-display","children":"Увійти в курс"}],["$","$L15",null,{"className":"mb-2","children":"Відкрийте посилання школи з акаунта Telegram, на який видано доступ."}],["$","$L16",null,{"children":[["$","ol",null,{"children":["\n",["$","li",null,{"children":"Відкрийте посилання з листа, повідомлення про оплату або запрошення. Якщо посилання немає, попросіть його в автора."}],"\n",["$","li",null,{"children":["Посилання на бота відкриється в Telegram. Натисніть ",["$","strong",null,{"children":"Старт"}],", якщо бот пропонує почати, і відкрийте запрошення або меню курсу."]}],"\n",["$","li",null,{"children":"Посилання на вебверсію відкриється в браузері. Виберіть запропонований спосіб входу, підтвердьте вхід тим самим акаунтом Telegram, якому видали доступ, і поверніться в браузер."}],"\n"]}],"\n",["$","p",null,{"children":[["$","$L17",null,{"href":"/uk/students/open-first-lesson/","children":"Відкрийте перший урок"}],". Якщо ви вже оплатили, але курсу не видно, ",["$","$L17",null,{"href":"/uk/students/access-after-payment/","children":"перевірте доступ"}],"."]}]]}],false,["$","$L18",null,{}]]}],[["$","style","0",{"precedence":"next","href":"/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css","children":"$19"}],["$","script","script-0",{"src":"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js","async":true}]],["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}],"p":"$@1d","v":null,"s":"$9"}}]]
+2:[["children",{"s":{"n":"slug","t":"oc","k":"students/sign-in","s":[]},"h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"uk","s":["fonts","llms-full.txt","llms.mdx","llms.txt","og","search-index.json"]},"h":393216,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Увійти в курс"}],["$","meta","1",{"name":"description","content":"Відкрийте посилання школи з акаунта Telegram, на який видано доступ."}],["$","link","2",{"rel":"manifest","href":"/help-center-preview/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","link","4",{"rel":"alternate","type":"text/markdown","href":"https://pavlo-zenedu.github.io/help-center-preview/llms.mdx/uk/students/sign-in.md"}],["$","meta","5",{"property":"og:title","content":"Увійти в курс"}],["$","meta","6",{"property":"og:description","content":"Відкрийте посилання школи з акаунта Telegram, на який видано доступ."}],["$","meta","7",{"property":"og:locale","content":"uk_UA"}],["$","meta","8",{"property":"og:image","content":"https://pavlo-zenedu.github.io/help-center-preview/og/uk/students/sign-in.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"Увійти в курс"}],["$","meta","12",{"property":"og:type","content":"article"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Увійти в курс"}],["$","meta","15",{"name":"twitter:description","content":"Відкрийте посилання школи з акаунта Telegram, на який видано доступ."}],["$","meta","16",{"name":"twitter:image","content":"https://pavlo-zenedu.github.io/help-center-preview/og/uk/students/sign-in.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Увійти в курс"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/help-center-preview/favicon.svg","type":"image/svg+xml"}],["$","link","21",{"rel":"icon","href":"/help-center-preview/favicon.ico","sizes":"48x48"}],["$","link","22",{"rel":"apple-touch-icon","href":"/help-center-preview/favicon-180.png","sizes":"180x180","type":"image/png"}],["$","$L22","23",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@23","v":null,"s":"$9"}},"u":"$@24","b":"5bZbaFDZZ41egkjYnsRuQ"}
+1c:null
+24:true
+9:300
+9:C
+7:"$undefined"
+23:"$undefined"
+1d:"$undefined"

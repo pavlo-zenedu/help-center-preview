@@ -1,6 +1,5 @@
 # How to connect plata by mono
 URL: /help-center-preview/en/sales/payment-method/how-to-connect-plata-by-mono
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/payment-method/how-to-connect-plata-by-mono.mdx
 
 To connect payments from Monopay you need:   
   

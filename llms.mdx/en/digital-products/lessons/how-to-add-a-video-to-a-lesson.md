@@ -1,6 +1,5 @@
 # How to add a video to a lesson
 URL: /help-center-preview/en/digital-products/lessons/how-to-add-a-video-to-a-lesson
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/lessons/how-to-add-a-video-to-a-lesson.mdx
 
 ## How to add a video to a lesson in a "In the portal" product [#h_87351a52c9]
 

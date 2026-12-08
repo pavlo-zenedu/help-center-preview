@@ -1,6 +1,5 @@
 # How to collect contacts of subscribers
 URL: /help-center-preview/en/funnels/how-to-collect-contacts-of-subscribers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/funnels/how-to-collect-contacts-of-subscribers.mdx
 
 ## What happens when you request contacts [#h_af8c30f8aa]
 

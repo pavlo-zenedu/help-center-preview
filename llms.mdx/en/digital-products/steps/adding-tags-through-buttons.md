@@ -1,6 +1,5 @@
 # Adding tags through buttons
 URL: /help-center-preview/en/digital-products/steps/adding-tags-through-buttons
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/adding-tags-through-buttons.mdx
 
 This article applies to **Bot** products. It does not apply to **App** products. Learn more in [Product types in Zenedu](/en/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot/).
 

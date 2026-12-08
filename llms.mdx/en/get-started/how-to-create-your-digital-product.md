@@ -1,6 +1,5 @@
 # How to create your digital product
 URL: /help-center-preview/en/get-started/how-to-create-your-digital-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/get-started/how-to-create-your-digital-product.mdx
 
 **Zenedu** is perfect for creators, course authors, and entrepreneurs who want to quickly and conveniently launch their digital product in a bot and control content monetization.
 

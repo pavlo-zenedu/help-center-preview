@@ -1,6 +1,5 @@
 # Как использовать UTM-метки
 URL: /help-center-preview/ru/sales/how-to-use-utm-tags
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/how-to-use-utm-tags.mdx
 
 UTM-метки — это параметры ссылки. По ним можно узнать, откуда пришли подписчики.
 

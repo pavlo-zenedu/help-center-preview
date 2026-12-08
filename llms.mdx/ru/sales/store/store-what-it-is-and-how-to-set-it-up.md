@@ -1,6 +1,5 @@
 # Магазин: что это и как настроить
 URL: /help-center-preview/ru/sales/store/store-what-it-is-and-how-to-set-it-up
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/store/store-what-it-is-and-how-to-set-it-up.mdx
 
 <iframe src="https://www.youtube-nocookie.com/embed/wQmj6_SfN5U" title="Видео на YouTube" loading="lazy" className="aspect-video w-full" allowFullScreen />
 

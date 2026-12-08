@@ -1,6 +1,5 @@
 # Як розмістити додаток на домашньому екрані
 URL: /help-center-preview/uk/mini-app/how-to-add-mini-app-to-the-home-screen
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/mini-app/how-to-add-mini-app-to-the-home-screen.mdx
 
 Якщо додати ваш **додаток** на **домашній екран**, користувачі зможуть відкривати Mini App у два дотики — без пошуку бота в чатах і без переходів по меню. Це зручно, бо:
 

@@ -1,6 +1,5 @@
 # How to add and edit a step
 URL: /help-center-preview/en/digital-products/steps/how-to-add-and-edit-a-step
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/how-to-add-and-edit-a-step.mdx
 
 ## **How to add a step** [#h_bc37e4422e]
 

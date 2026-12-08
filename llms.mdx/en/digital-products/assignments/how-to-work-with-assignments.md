@@ -1,6 +1,5 @@
 # How to work with assignments
 URL: /help-center-preview/en/digital-products/assignments/how-to-work-with-assignments
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/assignments/how-to-work-with-assignments.mdx
 
 > Adding a "Assignment" step is only available in the "Bot" product
 

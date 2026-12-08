@@ -1,6 +1,5 @@
 # How to protect content
 URL: /help-center-preview/en/digital-products/settings/how-to-protect-content
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/settings/how-to-protect-content.mdx
 
 > For a product in the portal, you can enable text copy protection in the product settings. It is off by default. All lessons and materials you add to the lessons will be protected from downloading and copying the link to the lesson or course.
 

@@ -1,6 +1,5 @@
 # Как включить автоудаление шагов
 URL: /help-center-preview/ru/digital-products/steps/how-to-turn-on-auto-delete-steps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/how-to-turn-on-auto-delete-steps.mdx
 
 > **Эта статья актуальна для вас, если у вас продукт «В боте»**.
 >

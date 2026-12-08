@@ -1,6 +1,5 @@
 # Store
 URL: /help-center-preview/en/sales/store
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/store/index.mdx
 
 Your offers to sell
 

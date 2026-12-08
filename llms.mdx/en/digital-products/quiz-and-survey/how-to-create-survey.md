@@ -1,6 +1,5 @@
 # How to create survey
 URL: /help-center-preview/en/digital-products/quiz-and-survey/how-to-create-survey
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/quiz-and-survey/how-to-create-survey.mdx
 
 > Adding a “Survey” step is only available in the “Bot” product
 

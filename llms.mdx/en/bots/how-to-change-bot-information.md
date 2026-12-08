@@ -1,6 +1,5 @@
 # How to change bot information
 URL: /help-center-preview/en/bots/how-to-change-bot-information
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/bots/how-to-change-bot-information.mdx
 
 Bot Information — The text that people will see on the bot's profile when they share the link to the bot with someone else:
 

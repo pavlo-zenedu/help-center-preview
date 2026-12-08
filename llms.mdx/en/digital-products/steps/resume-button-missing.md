@@ -1,6 +1,5 @@
 # Why the Resume button disappeared
 URL: /help-center-preview/en/digital-products/steps/resume-button-missing
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/resume-button-missing.mdx
 
 The button is shown only when the furthest step a subscriber received, by order in the product, is not the last active step.
 

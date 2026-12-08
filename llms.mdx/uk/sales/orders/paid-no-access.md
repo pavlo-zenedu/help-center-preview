@@ -1,6 +1,5 @@
 # Покупець оплатив, але не отримав доступу
 URL: /help-center-preview/uk/sales/orders/paid-no-access
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/orders/paid-no-access.mdx
 
 Знайдіть замовлення та перевірте, до чого підписник отримав доступ.
 

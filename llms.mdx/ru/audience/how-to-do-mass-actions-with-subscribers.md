@@ -1,6 +1,5 @@
 # Как выполнять массовые действия с подписчиками
 URL: /help-center-preview/ru/audience/how-to-do-mass-actions-with-subscribers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/audience/how-to-do-mass-actions-with-subscribers.mdx
 
 Массовые действия — удобный инструмент управления подписчиками.   
 Благодаря этой функции вы можете выполнять абсолютно любые действия с вашими подписчиками и экономить ваше время.   

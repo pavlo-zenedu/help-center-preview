@@ -1,6 +1,5 @@
 # Как работать с лендингами для воронок
 URL: /help-center-preview/ru/funnels/funnel-lendings
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/funnels/funnel-lendings.mdx
 
 Благодаря этой функции вы можете рекламировать ваш бот, увеличивать и отслеживать конверсию.  
 ​

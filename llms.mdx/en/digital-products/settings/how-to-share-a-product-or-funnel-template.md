@@ -1,6 +1,5 @@
 # How to share a product or funnel template
 URL: /help-center-preview/en/digital-products/settings/how-to-share-a-product-or-funnel-template
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/settings/how-to-share-a-product-or-funnel-template.mdx
 
 > You can share a product or funnel template with another Zenedu user. They can follow the link to create a copy in their own bot.
 

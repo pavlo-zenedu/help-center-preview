@@ -1,6 +1,5 @@
 # Интеграция Google Sheets
 URL: /help-center-preview/ru/integrations/google-sheets
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/integrations/google-sheets.mdx
 
 С помощью Google Sheets можно записывать данные из Zenedu в таблицу автоматически. Сначала подключите таблицу, затем настройте правило, которое будет добавлять или обновлять строки.
 

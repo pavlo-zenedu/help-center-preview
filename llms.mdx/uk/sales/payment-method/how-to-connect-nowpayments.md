@@ -1,6 +1,5 @@
 # Як підключити NOWPaymants
 URL: /help-center-preview/uk/sales/payment-method/how-to-connect-nowpayments
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/payment-method/how-to-connect-nowpayments.mdx
 
 Щоб підключити NOWPayments до Zenedu, спочатку отримайте ключі в кабінеті платіжної системи.
 

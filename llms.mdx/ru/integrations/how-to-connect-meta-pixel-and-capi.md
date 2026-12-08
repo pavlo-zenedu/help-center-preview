@@ -1,6 +1,5 @@
 # Как подключить Meta Pixel и САPI
 URL: /help-center-preview/ru/integrations/how-to-connect-meta-pixel-and-capi
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/integrations/how-to-connect-meta-pixel-and-capi.mdx
 
 Meta Pixel позволяет отслеживать действия посетителей лендингов. Отслеженные конверсии будут отображаться в Meta Events Manager — они помогут вам анализировать эффективность воронок и точнее настраивать рекламные кампании.
 

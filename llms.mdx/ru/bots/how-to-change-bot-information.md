@@ -1,6 +1,5 @@
 # Как изменить информацию о боте
 URL: /help-center-preview/ru/bots/how-to-change-bot-information
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/bots/how-to-change-bot-information.mdx
 
 Информация о боте — текст, который люди увидят в профиле бота и когда поделятся ссылкой на бота с кем-то другим:
 

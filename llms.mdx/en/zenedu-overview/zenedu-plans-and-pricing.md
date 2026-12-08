@@ -1,6 +1,5 @@
 # Zenedu plans and pricing
 URL: /help-center-preview/en/zenedu-overview/zenedu-plans-and-pricing
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/zenedu-overview/zenedu-plans-and-pricing.mdx
 
 ## Zenedu plans [#h_716e6e70b8]
 

@@ -1,6 +1,5 @@
 # How to create question
 URL: /help-center-preview/en/digital-products/quiz-and-survey/how-to-create-question
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/quiz-and-survey/how-to-create-question.mdx
 
 > Adding a “Question” step is only available in the “Bot” product
 

@@ -1,6 +1,5 @@
 # Як додати та редагувати крок
 URL: /help-center-preview/uk/digital-products/steps/how-to-add-and-edit-a-step
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/how-to-add-and-edit-a-step.mdx
 
 ## Як додати крок [#h_e60dadf851]
 

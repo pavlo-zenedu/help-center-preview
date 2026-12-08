@@ -1,6 +1,5 @@
 # How to move to Zenedu from another platform
 URL: /help-center-preview/en/zenedu-overview/how-to-move-to-zenedu-from-another-platform
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/zenedu-overview/how-to-move-to-zenedu-from-another-platform.mdx
 
 ## **Three steps to move** [#h_2a81971b24]
 
@@ -24,7 +23,9 @@ Create an account and get to know the platform with the [getting-started guide](
 
 ![Work From Home Typing GIF by Blue Stahli](</help-center-preview/_next/static/media/50118ae05895753015c0ef2c.3o4ho2ua__o7s.gif>)
 
-## 📚 [Create products and fill them with content](/en/get-started/how-to-create-your-digital-product/) [#h_54a6ceab4b]
+## 📚 Create products and fill them with content [#h_54a6ceab4b]
+
+[Product setup instructions](/en/get-started/how-to-create-your-digital-product/).
 
 Add text, images, video, audio, and files to lessons. Telegram materials do not use a separate Zenedu storage quota; portal videos use the storage limit of your plan.
 
@@ -32,7 +33,9 @@ Add text, images, video, audio, and files to lessons. Telegram materials do not 
 
 For an **In the bot** product, set when messages and steps are sent. For an **In the portal** product, set when each lesson becomes available in the portal.
 
-## 🔒 [Customize the time and conditions of access to products](/en/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/) [#h_ed65349796]
+## 🔒 Customize the time and conditions of access to products [#h_ed65349796]
+
+[Access period instructions](/en/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/).
 
 Give subscribers access to the product for a certain time. For example, for 3 months or before the New Year. After this time passes, they will lose access to the content.
 

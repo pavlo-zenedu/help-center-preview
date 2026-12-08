@@ -1,6 +1,5 @@
 # Тарифи
 URL: /help-center-preview/uk/sales/offers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/offers/index.mdx
 
 - [Як працювати з тарифами](/uk/sales/offers/how-to-work-with-offers/)
 - [Як налаштувати автодожим оплат](/uk/sales/offers/how-to-set-up-payment-recovery/)

@@ -1,6 +1,5 @@
 # Шаг не приходит подписчику: что проверить
 URL: /help-center-preview/ru/digital-products/steps/step-not-arriving
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/step-not-arriving.mdx
 
 Проверьте предпросмотр, статус бота и продукта, условие отправки и вложения.
 

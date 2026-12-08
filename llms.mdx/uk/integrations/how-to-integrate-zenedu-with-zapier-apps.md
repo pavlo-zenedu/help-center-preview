@@ -1,6 +1,5 @@
 # Як інтегрувати Zenedu з іншими сервісами через Zapier
 URL: /help-center-preview/uk/integrations/how-to-integrate-zenedu-with-zapier-apps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/integrations/how-to-integrate-zenedu-with-zapier-apps.mdx
 
 Zapier пов’язує Zenedu з іншими сервісами. Наприклад, можна додавати нові замовлення в таблицю або передавати дані підписників у CRM.
 

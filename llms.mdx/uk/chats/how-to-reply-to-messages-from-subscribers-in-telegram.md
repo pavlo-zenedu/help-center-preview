@@ -1,6 +1,5 @@
 # Як відповідати на повідомлення в Telegram
 URL: /help-center-preview/uk/chats/how-to-reply-to-messages-from-subscribers-in-telegram
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chats/how-to-reply-to-messages-from-subscribers-in-telegram.mdx
 
 Відповідати підписникам можна прямо в Telegram.
 

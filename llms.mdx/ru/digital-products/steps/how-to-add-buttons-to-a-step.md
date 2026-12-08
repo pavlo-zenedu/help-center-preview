@@ -1,6 +1,5 @@
 # Как добавить кнопки в шаг
 URL: /help-center-preview/ru/digital-products/steps/how-to-add-buttons-to-a-step
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/how-to-add-buttons-to-a-step.mdx
 
 Эта статья актуальна для продуктов «Бот». Для продуктов «Приложение» она не подходит. Подробнее — в статье [«Типы продуктов в Zenedu»](/ru/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot/).
 

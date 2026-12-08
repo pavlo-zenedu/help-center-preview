@@ -1,6 +1,5 @@
 # How to set up a condition for automation
 URL: /help-center-preview/en/automations/how-to-set-up-a-condition-for-automation
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/automations/how-to-set-up-a-condition-for-automation.mdx
 
 Conditions allow you to make more flexible settings in automations. With this customization, automations will be able to trigger only under certain conditions.
 

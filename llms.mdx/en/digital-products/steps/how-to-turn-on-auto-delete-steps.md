@@ -1,6 +1,5 @@
 # How to turn on auto-delete steps
 URL: /help-center-preview/en/digital-products/steps/how-to-turn-on-auto-delete-steps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/how-to-turn-on-auto-delete-steps.mdx
 
 > **This article is relevant for you if your product is a "In the bot"**.
 >

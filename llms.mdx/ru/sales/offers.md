@@ -1,6 +1,5 @@
 # Тарифы
 URL: /help-center-preview/ru/sales/offers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/offers/index.mdx
 
 - [Как работать с тарифами](/ru/sales/offers/how-to-work-with-offers/)
 - [Как настроить автодожим оплат](/ru/sales/offers/how-to-set-up-payment-recovery/)

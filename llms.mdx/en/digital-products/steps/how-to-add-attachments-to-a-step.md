@@ -1,6 +1,5 @@
 # How to add attachments to a step
 URL: /help-center-preview/en/digital-products/steps/how-to-add-attachments-to-a-step
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/how-to-add-attachments-to-a-step.mdx
 
 ### How to add videos and attachments in a "In the portal" product [#h_930b7d9b58]
 

@@ -1,6 +1,5 @@
 # Як налаштувати політику та умови використання бота
 URL: /help-center-preview/uk/bots/how-to-set-up-the-policy-and-terms-and-conditions
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/bots/how-to-set-up-the-policy-and-terms-and-conditions.mdx
 
 У зв'язку з [останніми оновленнями Telegram](https://t.me/BotNews/96), тепер у кожному боті за командою /privacy має відкриватися Політика конфіденційності.
 

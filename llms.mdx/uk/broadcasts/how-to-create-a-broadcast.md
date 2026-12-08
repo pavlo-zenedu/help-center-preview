@@ -1,6 +1,5 @@
 # Як створити розсилку
 URL: /help-center-preview/uk/broadcasts/how-to-create-a-broadcast
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/broadcasts/how-to-create-a-broadcast.mdx
 
 Розсилки — це інструмент, який дозволяє вручну надсилати підписникам важливу інформацію, оновлення чи корисні матеріали. Ви самостійно створюєте повідомлення, обираєте аудиторію та час надсилання. Це ідеальне рішення для анонсів, допродажів або точкових маркетингових повідомлень клієнтам.
 

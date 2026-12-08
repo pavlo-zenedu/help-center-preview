@@ -1,6 +1,5 @@
 # Как ограничить время доступа к каналам и группам
 URL: /help-center-preview/ru/chanels-groups/access-time-to-groups-and-channels
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chanels-groups/access-time-to-groups-and-channels.mdx
 
 С помощью этой функции вы можете ограничить время доступа к группам и каналам**.**  
 ​  

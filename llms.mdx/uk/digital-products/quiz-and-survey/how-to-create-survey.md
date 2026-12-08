@@ -1,6 +1,5 @@
 # Як створити опитування
 URL: /help-center-preview/uk/digital-products/quiz-and-survey/how-to-create-survey
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/quiz-and-survey/how-to-create-survey.mdx
 
 > Додати крок «Опитування» можна лише в продукт «Бот»
 

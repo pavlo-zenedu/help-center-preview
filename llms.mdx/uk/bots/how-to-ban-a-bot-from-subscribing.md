@@ -1,6 +1,5 @@
 # Як заборонити підписуватись на бота
 URL: /help-center-preview/uk/bots/how-to-ban-a-bot-from-subscribing
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/bots/how-to-ban-a-bot-from-subscribing.mdx
 
 Налаштування допомагає зменшити небажані прямі підписки, наприклад від спам-акаунтів. Воно не замінює налаштування доступу до матеріалів.
 

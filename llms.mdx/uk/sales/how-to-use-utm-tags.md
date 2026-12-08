@@ -1,6 +1,5 @@
 # Як використовувати UTM-мітки
 URL: /help-center-preview/uk/sales/how-to-use-utm-tags
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/how-to-use-utm-tags.mdx
 
 UTM-мітки — це параметри посилання, за якими можна визначити джерело переходу або рекламну кампанію.
 

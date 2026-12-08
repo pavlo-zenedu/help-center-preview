@@ -1,6 +1,5 @@
 # Як підключити Google Analytics
 URL: /help-center-preview/uk/integrations/how-to-connect-google-analytics-to-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/integrations/how-to-connect-google-analytics-to-zenedu.mdx
 
 **Google Аналітика** — це платформа для збору даних із сайтів і додатків та створення звітів з інформацією, корисною для вашого бізнесу.
 

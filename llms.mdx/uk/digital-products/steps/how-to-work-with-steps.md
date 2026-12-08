@@ -1,6 +1,5 @@
 # Як працювати з кроками
 URL: /help-center-preview/uk/digital-products/steps/how-to-work-with-steps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/how-to-work-with-steps.mdx
 
 ## Що таке кроки​ [#h_1bd5c8cbb3]
 

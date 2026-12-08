@@ -1,6 +1,5 @@
 # How to work with funnels
 URL: /help-center-preview/en/funnels/how-to-work-with-funnels
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/funnels/how-to-work-with-funnels.mdx
 
 **Funnels** is a section on the platform that is designed for free content.  
 With funnels, you can warm up your audience before buying products through webinars, marathons, and consultations.  

@@ -1,6 +1,5 @@
 # How to work with steps
 URL: /help-center-preview/en/digital-products/steps/how-to-work-with-steps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/how-to-work-with-steps.mdx
 
 ## **What are steps** [#h_ce62d8b2a9]
 

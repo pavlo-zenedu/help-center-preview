@@ -1,6 +1,5 @@
 # How to set up the policy and terms and conditions
 URL: /help-center-preview/en/bots/how-to-set-up-the-policy-and-terms-and-conditions
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/bots/how-to-set-up-the-policy-and-terms-and-conditions.mdx
 
 Due to recent Telegram updates, the /privacy command should now open the Privacy Policy in every bot.
 

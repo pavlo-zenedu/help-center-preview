@@ -1,6 +1,5 @@
 # Google Tag Manager
 URL: /help-center-preview/ru/integrations/google-tag-manager
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/integrations/google-tag-manager.mdx
 
 Google Tag Manager позволяет управлять JS кодами на сайте. Это бесплатный инструмент, который позволяет легко и быстро управлять тегами на вашем сайте или в мобильном приложении без необходимости вмешательства в код.
 

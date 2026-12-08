@@ -1,6 +1,5 @@
 # Zenedu API и вебхуки
 URL: /help-center-preview/ru/integrations/zenedu-api-webhooks
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/integrations/zenedu-api-webhooks.mdx
 
 API и вебхуки помогают связать Zenedu с вашим сайтом, CRM и другими сервисами: передавать данные и автоматизировать работу.
 

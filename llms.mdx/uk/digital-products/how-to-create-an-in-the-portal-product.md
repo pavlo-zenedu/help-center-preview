@@ -1,6 +1,5 @@
 # Як створити продукт «У кабінеті»
 URL: /help-center-preview/uk/digital-products/how-to-create-an-in-the-portal-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/how-to-create-an-in-the-portal-product.mdx
 
 Продукт «У кабінеті» — це **формат продукту, за якого весь контент відкривається в інтерфейсі додатка або на веб-платформі**, а не в Telegram-боті. Користувач отримує доступ до особистого кабінету, де зібрані всі уроки та матеріали, а також відображається прогрес навчання.
 

@@ -1,6 +1,5 @@
 # Как подключить LiqPay
 URL: /help-center-preview/ru/sales/payment-method/how-to-connect-liqpay
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/payment-method/how-to-connect-liqpay.mdx
 
 ## Как подключить **[LiqPay](https://www.liqpay.ua/)** к **Zenedu** [#h_913df4c5de]
 

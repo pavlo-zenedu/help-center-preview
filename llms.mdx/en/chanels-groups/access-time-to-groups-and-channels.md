@@ -1,6 +1,5 @@
 # Access time to groups and channels
 URL: /help-center-preview/en/chanels-groups/access-time-to-groups-and-channels
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/chanels-groups/access-time-to-groups-and-channels.mdx
 
 With this feature you can limit the access time to groups and channels.  
 ​  

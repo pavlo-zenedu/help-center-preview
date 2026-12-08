@@ -1,6 +1,5 @@
 # Как создать и добавить бота в Zenedu
 URL: /help-center-preview/ru/bots/how-to-create-and-add-a-bot-in-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/bots/how-to-create-and-add-a-bot-in-zenedu.mdx
 
 За минуту без технических навыков
 

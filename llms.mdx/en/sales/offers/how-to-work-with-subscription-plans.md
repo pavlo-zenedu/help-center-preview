@@ -1,6 +1,5 @@
 # How to work with subscription plans
 URL: /help-center-preview/en/sales/offers/how-to-work-with-subscription-plans
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/offers/how-to-work-with-subscription-plans.mdx
 
 Create subscription plans, set up paid trials and payment recovery, and manage cancellations, subscription prices, and next payment dates.
 

@@ -1,6 +1,5 @@
 # How to connect Meta Pixel and CAPI
 URL: /help-center-preview/en/integrations/how-to-connect-meta-pixel-and-capi
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/integrations/how-to-connect-meta-pixel-and-capi.mdx
 
 Meta Pixel allows you to track the actions of visitors to your landing pages. Tracked conversions will be displayed in Meta Events Manager, helping you analyze the effectiveness of your funnels and fine-tune your advertising campaigns.
 

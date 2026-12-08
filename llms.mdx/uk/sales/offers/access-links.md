@@ -1,6 +1,5 @@
 # Як працювати з посиланнями для додавання
 URL: /help-center-preview/uk/sales/offers/access-links
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/offers/access-links.mdx
 
 Посилання для додавання дає підписнику доступ до продуктів, каналів і груп із тарифу без оплати.
 

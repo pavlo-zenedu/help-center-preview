@@ -1,6 +1,5 @@
 # Як відправити крок вручну
 URL: /help-center-preview/uk/digital-products/steps/how-to-send-a-step-manually
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/how-to-send-a-step-manually.mdx
 
 > **Ця стаття актуальна для вас, якщо у вас продукт «У боті».**
 >

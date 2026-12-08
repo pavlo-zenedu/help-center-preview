@@ -1,6 +1,5 @@
 # How to add Mini App to the home screen
 URL: /help-center-preview/en/mini-app/how-to-add-mini-app-to-the-home-screen
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/mini-app/how-to-add-mini-app-to-the-home-screen.mdx
 
 If you add your **Mini App** to the **Home Screen**, users will be able to open the Mini App in two taps — without searching for the bot in chats and without navigating through the menu. This is convenient because:
 

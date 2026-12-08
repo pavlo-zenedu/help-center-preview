@@ -1,6 +1,5 @@
 # Как использовать ссылки для добавления
 URL: /help-center-preview/ru/sales/offers/access-links
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/offers/access-links.mdx
 
 Ссылка для добавления даёт подписчику доступ к продуктам, каналам и группам по тарифу без оплаты.
 

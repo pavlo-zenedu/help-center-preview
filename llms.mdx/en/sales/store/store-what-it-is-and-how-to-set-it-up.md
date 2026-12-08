@@ -1,6 +1,5 @@
 # Store: what it is and how to set it up
 URL: /help-center-preview/en/sales/store/store-what-it-is-and-how-to-set-it-up
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/store/store-what-it-is-and-how-to-set-it-up.mdx
 
 <iframe src="https://www.youtube-nocookie.com/embed/ObtrRxFEtWY" title="YouTube video" loading="lazy" className="aspect-video w-full" allowFullScreen />
 

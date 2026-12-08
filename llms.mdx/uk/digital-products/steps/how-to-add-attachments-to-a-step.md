@@ -1,6 +1,5 @@
 # Як додати вкладення до кроку
 URL: /help-center-preview/uk/digital-products/steps/how-to-add-attachments-to-a-step
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/how-to-add-attachments-to-a-step.mdx
 
 ## Як додати відео та вкладення в продукті «У кабінеті» [#h_8192c58600]
 

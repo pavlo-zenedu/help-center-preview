@@ -1,6 +1,5 @@
 # Як підключити Stripe
 URL: /help-center-preview/uk/sales/payment-method/how-to-connect-stripe
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/payment-method/how-to-connect-stripe.mdx
 
 > Stripe нині недоступний для використання в Україні. Просимо вас врахувати цю інформацію та використовувати платіжні системи, які підходять для вашого регіону.
 

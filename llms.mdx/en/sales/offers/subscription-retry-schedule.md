@@ -1,6 +1,5 @@
 # Subscription payment retries
 URL: /help-center-preview/en/sales/offers/subscription-retry-schedule
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/offers/subscription-retry-schedule.mdx
 
 How Zenedu chooses the days of retry attempts after a scheduled subscription charge fails.
 

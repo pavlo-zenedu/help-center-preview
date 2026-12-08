@@ -1,6 +1,5 @@
 # Sales
 URL: /help-center-preview/en/sales
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/index.mdx
 
 - [Store](/en/sales/store/)
 - [Offers](/en/sales/offers/)

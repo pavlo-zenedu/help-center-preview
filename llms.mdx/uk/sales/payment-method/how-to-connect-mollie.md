@@ -1,6 +1,5 @@
 # Як підключити Mollie
 URL: /help-center-preview/uk/sales/payment-method/how-to-connect-mollie
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/payment-method/how-to-connect-mollie.mdx
 
 Щоб підключити Mollie до Zenedu, вам необхідно:
 

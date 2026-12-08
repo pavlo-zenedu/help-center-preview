@@ -1,6 +1,5 @@
 # Zenedu overview
 URL: /help-center-preview/en/zenedu-overview
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/zenedu-overview/index.mdx
 
 - [Zenedu features](/en/zenedu-overview/zenedu-features/)
 - [Zenedu plans and pricing](/en/zenedu-overview/zenedu-plans-and-pricing/)

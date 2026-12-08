@@ -1,6 +1,5 @@
 # Переваги відеоплеєра Telegram
 URL: /help-center-preview/uk/zenedu-overview/advantages-of-the-telegram-video-player
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu-overview/advantages-of-the-telegram-video-player.mdx
 
 #### 1. Завантаження відео будь-якої тривалості до 2 ГБ. Для власників Telegram Premium — до 4 ГБ 2. Безлімітна кількість місця для зберігання відео 3. Захист відео від пересилання, збереження та запису екрана [#h_3ff861c393]
 

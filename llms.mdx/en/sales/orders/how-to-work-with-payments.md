@@ -1,6 +1,5 @@
 # How to work with orders
 URL: /help-center-preview/en/sales/orders/how-to-work-with-payments
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/orders/how-to-work-with-payments.mdx
 
 Use the Orders page to see sales statistics, find individual orders, and manage payments.
 

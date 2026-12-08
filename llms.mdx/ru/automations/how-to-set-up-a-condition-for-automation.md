@@ -1,6 +1,5 @@
 # Как настроить условие для автоматизации
 URL: /help-center-preview/ru/automations/how-to-set-up-a-condition-for-automation
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/automations/how-to-set-up-a-condition-for-automation.mdx
 
 Условия позволяют делать более гибкие настройки в автоматизации. Благодаря этой настройке, автоматизации смогут запускаться только при определённых условиях.
 

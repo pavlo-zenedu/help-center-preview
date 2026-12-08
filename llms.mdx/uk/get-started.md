@@ -1,6 +1,5 @@
 # Початок роботи
 URL: /help-center-preview/uk/get-started
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/get-started/index.mdx
 
 Виберіть, як запустити курс або платний канал.
 

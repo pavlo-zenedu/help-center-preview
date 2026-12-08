@@ -1,6 +1,5 @@
 # How to create a bot menu for an «In the bot» product
 URL: /help-center-preview/en/digital-products/how-to-create-a-bot-menu-for-an-in-the-bot-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/how-to-create-a-bot-menu-for-an-in-the-bot-product.mdx
 
 ## Why bot menu is needed [#h_6bf3ef849a]
 

@@ -1,6 +1,5 @@
 # How to connect Wayforpay
 URL: /help-center-preview/en/sales/payment-method/how-to-connect-wayforpay
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/payment-method/how-to-connect-wayforpay.mdx
 
 ## How to connect [WayForPay](https://m.wayforpay.com/en/account/site/login) to Zenedu [#h_d2aa81d8f1]
 

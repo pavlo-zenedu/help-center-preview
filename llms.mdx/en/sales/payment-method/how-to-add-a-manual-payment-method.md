@@ -1,6 +1,5 @@
 # How to add a manual payment method
 URL: /help-center-preview/en/sales/payment-method/how-to-add-a-manual-payment-method
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/payment-method/how-to-add-a-manual-payment-method.mdx
 
 Use a manual payment method to show buyers how to pay outside Zenedu. Check each transfer and confirm the order in Zenedu to give the buyer access.
 

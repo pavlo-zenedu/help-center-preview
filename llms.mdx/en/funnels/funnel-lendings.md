@@ -1,6 +1,5 @@
 # Funnel lendings
 URL: /help-center-preview/en/funnels/funnel-lendings
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/funnels/funnel-lendings.mdx
 
 Through this feature you can promote your bot, increase and track conversions.  
 ​  

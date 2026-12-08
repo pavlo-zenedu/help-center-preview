@@ -1,6 +1,5 @@
 # Продажи
 URL: /help-center-preview/ru/sales
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/index.mdx
 
 - [Магазин](/ru/sales/store/)
 - [Тарифы](/ru/sales/offers/)

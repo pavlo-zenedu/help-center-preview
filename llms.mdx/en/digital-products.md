@@ -1,6 +1,5 @@
 # Digital products
 URL: /help-center-preview/en/digital-products
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/index.mdx
 
 - [Steps](/en/digital-products/steps/)
 - [Lessons](/en/digital-products/lessons/)

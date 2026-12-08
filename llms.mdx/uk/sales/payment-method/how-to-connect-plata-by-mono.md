@@ -1,6 +1,5 @@
 # Як підключити plata by mono
 URL: /help-center-preview/uk/sales/payment-method/how-to-connect-plata-by-mono
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/payment-method/how-to-connect-plata-by-mono.mdx
 
 Щоб підключити платежі від plata by mono необхідно:   
 ​  

@@ -1,6 +1,5 @@
 # Чому зникла кнопка «Відновити»
 URL: /help-center-preview/uk/digital-products/steps/resume-button-missing
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/resume-button-missing.mdx
 
 Кнопка є, лише якщо найдальший отриманий крок за порядком у продукті — не останній активний.
 

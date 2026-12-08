@@ -1,6 +1,5 @@
 # Як виглядає профіль підписника
 URL: /help-center-preview/uk/audience/how-the-profile-of-a-subscriber-looks-like
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/audience/how-the-profile-of-a-subscriber-looks-like.mdx
 
 Профіль підписника — розділ платформи, де ви можете переглянути всю необхідну інформацію по конкретному підписнику.
 

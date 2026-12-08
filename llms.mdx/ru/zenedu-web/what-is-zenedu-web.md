@@ -1,6 +1,5 @@
 # Что такое Zenedu Web
 URL: /help-center-preview/ru/zenedu-web/what-is-zenedu-web
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/zenedu-web/what-is-zenedu-web.mdx
 
 **Zenedu Web** — это веб-платформа, на которой ваши ученики могут проходить обучение через обычный браузер: с компьютера, планшета или телефона.  
 ​  

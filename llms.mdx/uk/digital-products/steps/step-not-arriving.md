@@ -1,6 +1,5 @@
 # Крок не приходить підписнику: що перевірити
 URL: /help-center-preview/uk/digital-products/steps/step-not-arriving
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/step-not-arriving.mdx
 
 Перевірте попередній перегляд, статус бота і продукту, умову надсилання та вкладення.
 

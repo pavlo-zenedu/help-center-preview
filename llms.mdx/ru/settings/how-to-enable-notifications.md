@@ -1,6 +1,5 @@
 # Как включить уведомления
 URL: /help-center-preview/ru/settings/how-to-enable-notifications
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/settings/how-to-enable-notifications.mdx
 
 Откройте «Настройки → Аккаунт → Уведомления» и включите переключатели рядом с событиями, о которых хотите получать уведомления.
 

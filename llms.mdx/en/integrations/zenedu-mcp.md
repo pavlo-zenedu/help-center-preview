@@ -1,6 +1,5 @@
 # Zenedu MCP
 URL: /help-center-preview/en/integrations/zenedu-mcp
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/integrations/zenedu-mcp.mdx
 
 **MCP (Model Context Protocol)** lets you connect an AI agent to Zenedu and work with your project through chat. Describe a task in plain language, and the agent retrieves the data it needs and performs available actions: creating courses and funnels, helping with subscribers, sales, broadcasts, and automations.
 

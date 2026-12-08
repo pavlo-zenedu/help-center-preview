@@ -1,6 +1,5 @@
 # Як працювати з тарифами
 URL: /help-center-preview/uk/sales/offers/how-to-work-with-offers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/offers/how-to-work-with-offers.mdx
 
 **Тариф** у Zenedu — це пропозиція, яка прив’язана до вашого продукту, групи або каналу з умовами доступу: оплатою, обмеженнями або безкоштовним додаванням.
 

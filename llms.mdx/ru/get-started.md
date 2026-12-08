@@ -1,6 +1,5 @@
 # Начало работы
 URL: /help-center-preview/ru/get-started
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/get-started/index.mdx
 
 Выберите маршрут запуска курса или платного канала.
 

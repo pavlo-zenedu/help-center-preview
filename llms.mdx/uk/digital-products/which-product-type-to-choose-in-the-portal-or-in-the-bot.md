@@ -1,6 +1,5 @@
 # Який тип продукту обрати: У кабінеті чи у боті
 URL: /help-center-preview/uk/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot.mdx
 
 Якщо ви створюєте курс, наставництво, клуб з уроками або будь-яке структуроване навчання — обирайте **продукт «У кабінеті»**. Це наш основний формат для навчальних продуктів, саме його ми розвиваємо в першу чергу.
 

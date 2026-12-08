@@ -1,6 +1,5 @@
 # Приложение: что это и как настроить
 URL: /help-center-preview/ru/mini-app/mini-app-what-it-is-and-how-to-set-it-up
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/mini-app/mini-app-what-it-is-and-how-to-set-it-up.mdx
 
 **Приложение** в Zenedu собирает обучение, материалы и подписки в одном интерфейсе внутри Telegram. Для оплаты выбранный провайдер может открыть свою страницу.
 

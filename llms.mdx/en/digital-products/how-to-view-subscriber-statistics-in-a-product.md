@@ -1,6 +1,5 @@
 # How to view subscriber statistics in a product
 URL: /help-center-preview/en/digital-products/how-to-view-subscriber-statistics-in-a-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/how-to-view-subscriber-statistics-in-a-product.mdx
 
 In each product, you can see subscriber statistics:
 

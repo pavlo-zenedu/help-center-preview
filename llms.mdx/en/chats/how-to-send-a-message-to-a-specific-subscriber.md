@@ -1,6 +1,5 @@
 # How to send a message to a specific subscriber
 URL: /help-center-preview/en/chats/how-to-send-a-message-to-a-specific-subscriber
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/chats/how-to-send-a-message-to-a-specific-subscriber.mdx
 
 1. Open the profile of the subscriber you want to send a message to:
 

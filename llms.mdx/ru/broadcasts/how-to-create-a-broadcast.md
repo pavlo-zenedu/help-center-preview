@@ -1,6 +1,5 @@
 # Как создать рассылку
 URL: /help-center-preview/ru/broadcasts/how-to-create-a-broadcast
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/broadcasts/how-to-create-a-broadcast.mdx
 
 Рассылки — это инструмент, который позволяет вручную отправлять подписчикам важную информацию, обновления или полезные материалы. Вы самостоятельно создаёте сообщение, выбираете аудиторию и время отправки. Это идеальное решение для анонсов, допродаж и точечных маркетинговых сообщений клиентам.
 

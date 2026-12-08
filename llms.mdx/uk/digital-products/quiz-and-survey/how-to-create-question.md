@@ -1,6 +1,5 @@
 # Як створити питання
 URL: /help-center-preview/uk/digital-products/quiz-and-survey/how-to-create-question
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/quiz-and-survey/how-to-create-question.mdx
 
 > Додати крок «Питання» можна лише в продукт «Бот»
 

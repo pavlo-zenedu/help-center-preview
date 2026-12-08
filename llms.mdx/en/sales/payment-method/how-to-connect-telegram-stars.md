@@ -1,6 +1,5 @@
 # How to connect Telegram Stars
 URL: /help-center-preview/en/sales/payment-method/how-to-connect-telegram-stars
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/payment-method/how-to-connect-telegram-stars.mdx
 
 Telegram has introduced a new currency — Telegram Stars, thanks to which chatbot developers can accept payments for digital goods and services.
 

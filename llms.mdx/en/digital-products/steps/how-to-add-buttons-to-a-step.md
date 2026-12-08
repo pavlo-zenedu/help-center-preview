@@ -1,6 +1,5 @@
 # How to add buttons to a step
 URL: /help-center-preview/en/digital-products/steps/how-to-add-buttons-to-a-step
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/how-to-add-buttons-to-a-step.mdx
 
 This article applies to **Bot** products. It does not apply to **App** products. Learn more in [Product types in Zenedu](/en/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot/).
 

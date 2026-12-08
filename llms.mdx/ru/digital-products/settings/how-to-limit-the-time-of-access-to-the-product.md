@@ -1,6 +1,5 @@
 # Как ограничить время доступа к продукту
 URL: /help-center-preview/ru/digital-products/settings/how-to-limit-the-time-of-access-to-the-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/settings/how-to-limit-the-time-of-access-to-the-product.mdx
 
 ### **Как работает время доступа к продукту** [#h_c1c2ae048e]
 

@@ -1,6 +1,5 @@
 # How to connect Google Analytics to Zenedu
 URL: /help-center-preview/en/integrations/how-to-connect-google-analytics-to-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/integrations/how-to-connect-google-analytics-to-zenedu.mdx
 
 Google Analytics is a platform for collecting data from websites and apps and creating reports with information useful for your business.  
   

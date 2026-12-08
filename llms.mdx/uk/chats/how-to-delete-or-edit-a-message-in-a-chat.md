@@ -1,6 +1,5 @@
 # Як видалити або редагувати повідомлення
 URL: /help-center-preview/uk/chats/how-to-delete-or-edit-a-message-in-a-chat
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chats/how-to-delete-or-edit-a-message-in-a-chat.mdx
 
 Ви можете видалити повідомлення одночасно з чату та бота передплатника протягом 48 годин після надсилання. Редагувати надіслані раніше повідомлення будь-якого формату, окрім відеоповідомлень (у кружечку) та стікерів без обмеження часу.
 

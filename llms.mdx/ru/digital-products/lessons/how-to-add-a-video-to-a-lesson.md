@@ -1,6 +1,5 @@
 # Как добавить видео в урок
 URL: /help-center-preview/ru/digital-products/lessons/how-to-add-a-video-to-a-lesson
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/lessons/how-to-add-a-video-to-a-lesson.mdx
 
 ## **Как добавить видео в урок в продукте формата** «В кабинете» [#h_4e06cf2a00]
 

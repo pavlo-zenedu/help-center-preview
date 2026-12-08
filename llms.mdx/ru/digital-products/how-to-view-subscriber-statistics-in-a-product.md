@@ -1,6 +1,5 @@
 # Как посмотреть статистику подписчиков в продукте
 URL: /help-center-preview/ru/digital-products/how-to-view-subscriber-statistics-in-a-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/how-to-view-subscriber-statistics-in-a-product.mdx
 
 В каждом продукте вы можете увидеть статистику подписчиков:
 

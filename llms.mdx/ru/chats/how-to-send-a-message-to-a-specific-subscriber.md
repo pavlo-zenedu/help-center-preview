@@ -1,6 +1,5 @@
 # Как написать сообщение подписчику
 URL: /help-center-preview/ru/chats/how-to-send-a-message-to-a-specific-subscriber
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chats/how-to-send-a-message-to-a-specific-subscriber.mdx
 
 1. Откройте профиль подписчика, которому вы хотите написать сообщение:
 

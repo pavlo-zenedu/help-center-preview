@@ -1,6 +1,5 @@
 # Як увімкнути автовідповідь у неробочий час
 URL: /help-center-preview/uk/settings/how-to-enable-away-message
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/settings/how-to-enable-away-message.mdx
 
 У боті є можливість створити автовідповідь на повідомлення від підписників, які надходять у ваш неробочий час.
 

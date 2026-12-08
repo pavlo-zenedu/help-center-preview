@@ -1,6 +1,5 @@
 # How to design an «In the bot» product
 URL: /help-center-preview/en/digital-products/how-to-design-an-in-the-bot-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/how-to-design-an-in-the-bot-product.mdx
 
 ### Bot username [#h_5a2b08b94c]
 

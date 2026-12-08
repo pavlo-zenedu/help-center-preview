@@ -1,6 +1,5 @@
 # Advantages of the Telegram video player
 URL: /help-center-preview/en/zenedu-overview/advantages-of-the-telegram-video-player
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/zenedu-overview/advantages-of-the-telegram-video-player.mdx
 
 #### 1. Download videos of any length up to 2 GB. For Telegram Premium owners — up to 4 GB. [#h_278aea6c11]
 

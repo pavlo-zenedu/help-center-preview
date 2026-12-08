@@ -1,6 +1,5 @@
 # Restrictions on access to the offer
 URL: /help-center-preview/en/sales/offers/restrictions-on-access-to-the-offer
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/offers/restrictions-on-access-to-the-offer.mdx
 
 With this function you can limit the time of operation of the offer or the number of payments per offer.  
 ​

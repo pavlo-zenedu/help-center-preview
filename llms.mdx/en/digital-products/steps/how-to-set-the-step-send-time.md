@@ -1,6 +1,5 @@
 # How to set the step send time
 URL: /help-center-preview/en/digital-products/steps/how-to-set-the-step-send-time
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/how-to-set-the-step-send-time.mdx
 
 > **This article is relevant for you if your product is a «In the bot»**.
 >

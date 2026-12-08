@@ -1,6 +1,5 @@
 # Покупатель оплатил, но не получил доступ
 URL: /help-center-preview/ru/sales/orders/paid-no-access
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/orders/paid-no-access.mdx
 
 Найдите заказ и проверьте, какой доступ получил подписчик.
 

@@ -1,6 +1,5 @@
 # Як запустити платне ком'юніті або Telegram-канал
 URL: /help-center-preview/uk/get-started/how-to-start-a-paid-community-or-telegram-channel
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/get-started/how-to-start-a-paid-community-or-telegram-channel.mdx
 
 Платформа Zenedu чудово підходить для проєктів, де основним джерелом доходу є платний доступ до спільноти або Telegram-каналу. У цьому розділі ми розповімо, як крок за кроком створити ком’юніті та налаштувати прийом платежів.
 

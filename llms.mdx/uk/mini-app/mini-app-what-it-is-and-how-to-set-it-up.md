@@ -1,6 +1,5 @@
 # Додаток: що це та як налаштувати
 URL: /help-center-preview/uk/mini-app/mini-app-what-it-is-and-how-to-set-it-up
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/mini-app/mini-app-what-it-is-and-how-to-set-it-up.mdx
 
 **Додаток** у Zenedu об’єднує навчання, матеріали й підписки в одному інтерфейсі всередині Telegram. Для оплати вибраний провайдер може відкрити свою сторінку.
 

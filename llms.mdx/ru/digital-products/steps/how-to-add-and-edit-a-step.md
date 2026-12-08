@@ -1,6 +1,5 @@
 # Как добавить и редактировать шаг
 URL: /help-center-preview/ru/digital-products/steps/how-to-add-and-edit-a-step
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/how-to-add-and-edit-a-step.mdx
 
 ### Как добавить шаг [#h_51999f7b2b]
 

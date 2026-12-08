@@ -1,6 +1,5 @@
 # Як поділитись шаблоном продукту чи воронки
 URL: /help-center-preview/uk/digital-products/settings/how-to-share-a-product-or-funnel-template
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/settings/how-to-share-a-product-or-funnel-template.mdx
 
 > Ви можете поділитися шаблоном продукту або воронки з іншим користувачем Zenedu. За посиланням він зможе створити копію у своєму боті.
 

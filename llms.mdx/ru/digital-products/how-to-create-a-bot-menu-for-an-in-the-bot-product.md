@@ -1,6 +1,5 @@
 # Как создать меню для продукта «В боте»
 URL: /help-center-preview/ru/digital-products/how-to-create-a-bot-menu-for-an-in-the-bot-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/how-to-create-a-bot-menu-for-an-in-the-bot-product.mdx
 
 ### Зачем нужно меню [#h_a15fb2f620]
 

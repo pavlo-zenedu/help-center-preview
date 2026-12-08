@@ -1,6 +1,5 @@
 # Get started
 URL: /help-center-preview/en/get-started
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/get-started/index.mdx
 
 Choose a guide to launch a course or paid channel.
 

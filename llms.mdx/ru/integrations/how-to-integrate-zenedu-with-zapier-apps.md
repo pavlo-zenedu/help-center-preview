@@ -1,6 +1,5 @@
 # Как интегрировать Zenedu с другими сервисами через Zapier
 URL: /help-center-preview/ru/integrations/how-to-integrate-zenedu-with-zapier-apps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/integrations/how-to-integrate-zenedu-with-zapier-apps.mdx
 
 Zapier помогает связать Zenedu с другими сервисами без программирования.
 

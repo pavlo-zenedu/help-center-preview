@@ -1,6 +1,5 @@
 # Можливості Zenedu
 URL: /help-center-preview/uk/zenedu-overview/zenedu-features
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu-overview/zenedu-features.mdx
 
 Zenedu — платформа для продажу контенту й навчання в Telegram: курси, підписки, платежі та автоматична видача доступу.
 

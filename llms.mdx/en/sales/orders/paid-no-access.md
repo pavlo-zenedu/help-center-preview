@@ -1,6 +1,5 @@
 # A customer paid but cannot access their purchase
 URL: /help-center-preview/en/sales/orders/paid-no-access
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/orders/paid-no-access.mdx
 
 Find the order and check which product the customer can access.
 

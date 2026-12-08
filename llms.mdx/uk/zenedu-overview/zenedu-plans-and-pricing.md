@@ -1,6 +1,5 @@
 # Тарифи та оплата Zenedu
 URL: /help-center-preview/uk/zenedu-overview/zenedu-plans-and-pricing
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu-overview/zenedu-plans-and-pricing.mdx
 
 ## Тарифи Zenedu [#h_f54da79182]
 

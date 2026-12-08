@@ -1,6 +1,5 @@
 # Как работать с лендингами
 URL: /help-center-preview/ru/sales/offers/how-to-work-with-landings
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/offers/how-to-work-with-landings.mdx
 
 Благодаря этой функции, у вас появилась возможность принимать платежи за пределами бота. И презентовать ваш проект вашим будущим подписчикам.  
 ​

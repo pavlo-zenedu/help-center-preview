@@ -1,6 +1,5 @@
 # Як налаштувати автоматизацію
 URL: /help-center-preview/uk/automations/how-to-set-up-automations
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/automations/how-to-set-up-automations.mdx
 
 За допомогою цього розділу ви можете налаштовувати правила під час виконання різних дій. Це допоможе автоматизувати рутинні завдання в кілька кліків.
 

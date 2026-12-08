@@ -1,6 +1,5 @@
 # Что такое воронка в Zenedu
 URL: /help-center-preview/ru/get-started/what-is-a-funnel-in-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/get-started/what-is-a-funnel-in-zenedu.mdx
 
 Воронки — это маркетинговый инструмент на нашей платформе, предназначенный для многоэтапного прогрева аудитории. Их запускают перед основным продуктом, чтобы вовлечь пользователей, дать им возможность увидеть ценность вашего основного продукта и напоминать о нем.
 

@@ -1,6 +1,5 @@
 # Як працювати з воронками
 URL: /help-center-preview/uk/funnels/how-to-work-with-funnels
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/funnels/how-to-work-with-funnels.mdx
 
 **Воронки** — розділ на платформі, який призначений для безкоштовного контенту.   
 За допомогою воронок ви зможете прогрівати аудиторію перед купівлею продуктів через вебінари, марафони, консультації.   

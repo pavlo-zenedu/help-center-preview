@@ -1,6 +1,5 @@
 # How to start a paid community or Telegram channel
 URL: /help-center-preview/en/get-started/how-to-start-a-paid-community-or-telegram-channel
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/get-started/how-to-start-a-paid-community-or-telegram-channel.mdx
 
 The Zenedu platform is perfect for projects where the main source of income is paid access to a community or Telegram channel. In this section, we’ll explain how to step-by-step create a community and set up payment processing.
 

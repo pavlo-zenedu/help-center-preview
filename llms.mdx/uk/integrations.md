@@ -1,6 +1,5 @@
 # Інтеграції
 URL: /help-center-preview/uk/integrations
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/integrations/index.mdx
 
 - [Zenedu API та вебхуки](/uk/integrations/zenedu-api-webhooks/)
 - [Як інтегрувати Zenedu з іншими сервісами через Zapier](/uk/integrations/how-to-integrate-zenedu-with-zapier-apps/)

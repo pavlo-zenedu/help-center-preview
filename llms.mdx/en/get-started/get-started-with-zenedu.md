@@ -1,6 +1,5 @@
 # Get started with Zenedu
 URL: /help-center-preview/en/get-started/get-started-with-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/get-started/get-started-with-zenedu.mdx
 
 Connect a bot, create a product, and check that a subscriber receives the first lesson.
 

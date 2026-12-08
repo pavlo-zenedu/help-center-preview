@@ -1,6 +1,5 @@
 # Як налаштувати автодожим оплат
 URL: /help-center-preview/uk/sales/offers/how-to-set-up-payment-recovery
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/offers/how-to-set-up-payment-recovery.mdx
 
 Якщо ваш підписник не завершив процес оплати — ви можете налаштувати надсилання повідомлення з нагадуванням про оплату.  
 ​  

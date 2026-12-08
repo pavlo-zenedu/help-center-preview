@@ -1,6 +1,5 @@
 # How to create quiz
 URL: /help-center-preview/en/digital-products/quiz-and-survey/how-to-create-quiz
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/quiz-and-survey/how-to-create-quiz.mdx
 
 > Adding a “Test” step is only available in the “Bot” product
 

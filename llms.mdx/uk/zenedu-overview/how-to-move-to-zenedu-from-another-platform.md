@@ -1,6 +1,5 @@
 # Як переїхати на Zenedu з іншої платформи
 URL: /help-center-preview/uk/zenedu-overview/how-to-move-to-zenedu-from-another-platform
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu-overview/how-to-move-to-zenedu-from-another-platform.mdx
 
 ## **Три кроки для переїзду** [#h_222d744dc9]
 
@@ -24,7 +23,9 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu
 
 ![](</help-center-preview/_next/static/media/50118ae05895753015c0ef2c.3o4ho2ua__o7s.gif>)
 
-## 📚[Створіть продукти та наповніть їх контентом](/uk/get-started/how-to-create-your-digital-product/) [#h_7538d973e9]
+## 📚Створіть продукти та наповніть їх контентом [#h_7538d973e9]
+
+[Інструкція зі створення продукту](/uk/get-started/how-to-create-your-digital-product/).
 
 Додавайте до уроків тексти, зображення, відео, аудіо й файли. Для матеріалів у Telegram немає окремої квоти зберігання Zenedu, а для відео в кабінеті діє ліміт вашого тарифу.
 
@@ -32,7 +33,9 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu
 
 У продукті «У боті» налаштуйте час відправки повідомлень і кроків. У продукті «У кабінеті» налаштуйте, коли уроки стають доступними в кабінеті.
 
-## 🔒 [Налаштуйте час та умови доступу до продуктів](/uk/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/) [#h_6febc59633]
+## 🔒 Налаштуйте час та умови доступу до продуктів [#h_6febc59633]
+
+[Інструкція з налаштування часу доступу](/uk/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/).
 
 Надавайте підписникам доступ до продукту на певний час. Наприклад на 3 місяці або ж до Нового року. Після того, цей час пройде – вони втратять доступ до контенту.
 

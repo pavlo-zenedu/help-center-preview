@@ -1,6 +1,5 @@
 # How to become a Zenedu partner
 URL: /help-center-preview/en/zenedu-overview/how-to-become-a-zenedu-partner
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/zenedu-overview/how-to-become-a-zenedu-partner.mdx
 
 With the Zenedu affiliate program, you can earn $600 – $3,300 per year for every 10 referred users.
 

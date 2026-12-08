@@ -1,6 +1,5 @@
 # Как создать вопрос
 URL: /help-center-preview/ru/digital-products/quiz-and-survey/how-to-create-question
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/quiz-and-survey/how-to-create-question.mdx
 
 > Добавить шаг «Вопрос» можно только в продукт «Бот» или воронке
 

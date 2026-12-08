@@ -1,6 +1,5 @@
 # How to use UTM-tags
 URL: /help-center-preview/en/sales/how-to-use-utm-tags
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/how-to-use-utm-tags.mdx
 
 UTM tags are URL parameters that tell you which source or campaign brought someone to your link.
 

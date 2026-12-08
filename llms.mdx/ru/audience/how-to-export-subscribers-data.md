@@ -1,6 +1,5 @@
 # Как экспортировать подписчиков
 URL: /help-center-preview/ru/audience/how-to-export-subscribers-data
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/audience/how-to-export-subscribers-data.mdx
 
 Благодаря этой функции, вы можете экспортировать список подписчиков из вашего бота.  
 ​

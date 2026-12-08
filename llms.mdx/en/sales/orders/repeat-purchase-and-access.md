@@ -1,6 +1,5 @@
 # A repeat purchase and the student’s access
 URL: /help-center-preview/en/sales/orders/repeat-purchase-and-access
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/orders/repeat-purchase-and-access.mdx
 
 A new payment extends access and does not start a finished product over.
 

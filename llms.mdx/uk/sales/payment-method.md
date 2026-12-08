@@ -1,6 +1,5 @@
 # Способи оплати
 URL: /help-center-preview/uk/sales/payment-method
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/payment-method/index.mdx
 
 - [Як підключити WayForPay](/uk/sales/payment-method/how-to-connect-wayforpay/)
 - [Як підключити Stripe](/uk/sales/payment-method/how-to-connect-stripe/)

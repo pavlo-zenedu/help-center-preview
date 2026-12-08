@@ -1,6 +1,5 @@
 # Как добавить сотрудника
 URL: /help-center-preview/ru/settings/how-to-add-an-employee
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/settings/how-to-add-an-employee.mdx
 
 **Роли сотрудника**
 

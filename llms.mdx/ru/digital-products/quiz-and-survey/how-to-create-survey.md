@@ -1,6 +1,5 @@
 # Как создать опрос
 URL: /help-center-preview/ru/digital-products/quiz-and-survey/how-to-create-survey
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/quiz-and-survey/how-to-create-survey.mdx
 
 > Добавить шаг «Опрос» можно только в продукт «Бот»
 

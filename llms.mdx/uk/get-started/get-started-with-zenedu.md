@@ -1,6 +1,5 @@
 # Як розпочати роботу в Zenedu
 URL: /help-center-preview/uk/get-started/get-started-with-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/get-started/get-started-with-zenedu.mdx
 
 Підключіть бота, створіть продукт і перевірте, як підписник отримує перший урок.
 

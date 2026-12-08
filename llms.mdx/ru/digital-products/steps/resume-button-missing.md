@@ -1,6 +1,5 @@
 # Почему пропала кнопка «Возобновить»
 URL: /help-center-preview/ru/digital-products/steps/resume-button-missing
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/resume-button-missing.mdx
 
 Кнопка есть, только если самый дальний полученный шаг по порядку в продукте — не последний активный.
 

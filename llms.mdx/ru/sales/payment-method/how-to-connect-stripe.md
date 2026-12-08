@@ -1,6 +1,5 @@
 # Как подключить Stripe
 URL: /help-center-preview/ru/sales/payment-method/how-to-connect-stripe
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/payment-method/how-to-connect-stripe.mdx
 
 > Stripe в настоящее время недоступен для использования в Украине. Просим вас учесть эту информацию и использовать платежные системы, которые подходят для вашего региона.
 

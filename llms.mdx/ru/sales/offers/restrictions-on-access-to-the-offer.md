@@ -1,6 +1,5 @@
 # Как настроить ограниченный доступ к тарифу
 URL: /help-center-preview/ru/sales/offers/restrictions-on-access-to-the-offer
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/offers/restrictions-on-access-to-the-offer.mdx
 
 С помощью этой функции вы можете ограничить время работы тарифа или же количество оплат по тарифу.  
 ​

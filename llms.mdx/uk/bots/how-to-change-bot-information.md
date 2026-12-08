@@ -1,6 +1,5 @@
 # Як змінити інформацію про бота
 URL: /help-center-preview/uk/bots/how-to-change-bot-information
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/bots/how-to-change-bot-information.mdx
 
 Інформація про бота — текст, який люди побачать у профілі бота і коли поділяться посиланням з кимось іншим:
 

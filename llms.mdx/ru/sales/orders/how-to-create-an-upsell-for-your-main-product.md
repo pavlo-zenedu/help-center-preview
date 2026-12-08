@@ -1,6 +1,5 @@
 # Как сделать допродажу к основному продукту
 URL: /help-center-preview/ru/sales/orders/how-to-create-an-upsell-for-your-main-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/orders/how-to-create-an-upsell-for-your-main-product.mdx
 
 Важный элемент вашей маркетинговой воронки — это допродажи к основному продукту. К примеру, у вас есть основной курс, а также вы хотите к нему отдельно продавать дополнительный модуль, консультацию или чек-лист. Сейчас мы рассмотрим как это реализовать в Zenedu.
 

@@ -1,6 +1,5 @@
 # How to add modules
 URL: /help-center-preview/en/digital-products/how-to-add-modules
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/how-to-add-modules.mdx
 
 To combine multiple steps together.
 

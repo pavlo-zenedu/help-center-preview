@@ -1,6 +1,5 @@
 # Which product type to choose: In the portal or in the bot
 URL: /help-center-preview/en/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot.mdx
 
 If you are creating a course, mentorship, a club with lessons, or any structured learning — **choose a product in the portal**. This is our main format for educational products, and it’s the one we prioritize developing.
 

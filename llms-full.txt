@@ -1,6 +1,5 @@
 # Как запустить партнёрку
 URL: /help-center-preview/ru/affiliates/how-to-launch-an-affiliates
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/affiliates/how-to-launch-an-affiliates.mdx
 
 **Партнёрская программа** — это инструмент маркетинга, который вы можете использовать для увеличения дохода в Zenedu.
 
@@ -186,13 +185,11 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/affili
 
 # Партнёрка
 URL: /help-center-preview/ru/affiliates
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/affiliates/index.mdx
 
 - [Как запустить партнёрку](/ru/affiliates/how-to-launch-an-affiliates/)
 
 # Как выглядит профиль подписчика
 URL: /help-center-preview/ru/audience/how-the-profile-of-a-subscriber-looks-like
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/audience/how-the-profile-of-a-subscriber-looks-like.mdx
 
 Профиль подписчика — раздел платформы, где вы можете просмотреть всю необходимую информацию по конкретному подписчику.  
 ​  
@@ -253,7 +250,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/audien
 
 # Как выполнять массовые действия с подписчиками
 URL: /help-center-preview/ru/audience/how-to-do-mass-actions-with-subscribers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/audience/how-to-do-mass-actions-with-subscribers.mdx
 
 Массовые действия — удобный инструмент управления подписчиками.   
 Благодаря этой функции вы можете выполнять абсолютно любые действия с вашими подписчиками и экономить ваше время.   
@@ -305,7 +301,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/audien
 
 # Как экспортировать подписчиков
 URL: /help-center-preview/ru/audience/how-to-export-subscribers-data
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/audience/how-to-export-subscribers-data.mdx
 
 Благодаря этой функции, вы можете экспортировать список подписчиков из вашего бота.  
 ​
@@ -341,7 +336,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/audien
 
 # Аудитория
 URL: /help-center-preview/ru/audience
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/audience/index.mdx
 
 - [Как выглядит профиль подписчика](/ru/audience/how-the-profile-of-a-subscriber-looks-like/)
 - [Как экспортировать подписчиков](/ru/audience/how-to-export-subscribers-data/)
@@ -349,7 +343,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/audien
 
 # Как настроить условие для автоматизации
 URL: /help-center-preview/ru/automations/how-to-set-up-a-condition-for-automation
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/automations/how-to-set-up-a-condition-for-automation.mdx
 
 Условия позволяют делать более гибкие настройки в автоматизации. Благодаря этой настройке, автоматизации смогут запускаться только при определённых условиях.
 
@@ -381,7 +374,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/automa
 
 # Как настроить автоматизацию
 URL: /help-center-preview/ru/automations/how-to-set-up-automations
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/automations/how-to-set-up-automations.mdx
 
 С помощью этого раздела вы можете настраивать правила при выполнении различных действий. Это поможет автоматизировать рутинные задачи в несколько кликов.
 
@@ -435,14 +427,12 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/automa
 
 # Автоматизации
 URL: /help-center-preview/ru/automations
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/automations/index.mdx
 
 - [Как настроить автоматизацию](/ru/automations/how-to-set-up-automations/)
 - [Как настроить условие для автоматизации](/ru/automations/how-to-set-up-a-condition-for-automation/)
 
 # Бот привязан к другому сервису
 URL: /help-center-preview/ru/bots/bot-connected-to-another-service
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/bots/bot-connected-to-another-service.mdx
 
 Zenedu останавливает бота, если вебхук Telegram указывает не на Zenedu.
 
@@ -461,7 +451,6 @@ Telegram отдаёт сообщения бота только одному ад
 
 # Как запретить подписку на бота
 URL: /help-center-preview/ru/bots/how-to-ban-a-bot-from-subscribing
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/bots/how-to-ban-a-bot-from-subscribing.mdx
 
 Настройка помогает сократить нежелательные прямые подписки, например от спам-аккаунтов. Она не заменяет настройку доступа к материалам.
 
@@ -479,7 +468,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/bots/h
 
 # Как изменить информацию о боте
 URL: /help-center-preview/ru/bots/how-to-change-bot-information
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/bots/how-to-change-bot-information.mdx
 
 Информация о боте — текст, который люди увидят в профиле бота и когда поделятся ссылкой на бота с кем-то другим:
 
@@ -507,7 +495,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/bots/h
 
 # Как создать и добавить бота в Zenedu
 URL: /help-center-preview/ru/bots/how-to-create-and-add-a-bot-in-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/bots/how-to-create-and-add-a-bot-in-zenedu.mdx
 
 За минуту без технических навыков
 
@@ -573,7 +560,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/bots/h
 
 # Как настроить политику и условия пользования бота
 URL: /help-center-preview/ru/bots/how-to-set-up-the-policy-and-terms-and-conditions
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/bots/how-to-set-up-the-policy-and-terms-and-conditions.mdx
 
 В связи [с последними обновлениями Telegram](https://t.me/BotNews/96), теперь в каждом боте по команде /privacy должна открываться Политика конфиденциальности.
 
@@ -619,7 +605,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/bots/h
 
 # Боты
 URL: /help-center-preview/ru/bots
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/bots/index.mdx
 
 - [Как создать и добавить бота в Zenedu](/ru/bots/how-to-create-and-add-a-bot-in-zenedu/)
 - [Как изменить информацию о боте](/ru/bots/how-to-change-bot-information/)
@@ -629,7 +614,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/bots/i
 
 # Как создать рассылку
 URL: /help-center-preview/ru/broadcasts/how-to-create-a-broadcast
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/broadcasts/how-to-create-a-broadcast.mdx
 
 Рассылки — это инструмент, который позволяет вручную отправлять подписчикам важную информацию, обновления или полезные материалы. Вы самостоятельно создаёте сообщение, выбираете аудиторию и время отправки. Это идеальное решение для анонсов, допродаж и точечных маркетинговых сообщений клиентам.
 
@@ -743,13 +727,11 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/broadc
 
 # Рассылки
 URL: /help-center-preview/ru/broadcasts
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/broadcasts/index.mdx
 
 - [Как создать рассылку](/ru/broadcasts/how-to-create-a-broadcast/)
 
 # Как ограничить время доступа к каналам и группам
 URL: /help-center-preview/ru/chanels-groups/access-time-to-groups-and-channels
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chanels-groups/access-time-to-groups-and-channels.mdx
 
 С помощью этой функции вы можете ограничить время доступа к группам и каналам**.**  
 ​  
@@ -817,7 +799,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chanel
 
 # Как добавить группу или канал в Zenedu
 URL: /help-center-preview/ru/chanels-groups/how-to-add-a-channel-or-group-in-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chanels-groups/how-to-add-a-channel-or-group-in-zenedu.mdx
 
 В Zenedu вы можете монетизировать не только курсы, но и доступ к вашим Telegram-каналам и группам. После подключения система автоматически будет принимать подписки и добавлять или удалять участников из канала или группы в зависимости от статуса подписки — например, после оплаты или окончания доступа.
 
@@ -929,7 +910,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chanel
 
 # Как настроить приглашение в группу или канал
 URL: /help-center-preview/ru/chanels-groups/how-to-set-up-an-invite-message-to-a-group-or-channel
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chanels-groups/how-to-set-up-an-invite-message-to-a-group-or-channel.mdx
 
 Данный функционал нужен, чтобы выслать клиенту приглашение в группу или канал после оплаты.
 
@@ -950,7 +930,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chanel
 
 # Каналы и группы
 URL: /help-center-preview/ru/chanels-groups
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chanels-groups/index.mdx
 
 - [Как добавить группу или канал в Zenedu](/ru/chanels-groups/how-to-add-a-channel-or-group-in-zenedu/)
 - [Как ограничить время доступа к каналам и группам](/ru/chanels-groups/access-time-to-groups-and-channels/)
@@ -958,7 +937,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chanel
 
 # Как удалить или отредактировать сообщение
 URL: /help-center-preview/ru/chats/how-to-delete-or-edit-a-message-in-a-chat
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chats/how-to-delete-or-edit-a-message-in-a-chat.mdx
 
 Вы можете удалить сообщение одновременно из чата и бота подписчика в течение 48 часов после отправки. Редактировать отправленные ранее сообщения любого формата, кроме видеосообщений (в кружке) и стикеров без ограничения времени.  
 ​
@@ -971,7 +949,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chats/
 
 # Как отвечать на сообщения в Telegram
 URL: /help-center-preview/ru/chats/how-to-reply-to-messages-from-subscribers-in-telegram
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chats/how-to-reply-to-messages-from-subscribers-in-telegram.mdx
 
 На сообщения подписчиков можно отвечать прямо в Telegram. В Zenedu откройте «Настройки → Аккаунт → Уведомления» и включите «Новые сообщения» в блоке «Чаты».
 
@@ -998,7 +975,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chats/
 
 # Как написать сообщение подписчику
 URL: /help-center-preview/ru/chats/how-to-send-a-message-to-a-specific-subscriber
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chats/how-to-send-a-message-to-a-specific-subscriber.mdx
 
 1. Откройте профиль подписчика, которому вы хотите написать сообщение:
 
@@ -1022,7 +998,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chats/
 
 # Чаты
 URL: /help-center-preview/ru/chats
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chats/index.mdx
 
 - [Как написать сообщение подписчику](/ru/chats/how-to-send-a-message-to-a-specific-subscriber/)
 - [Как отвечать на сообщения в Telegram](/ru/chats/how-to-reply-to-messages-from-subscribers-in-telegram/)
@@ -1030,7 +1005,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chats/
 
 # Как добавить задание
 URL: /help-center-preview/ru/digital-products/assignments/how-to-add-an-assignment
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/assignments/how-to-add-an-assignment.mdx
 
 > Добавить шаг «Задание» можно только в продукт «Бот»
 
@@ -1060,7 +1034,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как работать с заданиями
 URL: /help-center-preview/ru/digital-products/assignments/how-to-work-with-assignments
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/assignments/how-to-work-with-assignments.mdx
 
 > Добавить шаг «Задание» можно только в продукт «Бот»
 
@@ -1146,14 +1119,12 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Задания
 URL: /help-center-preview/ru/digital-products/assignments
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/assignments/index.mdx
 
 - [Как работать с заданиями](/ru/digital-products/assignments/how-to-work-with-assignments/)
 - [Как добавить задание](/ru/digital-products/assignments/how-to-add-an-assignment/)
 
 # Как добавить модули
 URL: /help-center-preview/ru/digital-products/how-to-add-modules
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/how-to-add-modules.mdx
 
 ## **Зачем нужны модули** [#h_7bbf40b5b4]
 
@@ -1222,7 +1193,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как создать меню для продукта «В боте»
 URL: /help-center-preview/ru/digital-products/how-to-create-a-bot-menu-for-an-in-the-bot-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/how-to-create-a-bot-menu-for-an-in-the-bot-product.mdx
 
 ### Зачем нужно меню [#h_a15fb2f620]
 
@@ -1361,7 +1331,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как создать продукт «В кабинете»
 URL: /help-center-preview/ru/digital-products/how-to-create-an-in-the-portal-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/how-to-create-an-in-the-portal-product.mdx
 
 Продукт «В кабинете» — это **формат продукта, при котором весь контент открывается в интерфейсе приложения**, а не в Telegram-боте. Пользователь получает доступ к личному кабинету, где собраны все уроки, материалы и виден прогресс обучения.
 
@@ -1490,7 +1459,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как оформлять продукт «В боте»
 URL: /help-center-preview/ru/digital-products/how-to-design-an-in-the-bot-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/how-to-design-an-in-the-bot-product.mdx
 
 ### Юзернейм бота [#h_21504f82f9]
 
@@ -1634,7 +1602,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как посмотреть статистику подписчиков в продукте
 URL: /help-center-preview/ru/digital-products/how-to-view-subscriber-statistics-in-a-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/how-to-view-subscriber-statistics-in-a-product.mdx
 
 В каждом продукте вы можете увидеть статистику подписчиков:
 
@@ -1712,7 +1679,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Цифровые продукты
 URL: /help-center-preview/ru/digital-products
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/index.mdx
 
 - [Шаги](/ru/digital-products/steps/)
 - [Уроки](/ru/digital-products/lessons/)
@@ -1728,7 +1694,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как добавить видео в урок
 URL: /help-center-preview/ru/digital-products/lessons/how-to-add-a-video-to-a-lesson
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/lessons/how-to-add-a-video-to-a-lesson.mdx
 
 ## **Как добавить видео в урок в продукте формата** «В кабинете» [#h_4e06cf2a00]
 
@@ -1815,13 +1780,11 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Уроки
 URL: /help-center-preview/ru/digital-products/lessons
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/lessons/index.mdx
 
 - [Как добавить видео в урок](/ru/digital-products/lessons/how-to-add-a-video-to-a-lesson/)
 
 # Как создать вопрос
 URL: /help-center-preview/ru/digital-products/quiz-and-survey/how-to-create-question
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/quiz-and-survey/how-to-create-question.mdx
 
 > Добавить шаг «Вопрос» можно только в продукт «Бот» или воронке
 
@@ -1891,7 +1854,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как создать тест
 URL: /help-center-preview/ru/digital-products/quiz-and-survey/how-to-create-quiz
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/quiz-and-survey/how-to-create-quiz.mdx
 
 > Добавить шаг «Тест» можно только в продукт «Бот»
 
@@ -1957,7 +1919,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как создать опрос
 URL: /help-center-preview/ru/digital-products/quiz-and-survey/how-to-create-survey
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/quiz-and-survey/how-to-create-survey.mdx
 
 > Добавить шаг «Опрос» можно только в продукт «Бот»
 
@@ -1999,7 +1960,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Опросы и тесты
 URL: /help-center-preview/ru/digital-products/quiz-and-survey
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/quiz-and-survey/index.mdx
 
 - [Как создать тест](/ru/digital-products/quiz-and-survey/how-to-create-quiz/)
 - [Как создать опрос](/ru/digital-products/quiz-and-survey/how-to-create-survey/)
@@ -2007,7 +1967,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как ограничить время доступа к продукту
 URL: /help-center-preview/ru/digital-products/settings/how-to-limit-the-time-of-access-to-the-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/settings/how-to-limit-the-time-of-access-to-the-product.mdx
 
 ### **Как работает время доступа к продукту** [#h_c1c2ae048e]
 
@@ -2146,7 +2105,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как защитить контент
 URL: /help-center-preview/ru/digital-products/settings/how-to-protect-content
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/settings/how-to-protect-content.mdx
 
 > **В продукте «В кабинете» можно отдельно включить «Защиту от копирования текста» в настройках продукта. По умолчанию она выключена.** Все уроки и материалы, которые вы добавляете в уроки, будут защищены от скачивания и копирования ссылки на урок или курс.
 
@@ -2252,7 +2210,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как поделиться шаблоном продукта или воронки
 URL: /help-center-preview/ru/digital-products/settings/how-to-share-a-product-or-funnel-template
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/settings/how-to-share-a-product-or-funnel-template.mdx
 
 > Вы можете поделиться шаблоном продукта или воронки с другим пользователем Zenedu. По ссылке он сможет создать копию в своём боте.
 
@@ -2285,7 +2242,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Настройки
 URL: /help-center-preview/ru/digital-products/settings
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/settings/index.mdx
 
 - [Как защитить контент](/ru/digital-products/settings/how-to-protect-content/)
 - [Как ограничить время доступа к продукту](/ru/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/)
@@ -2293,7 +2249,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как добавить тег через кнопку
 URL: /help-center-preview/ru/digital-products/steps/adding-tags-through-buttons
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/adding-tags-through-buttons.mdx
 
 Эта статья актуальна для продуктов «Бот». Для продуктов «Приложение» она не подходит. Подробнее — в статье [«Типы продуктов в Zenedu»](/ru/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot/).
 
@@ -2349,7 +2304,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как добавить и редактировать шаг
 URL: /help-center-preview/ru/digital-products/steps/how-to-add-and-edit-a-step
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/how-to-add-and-edit-a-step.mdx
 
 ### Как добавить шаг [#h_51999f7b2b]
 
@@ -2438,7 +2392,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как добавить вложения в шаг
 URL: /help-center-preview/ru/digital-products/steps/how-to-add-attachments-to-a-step
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/how-to-add-attachments-to-a-step.mdx
 
 ### Как добавить видео вложения в продукте «В кабинете» [#h_7143867e45]
 
@@ -2524,7 +2477,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как добавить кнопки в шаг
 URL: /help-center-preview/ru/digital-products/steps/how-to-add-buttons-to-a-step
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/how-to-add-buttons-to-a-step.mdx
 
 Эта статья актуальна для продуктов «Бот». Для продуктов «Приложение» она не подходит. Подробнее — в статье [«Типы продуктов в Zenedu»](/ru/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot/).
 
@@ -2615,7 +2567,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как скрыть вложение под спойлер
 URL: /help-center-preview/ru/digital-products/steps/how-to-hide-an-attachment-under-a-spoiler
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/how-to-hide-an-attachment-under-a-spoiler.mdx
 
 > **Эта статья актуальна для вас, если у вас продукт «В боте»**.
 >
@@ -2642,7 +2593,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как отправить шаг вручную
 URL: /help-center-preview/ru/digital-products/steps/how-to-send-a-step-manually
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/how-to-send-a-step-manually.mdx
 
 > **Эта статья актуальна для вас, если у вас продукт «В боте»**.
 >
@@ -2680,7 +2630,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как настроить время отправки шага
 URL: /help-center-preview/ru/digital-products/steps/how-to-set-the-step-send-time
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/how-to-set-the-step-send-time.mdx
 
 > **Эта статья актуальна для вас, если у вас продукт «В боте»**.
 >
@@ -2803,7 +2752,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как включить автоудаление шагов
 URL: /help-center-preview/ru/digital-products/steps/how-to-turn-on-auto-delete-steps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/how-to-turn-on-auto-delete-steps.mdx
 
 > **Эта статья актуальна для вас, если у вас продукт «В боте»**.
 >
@@ -2871,7 +2819,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Как работать с шагами
 URL: /help-center-preview/ru/digital-products/steps/how-to-work-with-steps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/how-to-work-with-steps.mdx
 
 ## **Что такое шаги** [#h_a8b80c1a6f]
 
@@ -3035,7 +2982,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Шаги
 URL: /help-center-preview/ru/digital-products/steps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/index.mdx
 
 - [Как работать с шагами](/ru/digital-products/steps/how-to-work-with-steps/)
 - [Шаг не приходит подписчику: что проверить](/ru/digital-products/steps/step-not-arriving/)
@@ -3051,7 +2997,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Почему пропала кнопка «Возобновить»
 URL: /help-center-preview/ru/digital-products/steps/resume-button-missing
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/resume-button-missing.mdx
 
 Кнопка есть, только если самый дальний полученный шаг по порядку в продукте — не последний активный.
 
@@ -3076,7 +3021,6 @@ Zenedu смотрит на самый дальний шаг, который по
 
 # Шаг не приходит подписчику: что проверить
 URL: /help-center-preview/ru/digital-products/steps/step-not-arriving
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/step-not-arriving.mdx
 
 Проверьте предпросмотр, статус бота и продукта, условие отправки и вложения.
 
@@ -3118,7 +3062,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 
 # Какой тип продукта выбрать: приложение или бот
 URL: /help-center-preview/ru/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot.mdx
 
 Если вы создаёте курс, наставничество, клуб с уроками или любое структурированное обучение — **выбирайте продукт «В кабинете»**. Это наш основной формат для обучающих продуктов, именно в него мы развиваем платформу в первую очередь.
 
@@ -3163,9 +3106,13 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digita
 > ​  
 > Начните с продукта в кабинете. Это основной формат для обучающих продуктов, и именно туда сначала попадают новые возможности платформы. Если позже поймёте, что ваш сценарий ближе к бот-формату — расскажите нам в поддержке, поможем разобраться.
 
+# Все функции
+URL: /help-center-preview/ru/functions
+
+Полный каталог инструкций и настроек Zenedu.
+
 # Как работать с лендингами для воронок
 URL: /help-center-preview/ru/funnels/funnel-lendings
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/funnels/funnel-lendings.mdx
 
 Благодаря этой функции вы можете рекламировать ваш бот, увеличивать и отслеживать конверсию.  
 ​
@@ -3234,7 +3181,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/funnel
 
 # Как собирать контакты подписчиков
 URL: /help-center-preview/ru/funnels/how-to-collect-contacts-of-subscribers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/funnels/how-to-collect-contacts-of-subscribers.mdx
 
 ## Как работает запрос контактов у подписчиков [#h_9a27b497d6]
 
@@ -3270,7 +3216,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/funnel
 
 # Как работать с воронками
 URL: /help-center-preview/ru/funnels/how-to-work-with-funnels
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/funnels/how-to-work-with-funnels.mdx
 
 **Воронки** — раздел на платформе, который предназначен для бесплатного контента.  
 С помощью воронок вы сможете прогревать аудиторию перед покупкой продуктов через вебинары, марафоны, консультации.  
@@ -3339,7 +3284,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/funnel
 
 # Воронки
 URL: /help-center-preview/ru/funnels
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/funnels/index.mdx
 
 - [Как работать с воронками](/ru/funnels/how-to-work-with-funnels/)
 - [Как собирать контакты подписчиков](/ru/funnels/how-to-collect-contacts-of-subscribers/)
@@ -3347,7 +3291,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/funnel
 
 # Как начать работу в Zenedu
 URL: /help-center-preview/ru/get-started/get-started-with-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/get-started/get-started-with-zenedu.mdx
 
 Подключите бота, создайте продукт и проверьте, как подписчик получает первый урок.
 
@@ -3530,7 +3473,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/get-st
 
 # Как создать свой диджитал-продукт
 URL: /help-center-preview/ru/get-started/how-to-create-your-digital-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/get-started/how-to-create-your-digital-product.mdx
 
 **Zenedu** идеально подходит для креаторов, авторов курсов и предпринимателей, которые хотят быстро и удобно запустить свой цифровой продукт в боте и контролировать монетизацию контента.
 
@@ -3711,7 +3653,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/get-st
 
 # Как запустить платное комьюнити или Telegram-канал
 URL: /help-center-preview/ru/get-started/how-to-start-a-paid-community-or-telegram-channel
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/get-started/how-to-start-a-paid-community-or-telegram-channel.mdx
 
 Платформа Zenedu отлично подходит для проектов, где основным источником дохода является платный доступ к сообществу или Telegram-каналу. В этом разделе мы расскажем, как шаг за шагом создать комьюнити и настроить приём платежей.
 
@@ -3841,7 +3782,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/get-st
 
 # Начало работы
 URL: /help-center-preview/ru/get-started
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/get-started/index.mdx
 
 Выберите маршрут запуска курса или платного канала.
 
@@ -3852,7 +3792,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/get-st
 
 # Что такое воронка в Zenedu
 URL: /help-center-preview/ru/get-started/what-is-a-funnel-in-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/get-started/what-is-a-funnel-in-zenedu.mdx
 
 Воронки — это маркетинговый инструмент на нашей платформе, предназначенный для многоэтапного прогрева аудитории. Их запускают перед основным продуктом, чтобы вовлечь пользователей, дать им возможность увидеть ценность вашего основного продукта и напоминать о нем.
 
@@ -3899,32 +3838,111 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/get-st
 
 Как настраивать воронки — [читайте в детальной статье.](/ru/funnels/how-to-work-with-funnels/)
 
+# Выбрать формат курса
+URL: /help-center-preview/ru/guides/choose-course-format
+
+Сравните библиотеку уроков в кабинете и сообщения в Telegram.
+
+Начните с того, где ученик откроет первый урок и как вернётся к нему позже.
+
+| Как будет учиться ученик | Формат |
+| --- | --- |
+| Откроет список уроков, вернётся к материалам и продолжит с нужного места | **«В кабинете»**. Уроки видны в приложении Telegram и в Zenedu Web, если автор его опубликовал. |
+| Получит материал в чате по расписанию или после действия | **«В боте»**. Материалы приходят шагами в Telegram. |
+
+Для курса с библиотекой начните с кабинета. Если уроки должны приходить сообщениями в чат, выберите бота. [Подробное сравнение форматов](/ru/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot/).
+
+Для кабинета выберите точку входа. [Приложение](/ru/mini-app/mini-app-what-it-is-and-how-to-set-it-up/) открывается внутри Telegram. [Zenedu Web](/ru/zenedu-web/what-is-zenedu-web/) работает в браузере и использует Telegram для входа.
+
+[Продолжить настройку первого курса](/ru/guides/first-course/).
+
+# Запустить и продать первый курс
+URL: /help-center-preview/ru/guides/first-course
+
+Подготовьте один урок и пройдите путь от ссылки до обучения с аккаунта покупателя.
+
+## Выберите формат и модель оплаты [#выберите-формат-и-модель-оплаты]
+
+Для библиотеки уроков начните с продукта **«В кабинете»**. Если материалы должны приходить сообщениями, выберите **«В боте»**. [Сравните форматы и способы входа](/ru/guides/choose-course-format/).
+
+Для пробного запуска подойдёт [ссылка без оплаты](/ru/sales/offers/access-links/). Для продажи на оговорённых условиях выберите [разовую оплату](/ru/sales/offers/how-to-work-with-offers/). Для доступа с автоматическим продлением используйте [тариф по подписке](/ru/sales/offers/how-to-work-with-subscription-plans/).
+
+## Подготовьте первый урок [#подготовьте-первый-урок]
+
+[Подключите бота](/ru/bots/how-to-create-and-add-a-bot-in-zenedu/). Создайте продукт [в кабинете](/ru/digital-products/how-to-create-an-in-the-portal-product/) или [в боте](/ru/get-started/how-to-create-your-digital-product/). В кабинете добавьте урок с доступом «Сразу». В боте добавьте первый шаг и настройте отправку при добавлении, если он должен прийти сразу.
+
+## Настройте доступ и откройте курс [#настройте-доступ-и-откройте-курс]
+
+Добавьте продукт в [тариф покупателя](/ru/sales/offers/how-to-work-with-offers/) и проверьте срок доступа. Для продажи подключите [способ приёма платежей](/ru/sales/how-to-accept-payments-in-zenedu/). [Активируйте продукт](/ru/get-started/get-started-with-zenedu/#h_a1d4dc4ab4), опубликуйте урок в кабинете или проверьте, что шаг в боте готов к отправке. Скопируйте ссылку для ученика.
+
+## Проверьте путь покупателя [#проверьте-путь-покупателя]
+
+1. Откройте ссылку с отдельного Telegram-аккаунта. Получите доступ без оплаты или пройдите проверочную покупку.
+2. В кабинете автора проверьте [статус заказа](/ru/sales/orders/how-to-work-with-payments/) для платного сценария и запись о доступе в профиле подписчика.
+3. Откройте первый урок в приложении или Zenedu Web либо дождитесь первого шага в чате. Проверьте, что материал открывается.
+
+Если урок недоступен, [проверьте доступ](/ru/help/). После запуска отправьте ученикам [инструкцию по первому уроку](/ru/students/open-first-lesson/).
+
+# Сценарии
+URL: /help-center-preview/ru/guides
+
+Выберите задачу и пройдите путь от первого решения до проверки результата.
+
+# Запустить платный клуб или Telegram-канал
+URL: /help-center-preview/ru/guides/paid-community
+
+Настройте оплату клуба и проверьте вступление и окончание доступа.
+
+## Определите, что получит участник [#определите-что-получит-участник]
+
+Выберите **канал** для публикаций, **группу** для общения или добавьте **продукт в кабинете**, если клубу нужна библиотека. Один [тариф](/ru/sales/offers/how-to-work-with-offers/) может включать несколько ресурсов.
+
+Разовая оплата подходит для доступа на заданный срок или бессрочно. Для автоматического продления выберите подписку. Сверьте [условия рекуррентных платежей](/ru/sales/offers/how-to-work-with-subscription-plans/#h_aedf360fdd) и проверьте доступность способа оплаты в настройках тарифа у вашего мерчанта.
+
+## Подключите ресурс и тариф [#подключите-ресурс-и-тариф]
+
+1. [Подключите бота](/ru/bots/how-to-create-and-add-a-bot-in-zenedu/), назначьте его администратором и [добавьте канал или группу](/ru/chanels-groups/how-to-add-a-channel-or-group-in-zenedu/).
+2. Добавьте ресурсы в тариф. Для разовой оплаты задайте [срок доступа](/ru/chanels-groups/access-time-to-groups-and-channels/). Для подписки укажите сумму и период.
+3. [Настройте приглашение](/ru/chanels-groups/how-to-set-up-an-invite-message-to-a-group-or-channel/). Из сообщения должно быть понятно, как вступить в каждый ресурс.
+
+## Проверьте вступление и закрытие доступа [#проверьте-вступление-и-закрытие-доступа]
+
+Откройте ссылку с отдельного аккаунта, пройдите проверочную покупку и вступите по приглашению. В кабинете сверьте заказ и доступ в профиле подписчика.
+
+Для подписки проверьте [отмену в меню бота](/ru/students/cancel-subscription/). Будущие списания остановятся, а доступ сохранится до конца оплаченного периода. Проверьте окончание доступа отдельным коротким тестом. Если участник получил тот же ресурс по другому тарифу, проверьте и его срок действия.
+
+Если приглашение не пришло, [проверьте заказ и состав тарифа](/ru/sales/orders/paid-no-access/).
+
+# Решить проблему
+URL: /help-center-preview/ru/help
+
+Проверьте доступ, оплату и доставку сообщений или свяжитесь с поддержкой.
+
+## Выберите, что произошло [#выберите-что-произошло]
+
+- **Оплата прошла, а курс не открылся.** Ученику поможет [проверка доступа после оплаты](/ru/students/access-after-payment/). Автору нужно [проверить заказ, состав тарифа и профиль подписчика](/ru/sales/orders/paid-no-access/).
+- **Курс виден, а урок закрыт.** Проверьте [дату старта и расписание уроков](/ru/students/open-first-lesson/).
+- **Шаг не пришёл в Telegram.** [Проверьте расписание и статус отправки](/ru/digital-products/steps/step-not-arriving/).
+- **Не получается оплатить платформу.** [Проверьте способ оплаты подписки Zenedu](/ru/zenedu-overview/zenedu-plans-and-pricing/#h_872c53f8f0). С вопросом об оплате курса обратитесь к его автору.
+
+## Если нужна помощь [#если-нужна-помощь]
+
+Ученик обращается к автору курса или организатору клуба. Укажите название продукта, аккаунт Telegram и что показал экран.
+
+Автор может написать в чат в кабинете или [в поддержку Zenedu в Telegram](https://t.me/zenedusupportbot). Приложите название бота и продукта, время и часовой пояс, ожидаемый результат и то, что увидел ученик. Для покупки укажите номер заказа, если он есть. Скрывайте платёжные реквизиты и коды входа.
+
 # База знаний Zenedu
 URL: /help-center-preview/ru
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/index.mdx
 
-Инструкции по работе с Zenedu.
+Запустите обучение, настройте продажи или помогите ученику получить доступ.
 
-- [О Zenedu](/ru/zenedu-overview/)
-- [Начало работы](/ru/get-started/)
-- [Боты](/ru/bots/)
-- [Приложение](/ru/mini-app/)
-- [Цифровые продукты](/ru/digital-products/)
-- [Каналы и группы](/ru/chanels-groups/)
-- [Воронки](/ru/funnels/)
-- [Рассылки](/ru/broadcasts/)
-- [Партнёрка](/ru/affiliates/)
-- [Автоматизации](/ru/automations/)
-- [Продажи](/ru/sales/)
-- [Zenedu Web](/ru/zenedu-web/)
-- [Аудитория](/ru/audience/)
-- [Чаты](/ru/chats/)
-- [Интеграции](/ru/integrations/)
-- [Настройки](/ru/settings/)
+- [Сценарии](/ru/guides/)
+- [Для учеников](/ru/students/)
+- [Все функции](/ru/functions/)
+- [Решить проблему](/ru/help/)
 
 # Интеграция Google Sheets
 URL: /help-center-preview/ru/integrations/google-sheets
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/integrations/google-sheets.mdx
 
 С помощью Google Sheets можно записывать данные из Zenedu в таблицу автоматически. Сначала подключите таблицу, затем настройте правило, которое будет добавлять или обновлять строки.
 
@@ -4014,7 +4032,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/integr
 
 # Google Tag Manager
 URL: /help-center-preview/ru/integrations/google-tag-manager
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/integrations/google-tag-manager.mdx
 
 Google Tag Manager позволяет управлять JS кодами на сайте. Это бесплатный инструмент, который позволяет легко и быстро управлять тегами на вашем сайте или в мобильном приложении без необходимости вмешательства в код.
 
@@ -4079,7 +4096,6 @@ Google Tag Manager позволяет управлять JS кодами на с
 
 # Как подключить Google Analytics
 URL: /help-center-preview/ru/integrations/how-to-connect-google-analytics-to-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/integrations/how-to-connect-google-analytics-to-zenedu.mdx
 
 Google Аналитика — это платформа для сбора данных с сайтов и приложений и создания отчетов с информацией, полезной для вашего бизнеса.  
 ​  
@@ -4150,7 +4166,6 @@ Google Аналитика — это платформа для сбора дан
 
 # Как подключить Meta Pixel и САPI
 URL: /help-center-preview/ru/integrations/how-to-connect-meta-pixel-and-capi
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/integrations/how-to-connect-meta-pixel-and-capi.mdx
 
 Meta Pixel позволяет отслеживать действия посетителей лендингов. Отслеженные конверсии будут отображаться в Meta Events Manager — они помогут вам анализировать эффективность воронок и точнее настраивать рекламные кампании.
 
@@ -4222,7 +4237,6 @@ Meta Pixel позволяет отслеживать действия посет
 
 # Как интегрировать Zenedu с другими сервисами через Zapier
 URL: /help-center-preview/ru/integrations/how-to-integrate-zenedu-with-zapier-apps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/integrations/how-to-integrate-zenedu-with-zapier-apps.mdx
 
 Zapier помогает связать Zenedu с другими сервисами без программирования.
 
@@ -4396,7 +4410,6 @@ Zapier автоматически откроет настройки интегр
 
 # Интеграции
 URL: /help-center-preview/ru/integrations
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/integrations/index.mdx
 
 - [Zenedu API и вебхуки](/ru/integrations/zenedu-api-webhooks/)
 - [Как интегрировать Zenedu с другими сервисами через Zapier](/ru/integrations/how-to-integrate-zenedu-with-zapier-apps/)
@@ -4408,7 +4421,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/integr
 
 # Zenedu API и вебхуки
 URL: /help-center-preview/ru/integrations/zenedu-api-webhooks
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/integrations/zenedu-api-webhooks.mdx
 
 API и вебхуки помогают связать Zenedu с вашим сайтом, CRM и другими сервисами: передавать данные и автоматизировать работу.
 
@@ -4463,7 +4475,6 @@ API и вебхуки помогают связать Zenedu с вашим са�
 
 # Zenedu MCP
 URL: /help-center-preview/ru/integrations/zenedu-mcp
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/integrations/zenedu-mcp.mdx
 
 **MCP (Model Context Protocol)** позволяет подключить ИИ-агента к Zenedu и работать с проектом через чат. Вы описываете задачу обычными словами, а агент получает нужные данные и выполняет доступные действия: создаёт курсы и воронки, помогает работать с подписчиками, продажами, рассылками и автоматизациями.
 
@@ -4700,7 +4711,6 @@ MCP-сервер входит в ваш тариф Zenedu. ИИ-сервис о�
 
 # Как разместить приложение на домашнем экране
 URL: /help-center-preview/ru/mini-app/how-to-add-mini-app-to-the-home-screen
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/mini-app/how-to-add-mini-app-to-the-home-screen.mdx
 
 Если добавить ваше **приложение** на **домашний экран**, пользователи смогут открывать приложение в два касания — без поиска бота в чатах и без переходов по меню. Это удобно, потому что:
 
@@ -4756,14 +4766,12 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/mini-a
 
 # Приложение
 URL: /help-center-preview/ru/mini-app
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/mini-app/index.mdx
 
 - [Приложение: что это и как настроить](/ru/mini-app/mini-app-what-it-is-and-how-to-set-it-up/)
 - [Как разместить приложение на домашнем экране](/ru/mini-app/how-to-add-mini-app-to-the-home-screen/)
 
 # Приложение: что это и как настроить
 URL: /help-center-preview/ru/mini-app/mini-app-what-it-is-and-how-to-set-it-up
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/mini-app/mini-app-what-it-is-and-how-to-set-it-up.mdx
 
 **Приложение** в Zenedu собирает обучение, материалы и подписки в одном интерфейсе внутри Telegram. Для оплаты выбранный провайдер может открыть свою страницу.
 
@@ -4982,7 +4990,6 @@ Main App в BotFather и публикация в Zenedu — отдельные �
 
 # Как принимать платежи через Zenedu
 URL: /help-center-preview/ru/sales/how-to-accept-payments-in-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/how-to-accept-payments-in-zenedu.mdx
 
 Автоматическим и ручным способом
 
@@ -5092,7 +5099,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как использовать промокоды
 URL: /help-center-preview/ru/sales/how-to-use-coupons
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/how-to-use-coupons.mdx
 
 Для настройки промокода выполните следующее:
 
@@ -5140,7 +5146,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как использовать UTM-метки
 URL: /help-center-preview/ru/sales/how-to-use-utm-tags
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/how-to-use-utm-tags.mdx
 
 UTM-метки — это параметры ссылки. По ним можно узнать, откуда пришли подписчики.
 
@@ -5207,7 +5212,6 @@ UTM-метки состоят из пяти основных параметро�
 
 # Продажи
 URL: /help-center-preview/ru/sales
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/index.mdx
 
 - [Магазин](/ru/sales/store/)
 - [Тарифы](/ru/sales/offers/)
@@ -5219,7 +5223,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как использовать ссылки для добавления
 URL: /help-center-preview/ru/sales/offers/access-links
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/offers/access-links.mdx
 
 Ссылка для добавления даёт подписчику доступ к продуктам, каналам и группам по тарифу без оплаты.
 
@@ -5255,7 +5258,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как настроить автодожим оплат
 URL: /help-center-preview/ru/sales/offers/how-to-set-up-payment-recovery
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/offers/how-to-set-up-payment-recovery.mdx
 
 Если ваш подписчик не завершил процесс оплаты — вы можете настроить отправку уведомления с напоминанием про оплату.  
 ​  
@@ -5322,7 +5324,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как работать с лендингами
 URL: /help-center-preview/ru/sales/offers/how-to-work-with-landings
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/offers/how-to-work-with-landings.mdx
 
 Благодаря этой функции, у вас появилась возможность принимать платежи за пределами бота. И презентовать ваш проект вашим будущим подписчикам.  
 ​
@@ -5430,7 +5431,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как работать с тарифами
 URL: /help-center-preview/ru/sales/offers/how-to-work-with-offers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/offers/how-to-work-with-offers.mdx
 
 Тариф в Zenedu определяет, к каким продуктам, каналам и группам подписчик получит доступ и на каких условиях.
 
@@ -5521,7 +5521,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как работать с тарифами по подписке
 URL: /help-center-preview/ru/sales/offers/how-to-work-with-subscription-plans
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/offers/how-to-work-with-subscription-plans.mdx
 
 Тарифы по подписке позволяют принимать регулярные платежи и автоматически продлевать доступ к продуктам, каналам и группам. Вы задаёте стоимость и период подписки, а Zenedu списывает оплату при продлении.
 
@@ -5696,7 +5695,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Тарифы
 URL: /help-center-preview/ru/sales/offers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/offers/index.mdx
 
 - [Как работать с тарифами](/ru/sales/offers/how-to-work-with-offers/)
 - [Как настроить автодожим оплат](/ru/sales/offers/how-to-set-up-payment-recovery/)
@@ -5708,7 +5706,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как настроить ограниченный доступ к тарифу
 URL: /help-center-preview/ru/sales/offers/restrictions-on-access-to-the-offer
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/offers/restrictions-on-access-to-the-offer.mdx
 
 С помощью этой функции вы можете ограничить время работы тарифа или же количество оплат по тарифу.  
 ​
@@ -5768,7 +5765,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Повторные списания по подписке
 URL: /help-center-preview/ru/sales/offers/subscription-retry-schedule
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/offers/subscription-retry-schedule.mdx
 
 Как Zenedu выбирает дни повторных попыток после неуспешного планового списания.
 
@@ -5794,7 +5790,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как сделать допродажу к основному продукту
 URL: /help-center-preview/ru/sales/orders/how-to-create-an-upsell-for-your-main-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/orders/how-to-create-an-upsell-for-your-main-product.mdx
 
 Важный элемент вашей маркетинговой воронки — это допродажи к основному продукту. К примеру, у вас есть основной курс, а также вы хотите к нему отдельно продавать дополнительный модуль, консультацию или чек-лист. Сейчас мы рассмотрим как это реализовать в Zenedu.
 
@@ -5860,7 +5855,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как работать с заказами
 URL: /help-center-preview/ru/sales/orders/how-to-work-with-payments
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/orders/how-to-work-with-payments.mdx
 
 Заказы — раздел, который позволяет просматривать статистику по покупкам внутри бота.  
 ​
@@ -5937,7 +5931,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Заказы
 URL: /help-center-preview/ru/sales/orders
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/orders/index.mdx
 
 - [Как работать с заказами](/ru/sales/orders/how-to-work-with-payments/)
 - [Как сделать допродажу к основному продукту](/ru/sales/orders/how-to-create-an-upsell-for-your-main-product/)
@@ -5946,7 +5939,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Покупатель оплатил, но не получил доступ
 URL: /help-center-preview/ru/sales/orders/paid-no-access
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/orders/paid-no-access.mdx
 
 Найдите заказ и проверьте, какой доступ получил подписчик.
 
@@ -5970,7 +5962,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Повторная покупка и доступ ученика
 URL: /help-center-preview/ru/sales/orders/repeat-purchase-and-access
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/orders/repeat-purchase-and-access.mdx
 
 Новая оплата продлевает доступ и не запускает завершённый продукт с начала.
 
@@ -5994,7 +5985,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как выбрать способ оплаты и сделать первую продажу
 URL: /help-center-preview/ru/sales/payment-method/article-16800448
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/payment-method/article-16800448.mdx
 
 Выберите способ оплаты и проверьте, что после покупки появился заказ и покупатель получил доступ.
 
@@ -6151,7 +6141,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как добавить ручной способ оплаты
 URL: /help-center-preview/ru/sales/payment-method/how-to-add-a-manual-payment-method
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/payment-method/how-to-add-a-manual-payment-method.mdx
 
 Ручной способ оплаты позволяет принимать переводы на банковскую карту, IBAN, криптокошелёк или другие реквизиты. После перевода подписчик отправляет квитанцию, а вы проверяете её и подтверждаете оплату в Zenedu.
 
@@ -6225,7 +6214,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как подключить LiqPay
 URL: /help-center-preview/ru/sales/payment-method/how-to-connect-liqpay
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/payment-method/how-to-connect-liqpay.mdx
 
 ## Как подключить **[LiqPay](https://www.liqpay.ua/)** к **Zenedu** [#h_913df4c5de]
 
@@ -6294,7 +6282,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как подключить Mollie
 URL: /help-center-preview/ru/sales/payment-method/how-to-connect-mollie
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/payment-method/how-to-connect-mollie.mdx
 
 Чтобы подключить Mollie к Zenedu, вам необходимо:
 
@@ -6327,7 +6314,6 @@ Mollie появится в списке способов оплаты.
 
 # Как подключить NOWPayments
 URL: /help-center-preview/ru/sales/payment-method/how-to-connect-nowpayments
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/payment-method/how-to-connect-nowpayments.mdx
 
 Чтобы подключить NOWPayments к Zenedu, выполните следующие шаги.
 
@@ -6369,7 +6355,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как подключить PayPal
 URL: /help-center-preview/ru/sales/payment-method/how-to-connect-paypal
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/payment-method/how-to-connect-paypal.mdx
 
 > PayPal Business в настоящее время недоступен для использования в Украине. Просим вас учесть эту информацию и использовать платежные системы подходящие для вашего региона.
 
@@ -6445,7 +6430,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как подключить plata by mono
 URL: /help-center-preview/ru/sales/payment-method/how-to-connect-plata-by-mono
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/payment-method/how-to-connect-plata-by-mono.mdx
 
 Чтобы подключить платежи от Monobank необходимо:   
 ​  
@@ -6496,7 +6480,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как подключить Stripe
 URL: /help-center-preview/ru/sales/payment-method/how-to-connect-stripe
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/payment-method/how-to-connect-stripe.mdx
 
 > Stripe в настоящее время недоступен для использования в Украине. Просим вас учесть эту информацию и использовать платежные системы, которые подходят для вашего региона.
 
@@ -6571,7 +6554,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как подключить Telegram Stars
 URL: /help-center-preview/ru/sales/payment-method/how-to-connect-telegram-stars
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/payment-method/how-to-connect-telegram-stars.mdx
 
 Telegram представил новую валюту – Telegram Stars, благодаря которой разработчики чат-ботов могут принимать платежи за цифровые товары и услуги.
 
@@ -6643,7 +6625,6 @@ Telegram представил новую валюту – Telegram Stars, бла
 
 # Как подключить WayForPay
 URL: /help-center-preview/ru/sales/payment-method/how-to-connect-wayforpay
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/payment-method/how-to-connect-wayforpay.mdx
 
 Чтобы подключить [WayForPa](https://m.wayforpay.com/en/account/site/login)y к Zenedu, вам необходимо:   
 ​
@@ -6696,7 +6677,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как подключить Whitepay
 URL: /help-center-preview/ru/sales/payment-method/how-to-connect-whitepay
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/payment-method/how-to-connect-whitepay.mdx
 
 > **Интеграция Whitepay и Zenedu доступна для ФЛП и юридических лиц**
 >
@@ -6786,7 +6766,6 @@ Slug нужно указать в поле **Slug** в Zenedu
 
 # Способы оплаты
 URL: /help-center-preview/ru/sales/payment-method
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/payment-method/index.mdx
 
 - [Как подключить WayForPay](/ru/sales/payment-method/how-to-connect-wayforpay/)
 - [Как подключить Stripe](/ru/sales/payment-method/how-to-connect-stripe/)
@@ -6802,13 +6781,11 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Магазин
 URL: /help-center-preview/ru/sales/store
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/store/index.mdx
 
 - [Магазин: что это и как настроить](/ru/sales/store/store-what-it-is-and-how-to-set-it-up/)
 
 # Магазин: что это и как настроить
 URL: /help-center-preview/ru/sales/store/store-what-it-is-and-how-to-set-it-up
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/store/store-what-it-is-and-how-to-set-it-up.mdx
 
 <iframe src="https://www.youtube-nocookie.com/embed/wQmj6_SfN5U" title="Видео на YouTube" loading="lazy" className="aspect-video w-full" allowFullScreen />
 
@@ -6885,7 +6862,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/
 
 # Как добавить сотрудника
 URL: /help-center-preview/ru/settings/how-to-add-an-employee
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/settings/how-to-add-an-employee.mdx
 
 **Роли сотрудника**
 
@@ -6929,7 +6905,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/settin
 
 # Как включить автоответ в нерабочее время
 URL: /help-center-preview/ru/settings/how-to-enable-away-message
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/settings/how-to-enable-away-message.mdx
 
 В боте существует возможность создать автоответ на сообщения от подписчиков, которые приходят в ваше нерабочее время.
 
@@ -6957,7 +6932,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/settin
 
 # Как включить уведомления
 URL: /help-center-preview/ru/settings/how-to-enable-notifications
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/settings/how-to-enable-notifications.mdx
 
 Откройте «Настройки → Аккаунт → Уведомления» и включите переключатели рядом с событиями, о которых хотите получать уведомления.
 
@@ -6969,15 +6943,62 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/settin
 
 # Настройки
 URL: /help-center-preview/ru/settings
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/settings/index.mdx
 
 - [Как включить уведомления](/ru/settings/how-to-enable-notifications/)
 - [Как добавить сотрудника](/ru/settings/how-to-add-an-employee/)
 - [Как включить автоответ в нерабочее время](/ru/settings/how-to-enable-away-message/)
 
+# Получить доступ после оплаты
+URL: /help-center-preview/ru/students/access-after-payment
+
+Найдите приглашение, проверьте Telegram-аккаунт и сообщите автору, если курс не открылся.
+
+1. Проверьте, прошёл ли платёж. Найдите приглашение в почте, включая папку «Спам», или в чате с ботом.
+2. [Войдите](/ru/students/sign-in/) тем же Telegram-аккаунтом, на который оформляли доступ. Проверьте дату старта, если курс открывается позже.
+3. Если приглашения нет или курс не открылся, напишите автору. Укажите дату покупки, название курса, email из заказа и номер заказа, если он есть. Для этой проверки достаточно исходной оплаты.
+
+Если курс виден, а урок закрыт, [проверьте расписание урока](/ru/students/open-first-lesson/).
+
+# Отменить подписку на курс или клуб
+URL: /help-center-preview/ru/students/cancel-subscription
+
+Остановите будущие списания через Telegram-бота и проверьте дату окончания доступа.
+
+1. Откройте бота курса с Telegram-аккаунта, с которого оформляли подписку.
+2. Выберите команду **/subscriptions** в меню или отправьте её боту. Найдите нужную подписку и отмените её.
+3. Проверьте статус и дату окончания доступа. Будущие списания прекращаются, доступ остаётся до конца оплаченного периода.
+
+Если команда или подписка не отображается, напишите автору. Укажите название тарифа и аккаунт Telegram.
+
+# Для учеников
+URL: /help-center-preview/ru/students
+
+Вход, первый урок, доступ после оплаты и управление подпиской.
+
+# Открыть первый урок
+URL: /help-center-preview/ru/students/open-first-lesson
+
+Найдите урок в библиотеке курса или получите первый шаг в Telegram.
+
+1. Откройте приглашение автора или ссылку из сообщения после оплаты.
+2. В библиотеке выберите курс и первый доступный урок. Если материалы приходят сообщениями, проверьте чат с ботом или меню курса, если автор его добавил.
+3. Если урок закрыт, проверьте дату старта. Некоторые уроки открываются по расписанию или после завершения предыдущего.
+
+Если сам курс не виден, [проверьте доступ после оплаты](/ru/students/access-after-payment/). Если урок должен быть открыт, отправьте автору название курса и скриншот.
+
+# Войти в курс
+URL: /help-center-preview/ru/students/sign-in
+
+Откройте ссылку школы с аккаунта Telegram, на который выдан доступ.
+
+1. Откройте ссылку из письма, сообщения об оплате или приглашения. Если ссылки нет, запросите её у автора.
+2. Ссылка на бота откроется в Telegram. Нажмите **Старт**, если бот предлагает начать, и откройте приглашение или меню курса.
+3. Ссылка на веб-версию откроется в браузере. Выберите предложенный способ входа, подтвердите вход тем же Telegram-аккаунтом, которому выдали доступ, и вернитесь в браузер.
+
+[Откройте первый урок](/ru/students/open-first-lesson/). Если вы уже оплатили, но курс не виден, [проверьте доступ](/ru/students/access-after-payment/).
+
 # Преимущества видеоплеера Telegram
 URL: /help-center-preview/ru/zenedu-overview/advantages-of-the-telegram-video-player
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/zenedu-overview/advantages-of-the-telegram-video-player.mdx
 
 #### 1. Загрузка видео любой длительности до 2 ГБ. Для владельцев Telegram Premium —до 4 ГБ. [#h_d36b720b73]
 
@@ -7025,7 +7046,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/zenedu
 
 # Как стать партнёром Zenedu
 URL: /help-center-preview/ru/zenedu-overview/how-to-become-a-zenedu-partner
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/zenedu-overview/how-to-become-a-zenedu-partner.mdx
 
 Благодаря партнёрской программе Zenedu вы можете зарабатывать 600 – 3300 $ в год за каждые 10 приглашённых пользователей.
 
@@ -7105,7 +7125,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/zenedu
 
 # Как переехать на Zenedu с другой платформы
 URL: /help-center-preview/ru/zenedu-overview/how-to-move-to-zenedu-from-another-platform
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/zenedu-overview/how-to-move-to-zenedu-from-another-platform.mdx
 
 **Три шага для переезда**
 
@@ -7129,7 +7148,9 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/zenedu
 
 ![Work From Home Typing GIF by Blue Stahli](</help-center-preview/_next/static/media/50118ae05895753015c0ef2c.3o4ho2ua__o7s.gif>)
 
-### **📚[Создайте продукты и наполните их контентом](/ru/get-started/how-to-create-your-digital-product/)** [#h_6ea822ae44]
+### **📚Создайте продукты и наполните их контентом** [#h_6ea822ae44]
+
+[Инструкция по созданию продукта](/ru/get-started/how-to-create-your-digital-product/).
 
 Добавляйте в уроки тексты, изображения, видео, аудио и файлы. Для материалов в Telegram нет отдельной квоты хранения Zenedu, а для видео в кабинете действует лимит вашего тарифа.
 
@@ -7137,7 +7158,9 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/zenedu
 
 В продукте «В боте» настройте время отправки шагов. В продукте «В кабинете» настройте, когда подписчикам открываются уроки.
 
-### **🔒 [Настройте время и условия доступа к продуктам](/ru/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/)** [#h_49d97cdd63]
+### **🔒 Настройте время и условия доступа к продуктам** [#h_49d97cdd63]
+
+[Инструкция по настройке времени доступа](/ru/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/).
 
 Выдавайте подписчикам доступ к продукту на определённое время. Например, на 3 месяца или до Нового года. После того, как это время пройдёт — они потеряют доступ к контенту.
 
@@ -7165,7 +7188,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/zenedu
 
 # О Zenedu
 URL: /help-center-preview/ru/zenedu-overview
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/zenedu-overview/index.mdx
 
 - [Возможности Zenedu](/ru/zenedu-overview/zenedu-features/)
 - [Тарифы и оплата Zenedu](/ru/zenedu-overview/zenedu-plans-and-pricing/)
@@ -7175,7 +7197,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/zenedu
 
 # Возможности Zenedu
 URL: /help-center-preview/ru/zenedu-overview/zenedu-features
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/zenedu-overview/zenedu-features.mdx
 
 Zenedu — платформа для продажи контента и обучения в Telegram: курсы, подписки, платежи и автоматическая выдача доступа.
 
@@ -7248,7 +7269,6 @@ Zenedu — платформа для продажи контента и обуч
 
 # Тарифы и оплата Zenedu
 URL: /help-center-preview/ru/zenedu-overview/zenedu-plans-and-pricing
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/zenedu-overview/zenedu-plans-and-pricing.mdx
 
 ## **Тарифы Zenedu** [#h_589d411fe8]
 
@@ -7386,13 +7406,11 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/zenedu
 
 # Zenedu Web
 URL: /help-center-preview/ru/zenedu-web
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/zenedu-web/index.mdx
 
 - [Что такое Zenedu Web](/ru/zenedu-web/what-is-zenedu-web/)
 
 # Что такое Zenedu Web
 URL: /help-center-preview/ru/zenedu-web/what-is-zenedu-web
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/zenedu-web/what-is-zenedu-web.mdx
 
 **Zenedu Web** — это веб-платформа, на которой ваши ученики могут проходить обучение через обычный браузер: с компьютера, планшета или телефона.  
 ​  
@@ -7607,7 +7625,6 @@ Zenedu Web можно использовать как самостоятельн
 
 # Як запустити партнерку
 URL: /help-center-preview/uk/affiliates/how-to-launch-an-affiliates
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/affiliates/how-to-launch-an-affiliates.mdx
 
 **Партнерська програма** — це маркетинговий інструмент, який ви можете використовувати для збільшення доходу в Zenedu.
 
@@ -7790,13 +7807,11 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/affili
 
 # Партнерка
 URL: /help-center-preview/uk/affiliates
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/affiliates/index.mdx
 
 - [Як запустити партнерку](/uk/affiliates/how-to-launch-an-affiliates/)
 
 # Як виглядає профіль підписника
 URL: /help-center-preview/uk/audience/how-the-profile-of-a-subscriber-looks-like
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/audience/how-the-profile-of-a-subscriber-looks-like.mdx
 
 Профіль підписника — розділ платформи, де ви можете переглянути всю необхідну інформацію по конкретному підписнику.
 
@@ -7857,7 +7872,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/audien
 
 # Як виконувати масові дії з підписниками
 URL: /help-center-preview/uk/audience/how-to-do-mass-actions-with-subscribers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/audience/how-to-do-mass-actions-with-subscribers.mdx
 
 Масові дії – зручний інструмент управління підписниками.
 
@@ -7911,7 +7925,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/audien
 
 # Як експортувати підписників
 URL: /help-center-preview/uk/audience/how-to-export-subscribers-data
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/audience/how-to-export-subscribers-data.mdx
 
 За допомогою цієї функції ви можете експортувати список підписників з бота.   
 ​
@@ -7947,7 +7960,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/audien
 
 # Аудиторія
 URL: /help-center-preview/uk/audience
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/audience/index.mdx
 
 - [Як виглядає профіль підписника](/uk/audience/how-the-profile-of-a-subscriber-looks-like/)
 - [Як експортувати підписників](/uk/audience/how-to-export-subscribers-data/)
@@ -7955,7 +7967,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/audien
 
 # Як налаштувати умову для автоматизації
 URL: /help-center-preview/uk/automations/how-to-set-up-a-condition-for-automation
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/automations/how-to-set-up-a-condition-for-automation.mdx
 
 Умова дає змогу робити більш гнучкі налаштування в автоматизації. Завдяки цьому налаштуванню, автоматизації зможуть запускатися тільки за певних умов.
 
@@ -7987,7 +7998,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/automa
 
 # Як налаштувати автоматизацію
 URL: /help-center-preview/uk/automations/how-to-set-up-automations
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/automations/how-to-set-up-automations.mdx
 
 За допомогою цього розділу ви можете налаштовувати правила під час виконання різних дій. Це допоможе автоматизувати рутинні завдання в кілька кліків.
 
@@ -8041,14 +8051,12 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/automa
 
 # Автоматизації
 URL: /help-center-preview/uk/automations
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/automations/index.mdx
 
 - [Як налаштувати автоматизацію](/uk/automations/how-to-set-up-automations/)
 - [Як налаштувати умову для автоматизації](/uk/automations/how-to-set-up-a-condition-for-automation/)
 
 # Бот прив’язаний до іншого сервісу
 URL: /help-center-preview/uk/bots/bot-connected-to-another-service
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/bots/bot-connected-to-another-service.mdx
 
 Zenedu зупиняє бота, якщо вебхук Telegram вказує не на Zenedu.
 
@@ -8067,7 +8075,6 @@ Telegram віддає повідомлення бота лише одній ад
 
 # Як заборонити підписуватись на бота
 URL: /help-center-preview/uk/bots/how-to-ban-a-bot-from-subscribing
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/bots/how-to-ban-a-bot-from-subscribing.mdx
 
 Налаштування допомагає зменшити небажані прямі підписки, наприклад від спам-акаунтів. Воно не замінює налаштування доступу до матеріалів.
 
@@ -8083,7 +8090,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/bots/h
 
 # Як змінити інформацію про бота
 URL: /help-center-preview/uk/bots/how-to-change-bot-information
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/bots/how-to-change-bot-information.mdx
 
 Інформація про бота — текст, який люди побачать у профілі бота і коли поділяться посиланням з кимось іншим:
 
@@ -8111,7 +8117,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/bots/h
 
 # Як створити та додати бота в Zenedu
 URL: /help-center-preview/uk/bots/how-to-create-and-add-a-bot-in-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/bots/how-to-create-and-add-a-bot-in-zenedu.mdx
 
 За хвилину без технічних навичок
 
@@ -8178,7 +8183,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/bots/h
 
 # Як налаштувати політику та умови використання бота
 URL: /help-center-preview/uk/bots/how-to-set-up-the-policy-and-terms-and-conditions
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/bots/how-to-set-up-the-policy-and-terms-and-conditions.mdx
 
 У зв'язку з [останніми оновленнями Telegram](https://t.me/BotNews/96), тепер у кожному боті за командою /privacy має відкриватися Політика конфіденційності.
 
@@ -8226,7 +8230,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/bots/h
 
 # Боти
 URL: /help-center-preview/uk/bots
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/bots/index.mdx
 
 - [Як створити та додати бота в Zenedu](/uk/bots/how-to-create-and-add-a-bot-in-zenedu/)
 - [Як змінити інформацію про бота](/uk/bots/how-to-change-bot-information/)
@@ -8236,7 +8239,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/bots/i
 
 # Як створити розсилку
 URL: /help-center-preview/uk/broadcasts/how-to-create-a-broadcast
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/broadcasts/how-to-create-a-broadcast.mdx
 
 Розсилки — це інструмент, який дозволяє вручну надсилати підписникам важливу інформацію, оновлення чи корисні матеріали. Ви самостійно створюєте повідомлення, обираєте аудиторію та час надсилання. Це ідеальне рішення для анонсів, допродажів або точкових маркетингових повідомлень клієнтам.
 
@@ -8350,13 +8352,11 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/broadc
 
 # Розсилки
 URL: /help-center-preview/uk/broadcasts
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/broadcasts/index.mdx
 
 - [Як створити розсилку](/uk/broadcasts/how-to-create-a-broadcast/)
 
 # Як обмежити час доступу до груп та каналів
 URL: /help-center-preview/uk/chanels-groups/access-time-to-groups-and-channels
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chanels-groups/access-time-to-groups-and-channels.mdx
 
 За допомогою цієї функції ви можете обмежити час доступу до груп і каналів.  
 ​  
@@ -8422,7 +8422,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chanel
 
 # Як додати  групу чи канал в Zenedu
 URL: /help-center-preview/uk/chanels-groups/how-to-add-a-channel-or-group-in-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chanels-groups/how-to-add-a-channel-or-group-in-zenedu.mdx
 
 У Zenedu ви можете монетизувати не лише курси, а й доступ до ваших Telegram-каналів і груп. Після підключення система автоматично прийматиме підписки та додаватиме або видалятиме учасників із каналу чи групи залежно від статусу підписки — наприклад, після оплати або завершення доступу.
 
@@ -8537,7 +8536,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chanel
 
 # Як налаштувати запрошення у групу чи канал
 URL: /help-center-preview/uk/chanels-groups/how-to-set-up-an-invite-message-to-a-group-or-channel
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chanels-groups/how-to-set-up-an-invite-message-to-a-group-or-channel.mdx
 
 Цей функціонал потрібен, щоб надіслати клієнту запрошення до групи або каналу після оплати.
 
@@ -8558,7 +8556,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chanel
 
 # Канали і групи
 URL: /help-center-preview/uk/chanels-groups
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chanels-groups/index.mdx
 
 - [Як додати  групу чи канал в Zenedu](/uk/chanels-groups/how-to-add-a-channel-or-group-in-zenedu/)
 - [Як обмежити час доступу до груп та каналів](/uk/chanels-groups/access-time-to-groups-and-channels/)
@@ -8566,7 +8563,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chanel
 
 # Як видалити або редагувати повідомлення
 URL: /help-center-preview/uk/chats/how-to-delete-or-edit-a-message-in-a-chat
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chats/how-to-delete-or-edit-a-message-in-a-chat.mdx
 
 Ви можете видалити повідомлення одночасно з чату та бота передплатника протягом 48 годин після надсилання. Редагувати надіслані раніше повідомлення будь-якого формату, окрім відеоповідомлень (у кружечку) та стікерів без обмеження часу.
 
@@ -8580,7 +8576,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chats/
 
 # Як відповідати на повідомлення в Telegram
 URL: /help-center-preview/uk/chats/how-to-reply-to-messages-from-subscribers-in-telegram
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chats/how-to-reply-to-messages-from-subscribers-in-telegram.mdx
 
 Відповідати підписникам можна прямо в Telegram.
 
@@ -8610,7 +8605,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chats/
 
 # Як надіслати повідомлення підписнику
 URL: /help-center-preview/uk/chats/how-to-send-a-message-to-a-specific-subscriber
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chats/how-to-send-a-message-to-a-specific-subscriber.mdx
 
 1. Відкрийте профіль підписника, якому ви бажаєте написати повідомлення та натисніть на кнопку **«Почати чат»:**  
 ​
@@ -8629,7 +8623,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chats/
 
 # Чати
 URL: /help-center-preview/uk/chats
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chats/index.mdx
 
 - [Як надіслати повідомлення підписнику](/uk/chats/how-to-send-a-message-to-a-specific-subscriber/)
 - [Як відповідати на повідомлення в Telegram](/uk/chats/how-to-reply-to-messages-from-subscribers-in-telegram/)
@@ -8637,7 +8630,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/chats/
 
 # Як додати завдання
 URL: /help-center-preview/uk/digital-products/assignments/how-to-add-an-assignment
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/assignments/how-to-add-an-assignment.mdx
 
 > Додати крок «Завдання» можна лише в продукт «Бот»
 
@@ -8667,7 +8659,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як працювати із завданнями
 URL: /help-center-preview/uk/digital-products/assignments/how-to-work-with-assignments
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/assignments/how-to-work-with-assignments.mdx
 
 > Додати крок «Завдання» можна лише в продукт «Бот»
 
@@ -8752,14 +8743,12 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Завдання
 URL: /help-center-preview/uk/digital-products/assignments
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/assignments/index.mdx
 
 - [Як працювати із завданнями](/uk/digital-products/assignments/how-to-work-with-assignments/)
 - [Як додати завдання](/uk/digital-products/assignments/how-to-add-an-assignment/)
 
 # Як додати модулі
 URL: /help-center-preview/uk/digital-products/how-to-add-modules
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/how-to-add-modules.mdx
 
 ## **Навіщо потрібні модулі** [#h_323921eac8]
 
@@ -8829,7 +8818,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як створити меню для продукту «У боті»
 URL: /help-center-preview/uk/digital-products/how-to-create-a-bot-menu-for-an-in-the-bot-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/how-to-create-a-bot-menu-for-an-in-the-bot-product.mdx
 
 ### Навіщо потрібно меню бота [#h_e77c503d68]
 
@@ -8943,7 +8931,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як створити продукт «У кабінеті»
 URL: /help-center-preview/uk/digital-products/how-to-create-an-in-the-portal-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/how-to-create-an-in-the-portal-product.mdx
 
 Продукт «У кабінеті» — це **формат продукту, за якого весь контент відкривається в інтерфейсі додатка або на веб-платформі**, а не в Telegram-боті. Користувач отримує доступ до особистого кабінету, де зібрані всі уроки та матеріали, а також відображається прогрес навчання.
 
@@ -9073,7 +9060,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як оформляти продукт «У боті»
 URL: /help-center-preview/uk/digital-products/how-to-design-an-in-the-bot-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/how-to-design-an-in-the-bot-product.mdx
 
 ### Юзернейм бота [#h_7c677ed126]
 
@@ -9230,7 +9216,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як переглянути статистику підписників у продукті
 URL: /help-center-preview/uk/digital-products/how-to-view-subscriber-statistics-in-a-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/how-to-view-subscriber-statistics-in-a-product.mdx
 
 У кожному продукті ви можете побачити статистику підписників:
 
@@ -9308,7 +9293,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Цифрові продукти
 URL: /help-center-preview/uk/digital-products
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/index.mdx
 
 - [Кроки](/uk/digital-products/steps/)
 - [Уроки](/uk/digital-products/lessons/)
@@ -9324,7 +9308,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як додати відео до уроку
 URL: /help-center-preview/uk/digital-products/lessons/how-to-add-a-video-to-a-lesson
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/lessons/how-to-add-a-video-to-a-lesson.mdx
 
 ## Як додати відео до уроку в продукті «У кабінеті» [#h_648b5390dd]
 
@@ -9411,13 +9394,11 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Уроки
 URL: /help-center-preview/uk/digital-products/lessons
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/lessons/index.mdx
 
 - [Як додати відео до уроку](/uk/digital-products/lessons/how-to-add-a-video-to-a-lesson/)
 
 # Як створити питання
 URL: /help-center-preview/uk/digital-products/quiz-and-survey/how-to-create-question
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/quiz-and-survey/how-to-create-question.mdx
 
 > Додати крок «Питання» можна лише в продукт «Бот»
 
@@ -9487,7 +9468,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як створити тест
 URL: /help-center-preview/uk/digital-products/quiz-and-survey/how-to-create-quiz
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/quiz-and-survey/how-to-create-quiz.mdx
 
 > Додати крок «Тест» можна лише в продукт «Бот»
 
@@ -9553,7 +9533,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як створити опитування
 URL: /help-center-preview/uk/digital-products/quiz-and-survey/how-to-create-survey
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/quiz-and-survey/how-to-create-survey.mdx
 
 > Додати крок «Опитування» можна лише в продукт «Бот»
 
@@ -9595,7 +9574,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Опитування та тести
 URL: /help-center-preview/uk/digital-products/quiz-and-survey
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/quiz-and-survey/index.mdx
 
 - [Як створити тест](/uk/digital-products/quiz-and-survey/how-to-create-quiz/)
 - [Як створити опитування](/uk/digital-products/quiz-and-survey/how-to-create-survey/)
@@ -9603,7 +9581,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як обмежити час доступу до продукту
 URL: /help-center-preview/uk/digital-products/settings/how-to-limit-the-time-of-access-to-the-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/settings/how-to-limit-the-time-of-access-to-the-product.mdx
 
 ## **Як працює час доступу до продукту** [#h_bd5fdd8d05]
 
@@ -9744,7 +9721,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як захистити контент
 URL: /help-center-preview/uk/digital-products/settings/how-to-protect-content
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/settings/how-to-protect-content.mdx
 
 > **У продукті «У кабінеті» можна окремо ввімкнути «Захист від копіювання тексту» в налаштуваннях продукту. За замовчуванням його вимкнено.** Усі уроки та матеріали, які ви додаєте до уроків, будуть захищені від завантаження та копіювання посилання на урок або курс.
 
@@ -9848,7 +9824,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як поділитись шаблоном продукту чи воронки
 URL: /help-center-preview/uk/digital-products/settings/how-to-share-a-product-or-funnel-template
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/settings/how-to-share-a-product-or-funnel-template.mdx
 
 > Ви можете поділитися шаблоном продукту або воронки з іншим користувачем Zenedu. За посиланням він зможе створити копію у своєму боті.
 
@@ -9878,7 +9853,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Налаштування
 URL: /help-center-preview/uk/digital-products/settings
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/settings/index.mdx
 
 - [Як захистити контент](/uk/digital-products/settings/how-to-protect-content/)
 - [Як обмежити час доступу до продукту](/uk/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/)
@@ -9886,7 +9860,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як додати тег через кнопки
 URL: /help-center-preview/uk/digital-products/steps/adding-tags-through-buttons
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/adding-tags-through-buttons.mdx
 
 Ця стаття актуальна для продуктів **«Бот»**. Для продуктів **«Додаток»** вона не підходить. Докладніше — у статті [«Типи продуктів у Zenedu»](/uk/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot/).
 
@@ -9942,7 +9915,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як додати та редагувати крок
 URL: /help-center-preview/uk/digital-products/steps/how-to-add-and-edit-a-step
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/how-to-add-and-edit-a-step.mdx
 
 ## Як додати крок [#h_e60dadf851]
 
@@ -10032,7 +10004,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як додати вкладення до кроку
 URL: /help-center-preview/uk/digital-products/steps/how-to-add-attachments-to-a-step
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/how-to-add-attachments-to-a-step.mdx
 
 ## Як додати відео та вкладення в продукті «У кабінеті» [#h_8192c58600]
 
@@ -10115,7 +10086,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як додати кнопки до кроку
 URL: /help-center-preview/uk/digital-products/steps/how-to-add-buttons-to-a-step
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/how-to-add-buttons-to-a-step.mdx
 
 Ця стаття актуальна для продуктів **«Бот»**. Для продуктів **«Додаток»** вона не підходить. Докладніше — у статті [«Типи продуктів у Zenedu»](/uk/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot/).
 
@@ -10206,7 +10176,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як приховати вкладення під спойлер
 URL: /help-center-preview/uk/digital-products/steps/how-to-hide-an-attachment-under-a-spoiler
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/how-to-hide-an-attachment-under-a-spoiler.mdx
 
 > **Ця стаття актуальна для вас, якщо у вас продукт «У боті».**
 >
@@ -10233,7 +10202,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як відправити крок вручну
 URL: /help-center-preview/uk/digital-products/steps/how-to-send-a-step-manually
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/how-to-send-a-step-manually.mdx
 
 > **Ця стаття актуальна для вас, якщо у вас продукт «У боті».**
 >
@@ -10263,7 +10231,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як налаштувати час відправки кроку
 URL: /help-center-preview/uk/digital-products/steps/how-to-set-the-step-send-time
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/how-to-set-the-step-send-time.mdx
 
 > **Ця стаття актуальна для вас, якщо у вас продукт «В боті».**
 >
@@ -10386,7 +10353,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як увімкнути автовидалення кроків
 URL: /help-center-preview/uk/digital-products/steps/how-to-turn-on-auto-delete-steps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/how-to-turn-on-auto-delete-steps.mdx
 
 > **Ця стаття актуальна для вас, якщо у вас продукт «У боті».**
 >
@@ -10456,7 +10422,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Як працювати з кроками
 URL: /help-center-preview/uk/digital-products/steps/how-to-work-with-steps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/how-to-work-with-steps.mdx
 
 ## Що таке кроки​ [#h_1bd5c8cbb3]
 
@@ -10624,7 +10589,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Кроки
 URL: /help-center-preview/uk/digital-products/steps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/index.mdx
 
 - [Як працювати з кроками](/uk/digital-products/steps/how-to-work-with-steps/)
 - [Крок не приходить підписнику: що перевірити](/uk/digital-products/steps/step-not-arriving/)
@@ -10640,7 +10604,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Чому зникла кнопка «Відновити»
 URL: /help-center-preview/uk/digital-products/steps/resume-button-missing
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/resume-button-missing.mdx
 
 Кнопка є, лише якщо найдальший отриманий крок за порядком у продукті — не останній активний.
 
@@ -10665,7 +10628,6 @@ Zenedu дивиться на найдальший крок, який підпи�
 
 # Крок не приходить підписнику: що перевірити
 URL: /help-center-preview/uk/digital-products/steps/step-not-arriving
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/step-not-arriving.mdx
 
 Перевірте попередній перегляд, статус бота і продукту, умову надсилання та вкладення.
 
@@ -10707,7 +10669,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 
 # Який тип продукту обрати: У кабінеті чи у боті
 URL: /help-center-preview/uk/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot.mdx
 
 Якщо ви створюєте курс, наставництво, клуб з уроками або будь-яке структуроване навчання — обирайте **продукт «У кабінеті»**. Це наш основний формат для навчальних продуктів, саме його ми розвиваємо в першу чергу.
 
@@ -10761,9 +10722,13 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digita
 >
 > Почніть продукту у кабінеті. Це основний формат для навчальних продуктів, і саме туди першими потрапляють нові можливості платформи. Якщо згодом зрозумієте, що ваш сценарій ближчий до формату бота — напишіть нам у підтримку, допоможемо розібратися.
 
+# Усі функції
+URL: /help-center-preview/uk/functions
+
+Повний каталог інструкцій і налаштувань Zenedu.
+
 # Лендінги для воронок
 URL: /help-center-preview/uk/funnels/funnel-lendings
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/funnels/funnel-lendings.mdx
 
 Завдячуючи цій функції ви можете рекламувати ваш бот, збільшувати і відстежувати конверсію.  
 ​  
@@ -10830,7 +10795,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/funnel
 
 # Як збирати контакти підписників
 URL: /help-center-preview/uk/funnels/how-to-collect-contacts-of-subscribers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/funnels/how-to-collect-contacts-of-subscribers.mdx
 
 ## **Як працює запит контактів у підписників** [#h_df5b3a703e]
 
@@ -10864,7 +10828,6 @@ Zenedu може запитати електронну пошту або теле
 
 # Як працювати з воронками
 URL: /help-center-preview/uk/funnels/how-to-work-with-funnels
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/funnels/how-to-work-with-funnels.mdx
 
 **Воронки** — розділ на платформі, який призначений для безкоштовного контенту.   
 За допомогою воронок ви зможете прогрівати аудиторію перед купівлею продуктів через вебінари, марафони, консультації.   
@@ -10931,7 +10894,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/funnel
 
 # Воронки
 URL: /help-center-preview/uk/funnels
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/funnels/index.mdx
 
 - [Як працювати з воронками](/uk/funnels/how-to-work-with-funnels/)
 - [Як збирати контакти підписників](/uk/funnels/how-to-collect-contacts-of-subscribers/)
@@ -10939,7 +10901,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/funnel
 
 # Як розпочати роботу в Zenedu
 URL: /help-center-preview/uk/get-started/get-started-with-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/get-started/get-started-with-zenedu.mdx
 
 Підключіть бота, створіть продукт і перевірте, як підписник отримує перший урок.
 
@@ -11121,7 +11082,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/get-st
 
 # Як створити свій діджитал-продукт
 URL: /help-center-preview/uk/get-started/how-to-create-your-digital-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/get-started/how-to-create-your-digital-product.mdx
 
 **Zenedu** ідеально підходить для креаторів, авторів курсів та підприємців, які хочуть швидко й зручно запустити свій цифровий продукт у боті та контролювати монетизацію контенту.
 
@@ -11314,7 +11274,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/get-st
 
 # Як запустити платне ком'юніті або Telegram-канал
 URL: /help-center-preview/uk/get-started/how-to-start-a-paid-community-or-telegram-channel
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/get-started/how-to-start-a-paid-community-or-telegram-channel.mdx
 
 Платформа Zenedu чудово підходить для проєктів, де основним джерелом доходу є платний доступ до спільноти або Telegram-каналу. У цьому розділі ми розповімо, як крок за кроком створити ком’юніті та налаштувати прийом платежів.
 
@@ -11462,7 +11421,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/get-st
 
 # Початок роботи
 URL: /help-center-preview/uk/get-started
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/get-started/index.mdx
 
 Виберіть, як запустити курс або платний канал.
 
@@ -11473,7 +11431,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/get-st
 
 # Що таке воронка в Zenedu
 URL: /help-center-preview/uk/get-started/what-is-a-funnel-in-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/get-started/what-is-a-funnel-in-zenedu.mdx
 
 Воронки — це маркетинговий інструмент на нашій платформі, призначений для багатоетапного прогріву аудиторії. Їх запускають перед основним продуктом, щоб залучити користувачів, дати їм змогу побачити цінність вашого основного продукту та нагадувати про нього.
 
@@ -11520,32 +11477,111 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/get-st
 
 Як налаштовувати воронки — [читайте в детальній статті.](/uk/funnels/how-to-work-with-funnels/)
 
+# Вибрати формат курсу
+URL: /help-center-preview/uk/guides/choose-course-format
+
+Порівняйте бібліотеку уроків у кабінеті та повідомлення в Telegram.
+
+Почніть із того, де учень відкриє перший урок і як повернеться до нього згодом.
+
+| Як навчатиметься учень | Формат |
+| --- | --- |
+| Відкриє список уроків, повернеться до матеріалів і продовжить із потрібного місця | **«У кабінеті»**. Уроки видно в додатку Telegram і в Zenedu Web, якщо автор його опублікував. |
+| Отримає матеріал у чаті за розкладом або після дії | **«У боті»**. Матеріали надходять кроками в Telegram. |
+
+Для курсу з бібліотекою почніть з кабінету. Якщо уроки мають надходити повідомленнями в чат, оберіть бота. [Докладне порівняння форматів](/uk/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot/).
+
+Для кабінету виберіть, де учень входитиме. [Додаток](/uk/mini-app/mini-app-what-it-is-and-how-to-set-it-up/) відкривається в Telegram. [Zenedu Web](/uk/zenedu-web/what-is-zenedu-web/) працює в браузері й використовує Telegram для входу.
+
+[Продовжити налаштування першого курсу](/uk/guides/first-course/).
+
+# Запустити й продати перший курс
+URL: /help-center-preview/uk/guides/first-course
+
+Підготуйте один урок і пройдіть шлях від посилання до навчання з акаунта покупця.
+
+## Виберіть формат і модель оплати [#виберіть-формат-і-модель-оплати]
+
+Для бібліотеки уроків почніть із продукту **«У кабінеті»**. Якщо матеріали мають надходити повідомленнями, оберіть **«У боті»**. [Порівняйте формати й способи входу](/uk/guides/choose-course-format/).
+
+Для пробного запуску підійде [посилання без оплати](/uk/sales/offers/access-links/). Для продажу на погоджених умовах оберіть [разову оплату](/uk/sales/offers/how-to-work-with-offers/). Для доступу з автоматичним продовженням використайте [тариф за підпискою](/uk/sales/offers/how-to-work-with-subscription-plans/).
+
+## Підготуйте перший урок [#підготуйте-перший-урок]
+
+[Підключіть бота](/uk/bots/how-to-create-and-add-a-bot-in-zenedu/). Створіть продукт [у кабінеті](/uk/digital-products/how-to-create-an-in-the-portal-product/) або [в боті](/uk/get-started/how-to-create-your-digital-product/). У кабінеті додайте урок із доступом «Одразу». У боті додайте перший крок і налаштуйте надсилання під час додавання, якщо він має надійти одразу.
+
+## Налаштуйте доступ і відкрийте курс [#налаштуйте-доступ-і-відкрийте-курс]
+
+Додайте продукт до [тарифу покупця](/uk/sales/offers/how-to-work-with-offers/) і перевірте строк доступу. Для продажу підключіть [спосіб приймання платежів](/uk/sales/how-to-accept-payments-in-zenedu/). [Активуйте продукт](/uk/get-started/get-started-with-zenedu/#h_a2660408de), опублікуйте урок у кабінеті або перевірте готовність кроку в боті. Скопіюйте посилання для учня.
+
+## Перевірте шлях покупця [#перевірте-шлях-покупця]
+
+1. Відкрийте посилання з окремого акаунта Telegram. Отримайте доступ без оплати або виконайте перевірочну покупку.
+2. У кабінеті автора перевірте [статус замовлення](/uk/sales/orders/how-to-work-with-payments/) для платного сценарію та запис про доступ у профілі підписника.
+3. Відкрийте перший урок у додатку або Zenedu Web чи дочекайтеся першого кроку в чаті. Перевірте, що матеріал відкривається.
+
+Якщо урок недоступний, [перевірте доступ](/uk/help/). Після запуску надішліть учням [інструкцію до першого уроку](/uk/students/open-first-lesson/).
+
+# Сценарії
+URL: /help-center-preview/uk/guides
+
+Виберіть задачу й пройдіть шлях від першого рішення до перевірки результату.
+
+# Запустити платний клуб або Telegram-канал
+URL: /help-center-preview/uk/guides/paid-community
+
+Налаштуйте оплату клубу й перевірте вступ і завершення доступу.
+
+## Визначте, що отримає учасник [#визначте-що-отримає-учасник]
+
+Оберіть **канал** для публікацій, **групу** для спілкування або додайте **продукт у кабінеті**, якщо клубу потрібна бібліотека. Один [тариф](/uk/sales/offers/how-to-work-with-offers/) може охоплювати кілька ресурсів.
+
+Разова оплата підходить для доступу на визначений строк або безстроково. Для автоматичного продовження оберіть підписку. Звірте [умови рекурентних платежів](/uk/sales/offers/how-to-work-with-subscription-plans/#h_c641dd7552) і перевірте доступність способу оплати в налаштуваннях тарифу для свого мерчанта.
+
+## Підключіть ресурс і тариф [#підключіть-ресурс-і-тариф]
+
+1. [Підключіть бота](/uk/bots/how-to-create-and-add-a-bot-in-zenedu/), призначте його адміністратором і [додайте канал або групу](/uk/chanels-groups/how-to-add-a-channel-or-group-in-zenedu/).
+2. Додайте ресурси до тарифу. Для разової оплати встановіть [строк доступу](/uk/chanels-groups/access-time-to-groups-and-channels/). Для підписки вкажіть суму й період.
+3. [Налаштуйте запрошення](/uk/chanels-groups/how-to-set-up-an-invite-message-to-a-group-or-channel/). З повідомлення має бути зрозуміло, як приєднатися до кожного ресурсу.
+
+## Перевірте вступ і закриття доступу [#перевірте-вступ-і-закриття-доступу]
+
+Відкрийте посилання з окремого акаунта, виконайте перевірочну покупку й приєднайтесь за запрошенням. У кабінеті звірте замовлення та доступ у профілі підписника.
+
+Для підписки перевірте [скасування в меню бота](/uk/students/cancel-subscription/). Майбутні списання припиняться, а доступ діятиме до кінця оплаченого періоду. Перевірте завершення доступу окремим коротким тестом. Якщо учасник отримав той самий ресурс за іншим тарифом, перевірте і його строк дії.
+
+Якщо запрошення не надійшло, [перевірте замовлення й склад тарифу](/uk/sales/orders/paid-no-access/).
+
+# Розв’язати проблему
+URL: /help-center-preview/uk/help
+
+Перевірте доступ, оплату й доставку повідомлень або зверніться до підтримки.
+
+## Виберіть, що сталося [#виберіть-що-сталося]
+
+- **Оплата пройшла, а курс не відкрився.** Учневі допоможе [перевірка доступу після оплати](/uk/students/access-after-payment/). Автору варто [перевірити замовлення, склад тарифу й профіль підписника](/uk/sales/orders/paid-no-access/).
+- **Курс видно, а урок закритий.** Перевірте [дату старту й розклад уроків](/uk/students/open-first-lesson/).
+- **Крок не надійшов у Telegram.** [Перевірте розклад і статус надсилання](/uk/digital-products/steps/step-not-arriving/).
+- **Не вдається оплатити платформу.** [Перевірте спосіб оплати підписки Zenedu](/uk/zenedu-overview/zenedu-plans-and-pricing/#h_561649496d). З питанням про оплату курсу зверніться до його автора.
+
+## Якщо потрібна допомога [#якщо-потрібна-допомога]
+
+Учень звертається до автора курсу або організатора клубу. Вкажіть назву продукту, акаунт Telegram і що показав екран.
+
+Автор може написати в чат у кабінеті або [в підтримку Zenedu в Telegram](https://t.me/zenedusupportbot). Додайте назву бота й продукту, час і часовий пояс, очікуваний результат і те, що побачив учень. Для покупки вкажіть номер замовлення, якщо він є. Приховайте платіжні реквізити й коди входу.
+
 # База знань Zenedu
 URL: /help-center-preview/uk
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/index.mdx
 
-Інструкції з роботи із Zenedu.
+Запустіть навчання, налаштуйте продажі або допоможіть учневі отримати доступ.
 
-- [Про Zenedu](/uk/zenedu-overview/)
-- [Початок роботи](/uk/get-started/)
-- [Боти](/uk/bots/)
-- [Додаток](/uk/mini-app/)
-- [Цифрові продукти](/uk/digital-products/)
-- [Канали і групи](/uk/chanels-groups/)
-- [Воронки](/uk/funnels/)
-- [Розсилки](/uk/broadcasts/)
-- [Партнерка](/uk/affiliates/)
-- [Автоматизації](/uk/automations/)
-- [Продажі](/uk/sales/)
-- [Zenedu Web](/uk/zenedu-web/)
-- [Аудиторія](/uk/audience/)
-- [Чати](/uk/chats/)
-- [Інтеграції](/uk/integrations/)
-- [Налаштування](/uk/settings/)
+- [Сценарії](/uk/guides/)
+- [Для учнів](/uk/students/)
+- [Усі функції](/uk/functions/)
+- [Розв’язати проблему](/uk/help/)
 
 # Інтеграція Google Sheets
 URL: /help-center-preview/uk/integrations/google-sheets
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/integrations/google-sheets.mdx
 
 Інтеграція Zenedu з Google Таблицями дозволяє повністю автоматизувати збір даних про ваших користувачів та продажі. Тепер нові замовлення, оплати, підписки та прогрес студентів по уроках миттєво потраплятимуть до таблиці **без ручного копіювання та експорту**, допомагаючи вам вести аналітику в реальному часі.
 
@@ -11637,7 +11673,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/integr
 
 # Google Tag Manager
 URL: /help-center-preview/uk/integrations/google-tag-manager
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/integrations/google-tag-manager.mdx
 
 Google Tag Manager дає змогу керувати JS кодами на сайті. Це безкоштовний інструмент, який дає змогу легко і швидко керувати тегами на вашому сайті або в мобільному додатку без необхідності втручання в код.
 
@@ -11696,7 +11731,6 @@ Google Tag Manager дає змогу керувати JS кодами на са�
 
 # Як підключити Google Analytics
 URL: /help-center-preview/uk/integrations/how-to-connect-google-analytics-to-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/integrations/how-to-connect-google-analytics-to-zenedu.mdx
 
 **Google Аналітика** — це платформа для збору даних із сайтів і додатків та створення звітів з інформацією, корисною для вашого бізнесу.
 
@@ -11765,7 +11799,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/integr
 
 # Як підключити Meta Pixel і САPI
 URL: /help-center-preview/uk/integrations/how-to-connect-meta-pixel-and-capi
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/integrations/how-to-connect-meta-pixel-and-capi.mdx
 
 Meta Pixel дозволяє відстежувати дії відвідувачів лендінгів. Відстежені конверсії будуть відображатися в Meta Events Manager — вони допоможуть вам аналізувати ефективність воронок і точніше налаштовувати рекламні кампанії.
 
@@ -11841,7 +11874,6 @@ Meta Pixel дозволяє відстежувати дії відвідувач
 
 # Як інтегрувати Zenedu з іншими сервісами через Zapier
 URL: /help-center-preview/uk/integrations/how-to-integrate-zenedu-with-zapier-apps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/integrations/how-to-integrate-zenedu-with-zapier-apps.mdx
 
 Zapier пов’язує Zenedu з іншими сервісами. Наприклад, можна додавати нові замовлення в таблицю або передавати дані підписників у CRM.
 
@@ -12022,7 +12054,6 @@ Zapier автоматично відкриє налаштування інтег
 
 # Інтеграції
 URL: /help-center-preview/uk/integrations
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/integrations/index.mdx
 
 - [Zenedu API та вебхуки](/uk/integrations/zenedu-api-webhooks/)
 - [Як інтегрувати Zenedu з іншими сервісами через Zapier](/uk/integrations/how-to-integrate-zenedu-with-zapier-apps/)
@@ -12034,7 +12065,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/integr
 
 # Zenedu API та вебхуки
 URL: /help-center-preview/uk/integrations/zenedu-api-webhooks
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/integrations/zenedu-api-webhooks.mdx
 
 API та вебхуки допомагають пов’язати Zenedu з вашим сайтом, CRM та іншими сервісами: передавати дані й автоматизувати роботу.
 
@@ -12091,7 +12121,6 @@ API та вебхуки допомагають пов’язати Zenedu з в�
 
 # Zenedu MCP
 URL: /help-center-preview/uk/integrations/zenedu-mcp
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/integrations/zenedu-mcp.mdx
 
 **MCP (Model Context Protocol)** дає змогу підключити ШІ-агента до Zenedu й працювати з проєктом через чат. Ви описуєте завдання звичайними словами, а агент отримує потрібні дані та виконує доступні дії: створює курси й воронки, допомагає працювати з підписниками, продажами, розсилками та автоматизаціями.
 
@@ -12328,7 +12357,6 @@ MCP-сервер входить у ваш тариф Zenedu. ШІ-сервіс �
 
 # Як розмістити додаток на домашньому екрані
 URL: /help-center-preview/uk/mini-app/how-to-add-mini-app-to-the-home-screen
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/mini-app/how-to-add-mini-app-to-the-home-screen.mdx
 
 Якщо додати ваш **додаток** на **домашній екран**, користувачі зможуть відкривати Mini App у два дотики — без пошуку бота в чатах і без переходів по меню. Це зручно, бо:
 
@@ -12386,14 +12414,12 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/mini-a
 
 # Додаток
 URL: /help-center-preview/uk/mini-app
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/mini-app/index.mdx
 
 - [Додаток: що це та як налаштувати](/uk/mini-app/mini-app-what-it-is-and-how-to-set-it-up/)
 - [Як розмістити додаток на домашньому екрані](/uk/mini-app/how-to-add-mini-app-to-the-home-screen/)
 
 # Додаток: що це та як налаштувати
 URL: /help-center-preview/uk/mini-app/mini-app-what-it-is-and-how-to-set-it-up
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/mini-app/mini-app-what-it-is-and-how-to-set-it-up.mdx
 
 **Додаток** у Zenedu об’єднує навчання, матеріали й підписки в одному інтерфейсі всередині Telegram. Для оплати вибраний провайдер може відкрити свою сторінку.
 
@@ -12615,7 +12641,6 @@ Main App у BotFather і публікація в Zenedu — окремі дії.
 
 # Як приймати платежі через Zenedu
 URL: /help-center-preview/uk/sales/how-to-accept-payments-in-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/how-to-accept-payments-in-zenedu.mdx
 
 Автоматичним чи ручним способом
 
@@ -12723,7 +12748,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як використовувати промокод
 URL: /help-center-preview/uk/sales/how-to-use-coupons
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/how-to-use-coupons.mdx
 
 Для налаштування промокоду виконайте наступне:
 
@@ -12771,7 +12795,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як використовувати UTM-мітки
 URL: /help-center-preview/uk/sales/how-to-use-utm-tags
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/how-to-use-utm-tags.mdx
 
 UTM-мітки — це параметри посилання, за якими можна визначити джерело переходу або рекламну кампанію.
 
@@ -12840,7 +12863,6 @@ UTM-мітки складаються з п'яти основних параме
 
 # Продажі
 URL: /help-center-preview/uk/sales
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/index.mdx
 
 - [Магазин](/uk/sales/store/)
 - [Тарифи](/uk/sales/offers/)
@@ -12852,7 +12874,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як працювати з посиланнями для додавання
 URL: /help-center-preview/uk/sales/offers/access-links
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/offers/access-links.mdx
 
 Посилання для додавання дає підписнику доступ до продуктів, каналів і груп із тарифу без оплати.
 
@@ -12888,7 +12909,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як налаштувати автодожим оплат
 URL: /help-center-preview/uk/sales/offers/how-to-set-up-payment-recovery
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/offers/how-to-set-up-payment-recovery.mdx
 
 Якщо ваш підписник не завершив процес оплати — ви можете налаштувати надсилання повідомлення з нагадуванням про оплату.  
 ​  
@@ -12945,7 +12965,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як працювати з лендінгами
 URL: /help-center-preview/uk/sales/offers/how-to-work-with-landings
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/offers/how-to-work-with-landings.mdx
 
 Завдяки цій функції, у вас з'явилася можливість приймати платежі за межами бота.
 
@@ -13042,7 +13061,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як працювати з тарифами
 URL: /help-center-preview/uk/sales/offers/how-to-work-with-offers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/offers/how-to-work-with-offers.mdx
 
 **Тариф** у Zenedu — це пропозиція, яка прив’язана до вашого продукту, групи або каналу з умовами доступу: оплатою, обмеженнями або безкоштовним додаванням.
 
@@ -13133,7 +13151,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як працювати з тарифами за підпискою
 URL: /help-center-preview/uk/sales/offers/how-to-work-with-subscription-plans
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/offers/how-to-work-with-subscription-plans.mdx
 
 Тарифи за підпискою дають змогу приймати регулярні платежі й автоматично продовжувати доступ до продуктів, каналів і груп. Ви задаєте вартість і період підписки, а Zenedu списує оплату під час продовження.
 
@@ -13308,7 +13325,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Тарифи
 URL: /help-center-preview/uk/sales/offers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/offers/index.mdx
 
 - [Як працювати з тарифами](/uk/sales/offers/how-to-work-with-offers/)
 - [Як налаштувати автодожим оплат](/uk/sales/offers/how-to-set-up-payment-recovery/)
@@ -13320,7 +13336,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як налаштувати обмежений доступ до тарифу
 URL: /help-center-preview/uk/sales/offers/restrictions-on-access-to-the-offer
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/offers/restrictions-on-access-to-the-offer.mdx
 
 За допомогою цієї функції ви можете обмежити час роботи тарифу або ж кількість оплат за тарифом.  
 ​
@@ -13379,7 +13394,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Повторні списання за підпискою
 URL: /help-center-preview/uk/sales/offers/subscription-retry-schedule
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/offers/subscription-retry-schedule.mdx
 
 Як Zenedu обирає дні повторних спроб після невдалого планового списання.
 
@@ -13405,7 +13419,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як зробити допродаж до основного продукту
 URL: /help-center-preview/uk/sales/orders/how-to-create-an-upsell-for-your-main-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/orders/how-to-create-an-upsell-for-your-main-product.mdx
 
 Важливий елемент вашої маркетингової воронки — це допродажі до основного продукту. Наприклад, у вас є основний курс, і ви хочете окремо продавати до нього додатковий модуль, консультацію або чек-лист. Зараз розглянемо, як реалізувати це в Zenedu.
 
@@ -13469,7 +13482,6 @@ Zenedu надішле нагадування за вказану кількіс�
 
 # Як працювати із замовленнями
 URL: /help-center-preview/uk/sales/orders/how-to-work-with-payments
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/orders/how-to-work-with-payments.mdx
 
 У розділі «Замовлення» можна переглянути статистику продажів, знайти потрібне замовлення та виконати доступні для нього дії.
 
@@ -13547,7 +13559,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Замовлення
 URL: /help-center-preview/uk/sales/orders
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/orders/index.mdx
 
 - [Як працювати із замовленнями](/uk/sales/orders/how-to-work-with-payments/)
 - [Як зробити допродаж до основного продукту](/uk/sales/orders/how-to-create-an-upsell-for-your-main-product/)
@@ -13556,7 +13567,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Покупець оплатив, але не отримав доступу
 URL: /help-center-preview/uk/sales/orders/paid-no-access
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/orders/paid-no-access.mdx
 
 Знайдіть замовлення та перевірте, до чого підписник отримав доступ.
 
@@ -13580,7 +13590,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Повторна покупка і доступ учня
 URL: /help-center-preview/uk/sales/orders/repeat-purchase-and-access
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/orders/repeat-purchase-and-access.mdx
 
 Нова оплата подовжує доступ і не запускає завершений продукт спочатку.
 
@@ -13604,7 +13613,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як обрати спосіб оплати та зробити першу продаж
 URL: /help-center-preview/uk/sales/payment-method/article-16800448
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/payment-method/article-16800448.mdx
 
 Виберіть спосіб оплати й перевірте, чи після покупки з’явилося замовлення і чи покупець отримав доступ.
 
@@ -13758,7 +13766,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як додати ручний спосіб оплати
 URL: /help-center-preview/uk/sales/payment-method/how-to-add-a-manual-payment-method
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/payment-method/how-to-add-a-manual-payment-method.mdx
 
 Ручний спосіб оплати дає змогу приймати перекази на банківську картку, IBAN, криптогаманець або за іншими реквізитами. Після переказу підписник надсилає квитанцію, а ви перевіряєте її та підтверджуєте оплату в Zenedu.
 
@@ -13831,7 +13838,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як підключити LiqPay
 URL: /help-center-preview/uk/sales/payment-method/how-to-connect-liqpay
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/payment-method/how-to-connect-liqpay.mdx
 
 ## Як підключити [LiqPay](https://www.liqpay.ua/) до Zenedu [#h_e2e1438f6e]
 
@@ -13898,7 +13904,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як підключити Mollie
 URL: /help-center-preview/uk/sales/payment-method/how-to-connect-mollie
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/payment-method/how-to-connect-mollie.mdx
 
 Щоб підключити Mollie до Zenedu, вам необхідно:
 
@@ -13929,7 +13934,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як підключити NOWPaymants
 URL: /help-center-preview/uk/sales/payment-method/how-to-connect-nowpayments
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/payment-method/how-to-connect-nowpayments.mdx
 
 Щоб підключити NOWPayments до Zenedu, спочатку отримайте ключі в кабінеті платіжної системи.
 
@@ -13969,7 +13973,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як підключити PayPal
 URL: /help-center-preview/uk/sales/payment-method/how-to-connect-paypal
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/payment-method/how-to-connect-paypal.mdx
 
 > PayPal Business нині недоступний для використання в Україні. Просимо вас врахувати цю інформацію та використовувати платіжні системи, які підходять для вашого регіону.
 
@@ -14039,7 +14042,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як підключити plata by mono
 URL: /help-center-preview/uk/sales/payment-method/how-to-connect-plata-by-mono
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/payment-method/how-to-connect-plata-by-mono.mdx
 
 Щоб підключити платежі від plata by mono необхідно:   
 ​  
@@ -14092,7 +14094,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як підключити Stripe
 URL: /help-center-preview/uk/sales/payment-method/how-to-connect-stripe
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/payment-method/how-to-connect-stripe.mdx
 
 > Stripe нині недоступний для використання в Україні. Просимо вас врахувати цю інформацію та використовувати платіжні системи, які підходять для вашого регіону.
 
@@ -14154,7 +14155,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як підключити Telegram Stars
 URL: /help-center-preview/uk/sales/payment-method/how-to-connect-telegram-stars
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/payment-method/how-to-connect-telegram-stars.mdx
 
 Telegram представив нову валюту — Telegram Stars, завдяки якій розробники чат-ботів можуть приймати платежі за цифрові товари та послуги.
 
@@ -14226,7 +14226,6 @@ Telegram представив нову валюту — Telegram Stars, завд
 
 # Як підключити WayForPay
 URL: /help-center-preview/uk/sales/payment-method/how-to-connect-wayforpay
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/payment-method/how-to-connect-wayforpay.mdx
 
 ## Як підключити [WayForPay](https://m.wayforpay.com/en/account/site/login) до Zenedu [#h_c47b40f219]
 
@@ -14268,7 +14267,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як підключити Whitepay
 URL: /help-center-preview/uk/sales/payment-method/how-to-connect-whitepay
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/payment-method/how-to-connect-whitepay.mdx
 
 > **Інтеграція Whitepay та Zenedu доступна для ФОП та юридичних осіб**
 >
@@ -14362,7 +14360,6 @@ Slug потрібно вставити у відповідному полі у Z
 
 # Способи оплати
 URL: /help-center-preview/uk/sales/payment-method
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/payment-method/index.mdx
 
 - [Як підключити WayForPay](/uk/sales/payment-method/how-to-connect-wayforpay/)
 - [Як підключити Stripe](/uk/sales/payment-method/how-to-connect-stripe/)
@@ -14378,13 +14375,11 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Магазин
 URL: /help-center-preview/uk/sales/store
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/store/index.mdx
 
 - [Магазин: що це і як налаштувати](/uk/sales/store/store-what-it-is-and-how-to-set-it-up/)
 
 # Магазин: що це і як налаштувати
 URL: /help-center-preview/uk/sales/store/store-what-it-is-and-how-to-set-it-up
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/store/store-what-it-is-and-how-to-set-it-up.mdx
 
 <iframe src="https://www.youtube-nocookie.com/embed/3pWrCm9ddfI" title="Відео на YouTube" loading="lazy" className="aspect-video w-full" allowFullScreen />
 
@@ -14461,7 +14456,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/
 
 # Як додати співробітника
 URL: /help-center-preview/uk/settings/how-to-add-an-employee
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/settings/how-to-add-an-employee.mdx
 
 **Ролі співробітника**  
 ​
@@ -14506,7 +14500,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/settin
 
 # Як увімкнути автовідповідь у неробочий час
 URL: /help-center-preview/uk/settings/how-to-enable-away-message
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/settings/how-to-enable-away-message.mdx
 
 У боті є можливість створити автовідповідь на повідомлення від підписників, які надходять у ваш неробочий час.
 
@@ -14534,7 +14527,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/settin
 
 # Як увімкнути сповіщення
 URL: /help-center-preview/uk/settings/how-to-enable-notifications
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/settings/how-to-enable-notifications.mdx
 
 Відкрийте «Налаштування → Акаунт → Сповіщення» та ввімкніть перемикачі біля подій, про які хочете отримувати сповіщення.
 
@@ -14546,15 +14538,62 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/settin
 
 # Налаштування
 URL: /help-center-preview/uk/settings
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/settings/index.mdx
 
 - [Як увімкнути сповіщення](/uk/settings/how-to-enable-notifications/)
 - [Як додати співробітника](/uk/settings/how-to-add-an-employee/)
 - [Як увімкнути автовідповідь у неробочий час](/uk/settings/how-to-enable-away-message/)
 
+# Отримати доступ після оплати
+URL: /help-center-preview/uk/students/access-after-payment
+
+Знайдіть запрошення, перевірте акаунт Telegram і повідомте автору, якщо курс не відкрився.
+
+1. Перевірте, чи пройшла оплата. Знайдіть запрошення в пошті, зокрема в папці «Спам», або в чаті з ботом.
+2. [Увійдіть](/uk/students/sign-in/) тим самим акаунтом Telegram, на який оформлювали доступ. Перевірте дату старту, якщо курс відкривається пізніше.
+3. Якщо запрошення немає або курс не відкрився, напишіть автору. Вкажіть дату покупки, назву курсу, email із замовлення та номер замовлення, якщо він є. Для цієї перевірки достатньо початкової оплати.
+
+Якщо курс видно, а урок закритий, [перевірте розклад уроку](/uk/students/open-first-lesson/).
+
+# Скасувати підписку на курс або клуб
+URL: /help-center-preview/uk/students/cancel-subscription
+
+Зупиніть майбутні списання через Telegram-бота й перевірте дату завершення доступу.
+
+1. Відкрийте бота курсу з акаунта Telegram, з якого оформлювали підписку.
+2. Виберіть команду **/subscriptions** у меню або надішліть її боту. Знайдіть потрібну підписку й скасуйте її.
+3. Перевірте статус і дату завершення доступу. Майбутні списання припиняться, доступ залишиться до кінця оплаченого періоду.
+
+Якщо команди або підписки не видно, напишіть автору. Вкажіть назву тарифу й акаунт Telegram.
+
+# Для учнів
+URL: /help-center-preview/uk/students
+
+Вхід, перший урок, доступ після оплати й керування підпискою.
+
+# Відкрити перший урок
+URL: /help-center-preview/uk/students/open-first-lesson
+
+Знайдіть урок у бібліотеці курсу або отримайте перший крок у Telegram.
+
+1. Відкрийте запрошення автора або посилання з повідомлення після оплати.
+2. У бібліотеці виберіть курс і перший доступний урок. Якщо матеріали надходять повідомленнями, перевірте чат із ботом або меню курсу, якщо автор його додав.
+3. Якщо урок закритий, перевірте дату старту. Деякі уроки відкриваються за розкладом або після завершення попереднього.
+
+Якщо самого курсу не видно, [перевірте доступ після оплати](/uk/students/access-after-payment/). Якщо урок мав відкритися, надішліть автору назву курсу й знімок екрана.
+
+# Увійти в курс
+URL: /help-center-preview/uk/students/sign-in
+
+Відкрийте посилання школи з акаунта Telegram, на який видано доступ.
+
+1. Відкрийте посилання з листа, повідомлення про оплату або запрошення. Якщо посилання немає, попросіть його в автора.
+2. Посилання на бота відкриється в Telegram. Натисніть **Старт**, якщо бот пропонує почати, і відкрийте запрошення або меню курсу.
+3. Посилання на вебверсію відкриється в браузері. Виберіть запропонований спосіб входу, підтвердьте вхід тим самим акаунтом Telegram, якому видали доступ, і поверніться в браузер.
+
+[Відкрийте перший урок](/uk/students/open-first-lesson/). Якщо ви вже оплатили, але курсу не видно, [перевірте доступ](/uk/students/access-after-payment/).
+
 # Переваги відеоплеєра Telegram
 URL: /help-center-preview/uk/zenedu-overview/advantages-of-the-telegram-video-player
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu-overview/advantages-of-the-telegram-video-player.mdx
 
 #### 1. Завантаження відео будь-якої тривалості до 2 ГБ. Для власників Telegram Premium — до 4 ГБ 2. Безлімітна кількість місця для зберігання відео 3. Захист відео від пересилання, збереження та запису екрана [#h_3ff861c393]
 
@@ -14598,7 +14637,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu
 
 # Як стати партнером Zenedu
 URL: /help-center-preview/uk/zenedu-overview/how-to-become-a-zenedu-partner
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu-overview/how-to-become-a-zenedu-partner.mdx
 
 Завдяки партнерській програмі Zenedu ви можете заробляти 600 – 3300 $ на рік за кожні 10 запрошених користувачів.
 
@@ -14678,7 +14716,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu
 
 # Як переїхати на Zenedu з іншої платформи
 URL: /help-center-preview/uk/zenedu-overview/how-to-move-to-zenedu-from-another-platform
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu-overview/how-to-move-to-zenedu-from-another-platform.mdx
 
 ## **Три кроки для переїзду** [#h_222d744dc9]
 
@@ -14702,7 +14739,9 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu
 
 ![](</help-center-preview/_next/static/media/50118ae05895753015c0ef2c.3o4ho2ua__o7s.gif>)
 
-## 📚[Створіть продукти та наповніть їх контентом](/uk/get-started/how-to-create-your-digital-product/) [#h_7538d973e9]
+## 📚Створіть продукти та наповніть їх контентом [#h_7538d973e9]
+
+[Інструкція зі створення продукту](/uk/get-started/how-to-create-your-digital-product/).
 
 Додавайте до уроків тексти, зображення, відео, аудіо й файли. Для матеріалів у Telegram немає окремої квоти зберігання Zenedu, а для відео в кабінеті діє ліміт вашого тарифу.
 
@@ -14710,7 +14749,9 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu
 
 У продукті «У боті» налаштуйте час відправки повідомлень і кроків. У продукті «У кабінеті» налаштуйте, коли уроки стають доступними в кабінеті.
 
-## 🔒 [Налаштуйте час та умови доступу до продуктів](/uk/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/) [#h_6febc59633]
+## 🔒 Налаштуйте час та умови доступу до продуктів [#h_6febc59633]
+
+[Інструкція з налаштування часу доступу](/uk/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/).
 
 Надавайте підписникам доступ до продукту на певний час. Наприклад на 3 місяці або ж до Нового року. Після того, цей час пройде – вони втратять доступ до контенту.
 
@@ -14744,7 +14785,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu
 
 # Про Zenedu
 URL: /help-center-preview/uk/zenedu-overview
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu-overview/index.mdx
 
 - [Можливості Zenedu](/uk/zenedu-overview/zenedu-features/)
 - [Тарифи та оплата Zenedu](/uk/zenedu-overview/zenedu-plans-and-pricing/)
@@ -14754,7 +14794,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu
 
 # Можливості Zenedu
 URL: /help-center-preview/uk/zenedu-overview/zenedu-features
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu-overview/zenedu-features.mdx
 
 Zenedu — платформа для продажу контенту й навчання в Telegram: курси, підписки, платежі та автоматична видача доступу.
 
@@ -14825,7 +14864,6 @@ Zenedu — платформа для продажу контенту й навч
 
 # Тарифи та оплата Zenedu
 URL: /help-center-preview/uk/zenedu-overview/zenedu-plans-and-pricing
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu-overview/zenedu-plans-and-pricing.mdx
 
 ## Тарифи Zenedu [#h_f54da79182]
 
@@ -14961,13 +14999,11 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu
 
 # Zenedu Web
 URL: /help-center-preview/uk/zenedu-web
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu-web/index.mdx
 
 - [Що таке Zenedu Web](/uk/zenedu-web/what-is-zenedu-web/)
 
 # Що таке Zenedu Web
 URL: /help-center-preview/uk/zenedu-web/what-is-zenedu-web
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu-web/what-is-zenedu-web.mdx
 
 **Zenedu Web** — це веб-платформа, на якій ваші учні можуть проходити навчання через звичайний браузер: з комп'ютера, планшета чи телефону.
 
@@ -15174,7 +15210,6 @@ Zenedu Web можна використовувати як самостійну �
 
 # How to launch an affiliates
 URL: /help-center-preview/en/affiliates/how-to-launch-an-affiliates
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/affiliates/how-to-launch-an-affiliates.mdx
 
 **Affiliate Program** — a marketing tool you can use to increase your revenue in Zenedu.  
 ​
@@ -15364,13 +15399,11 @@ You can click on the number in the “Payout” cell, and a list of filtered par
 
 # Affiliates
 URL: /help-center-preview/en/affiliates
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/affiliates/index.mdx
 
 - [How to launch an affiliates](/en/affiliates/how-to-launch-an-affiliates/)
 
 # How the profile of a subscriber looks like
 URL: /help-center-preview/en/audience/how-the-profile-of-a-subscriber-looks-like
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/audience/how-the-profile-of-a-subscriber-looks-like.mdx
 
 Subscriber profile — a section of the platform where you can view all relevant information on a particular subscriber.
 
@@ -15427,7 +15460,6 @@ To see not just the amount and quantity, but also the date of payment, the rate,
 
 # How to do mass actions with subscribers
 URL: /help-center-preview/en/audience/how-to-do-mass-actions-with-subscribers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/audience/how-to-do-mass-actions-with-subscribers.mdx
 
 Mass actions are a handy tool for managing your subscribers.
 
@@ -15479,7 +15511,6 @@ If a bulk action is running in the background, its progress is displayed right i
 
 # How to export subscribers' data
 URL: /help-center-preview/en/audience/how-to-export-subscribers-data
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/audience/how-to-export-subscribers-data.mdx
 
 With this feature, you can export a list of your subscribers and orders from your bot.  
 ​
@@ -15510,7 +15541,6 @@ The file with the list of subscribers will be automatically downloaded to your c
 
 # Audience
 URL: /help-center-preview/en/audience
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/audience/index.mdx
 
 - [How the profile of a subscriber looks like](/en/audience/how-the-profile-of-a-subscriber-looks-like/)
 - [How to export subscribers' data](/en/audience/how-to-export-subscribers-data/)
@@ -15518,7 +15548,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/audien
 
 # How to set up a condition for automation
 URL: /help-center-preview/en/automations/how-to-set-up-a-condition-for-automation
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/automations/how-to-set-up-a-condition-for-automation.mdx
 
 Conditions allow you to make more flexible settings in automations. With this customization, automations will be able to trigger only under certain conditions.
 
@@ -15550,7 +15579,6 @@ If necessary, you can add several conditions. To do this, click on **Add conditi
 
 # How to set up automations
 URL: /help-center-preview/en/automations/how-to-set-up-automations
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/automations/how-to-set-up-automations.mdx
 
 With this section you can customize rules when performing various actions. This will help you automate routine tasks in a few clicks.
 
@@ -15608,14 +15636,12 @@ For example, if a task has not been completed in 1 hour, you can send a message 
 
 # Automations
 URL: /help-center-preview/en/automations
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/automations/index.mdx
 
 - [How to set up automations](/en/automations/how-to-set-up-automations/)
 - [How to set up a condition for automation](/en/automations/how-to-set-up-a-condition-for-automation/)
 
 # The bot is connected to another service
 URL: /help-center-preview/en/bots/bot-connected-to-another-service
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/bots/bot-connected-to-another-service.mdx
 
 Zenedu stops the bot when the Telegram webhook no longer points to Zenedu.
 
@@ -15634,7 +15660,6 @@ You do not need to change the token for this.
 
 # How to ban a bot from subscribing
 URL: /help-center-preview/en/bots/how-to-ban-a-bot-from-subscribing
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/bots/how-to-ban-a-bot-from-subscribing.mdx
 
 This setting helps reduce unwanted direct subscriptions, for example from spam accounts. It does not replace content-access settings.
 
@@ -15652,7 +15677,6 @@ To enable this feature:
 
 # How to change bot information
 URL: /help-center-preview/en/bots/how-to-change-bot-information
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/bots/how-to-change-bot-information.mdx
 
 Bot Information — The text that people will see on the bot's profile when they share the link to the bot with someone else:
 
@@ -15680,7 +15704,6 @@ Bot Information — The text that people will see on the bot's profile when they
 
 # How to create and add a bot in Zenedu
 URL: /help-center-preview/en/bots/how-to-create-and-add-a-bot-in-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/bots/how-to-create-and-add-a-bot-in-zenedu.mdx
 
 In a minute without technical skills
 
@@ -15744,7 +15767,6 @@ The bot in Zenedu is the equivalent of a student's personal account. In it he wi
 
 # How to set up the policy and terms and conditions
 URL: /help-center-preview/en/bots/how-to-set-up-the-policy-and-terms-and-conditions
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/bots/how-to-set-up-the-policy-and-terms-and-conditions.mdx
 
 Due to recent Telegram updates, the /privacy command should now open the Privacy Policy in every bot.
 
@@ -15790,7 +15812,6 @@ After enabling and saving the document, test /privacy or /terms in the bot: it s
 
 # Bots
 URL: /help-center-preview/en/bots
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/bots/index.mdx
 
 - [How to create and add a bot in Zenedu](/en/bots/how-to-create-and-add-a-bot-in-zenedu/)
 - [How to change bot information](/en/bots/how-to-change-bot-information/)
@@ -15800,7 +15821,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/bots/i
 
 # How to create a broadcast
 URL: /help-center-preview/en/broadcasts/how-to-create-a-broadcast
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/broadcasts/how-to-create-a-broadcast.mdx
 
 Broadcasts are a tool that allows you to manually send important information, updates, or useful materials to your subscribers. You create the message yourself, choose the audience, and set the delivery time. This is an ideal solution for announcements, upsells, and targeted marketing messages to clients.
 
@@ -15916,13 +15936,11 @@ Click the three dots next to any broadcast to access more options:
 
 # Broadcasts
 URL: /help-center-preview/en/broadcasts
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/broadcasts/index.mdx
 
 - [How to create a broadcast](/en/broadcasts/how-to-create-a-broadcast/)
 
 # Access time to groups and channels
 URL: /help-center-preview/en/chanels-groups/access-time-to-groups-and-channels
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/chanels-groups/access-time-to-groups-and-channels.mdx
 
 With this feature you can limit the access time to groups and channels.  
 ​  
@@ -15982,7 +16000,6 @@ Where to configure?
 
 # How to add a channel or group in Zenedu
 URL: /help-center-preview/en/chanels-groups/how-to-add-a-channel-or-group-in-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/chanels-groups/how-to-add-a-channel-or-group-in-zenedu.mdx
 
 In Zenedu, you can monetize not only courses but also access to your Telegram channels and groups. Once connected, the system will automatically process subscriptions and add or remove members from the channel or group based on their subscription status — for example, after payment or when access expires.
 
@@ -16084,7 +16101,6 @@ Your Channel or Group is now displayed on the platform:
 
 # How to set up an invite message to a group or channel
 URL: /help-center-preview/en/chanels-groups/how-to-set-up-an-invite-message-to-a-group-or-channel
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/chanels-groups/how-to-set-up-an-invite-message-to-a-group-or-channel.mdx
 
 This feature is needed to send the customer an invitation to a group or channel after payment.
 
@@ -16105,7 +16121,6 @@ Here's how it will look in the bot:
 
 # Channels & groups
 URL: /help-center-preview/en/chanels-groups
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/chanels-groups/index.mdx
 
 - [How to add a channel or group in Zenedu](/en/chanels-groups/how-to-add-a-channel-or-group-in-zenedu/)
 - [Access time to groups and channels](/en/chanels-groups/access-time-to-groups-and-channels/)
@@ -16113,7 +16128,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/chanel
 
 # How to delete or edit a message in a chat?
 URL: /help-center-preview/en/chats/how-to-delete-or-edit-a-message-in-a-chat
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/chats/how-to-delete-or-edit-a-message-in-a-chat.mdx
 
 You can delete a message from the chat and the subscriber's bot at the same time within 48 hours after sending. Edit previously sent messages of any format, except for video messages (in a circle) and stickers without a time limit.
 
@@ -16125,7 +16139,6 @@ In the window, select the "Delete" or "Edit message" function.
 
 # How to reply to messages from subscribers in Telegram
 URL: /help-center-preview/en/chats/how-to-reply-to-messages-from-subscribers-in-telegram
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/chats/how-to-reply-to-messages-from-subscribers-in-telegram.mdx
 
 You can reply to subscribers directly in Telegram.
 
@@ -16151,7 +16164,6 @@ After clicking on which, the bot will ask you to enter a reply to the user's pos
 
 # How to send a message to a specific subscriber
 URL: /help-center-preview/en/chats/how-to-send-a-message-to-a-specific-subscriber
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/chats/how-to-send-a-message-to-a-specific-subscriber.mdx
 
 1. Open the profile of the subscriber you want to send a message to:
 
@@ -16171,7 +16183,6 @@ The subscriber will receive messages directly in his bot:
 
 # Chats
 URL: /help-center-preview/en/chats
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/chats/index.mdx
 
 - [How to send a message to a specific subscriber](/en/chats/how-to-send-a-message-to-a-specific-subscriber/)
 - [How to reply to messages from subscribers in Telegram](/en/chats/how-to-reply-to-messages-from-subscribers-in-telegram/)
@@ -16179,7 +16190,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/chats/
 
 # How to add an assignment
 URL: /help-center-preview/en/digital-products/assignments/how-to-add-an-assignment
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/assignments/how-to-add-an-assignment.mdx
 
 > Adding a "Assignment" step is only available in the "Bot" product
 
@@ -16209,7 +16219,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digita
 
 # How to work with assignments
 URL: /help-center-preview/en/digital-products/assignments/how-to-work-with-assignments
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/assignments/how-to-work-with-assignments.mdx
 
 > Adding a "Assignment" step is only available in the "Bot" product
 
@@ -16292,14 +16301,12 @@ To ensure that the subscriber continues to receive the steps only after they hav
 
 # Assignments
 URL: /help-center-preview/en/digital-products/assignments
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/assignments/index.mdx
 
 - [How to work with assignments](/en/digital-products/assignments/how-to-work-with-assignments/)
 - [How to add an assignment](/en/digital-products/assignments/how-to-add-an-assignment/)
 
 # How to add modules
 URL: /help-center-preview/en/digital-products/how-to-add-modules
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/how-to-add-modules.mdx
 
 To combine multiple steps together.
 
@@ -16372,7 +16379,6 @@ To remove a module:
 
 # How to create a bot menu for an «In the bot» product
 URL: /help-center-preview/en/digital-products/how-to-create-a-bot-menu-for-an-in-the-bot-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/how-to-create-a-bot-menu-for-an-in-the-bot-product.mdx
 
 ## Why bot menu is needed [#h_6bf3ef849a]
 
@@ -16498,7 +16504,6 @@ To show subscribers the names of steps they can’t open yet, edit the product m
 
 # How to Create an "In the portal" product
 URL: /help-center-preview/en/digital-products/how-to-create-an-in-the-portal-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/how-to-create-an-in-the-portal-product.mdx
 
 The "Mini App" product is **a format in which all content is displayed within the app interface** rather than in a Telegram bot. Users gain access to a personal dashboard where all lessons and materials are collected and their learning progress is visible.
 
@@ -16630,7 +16635,6 @@ Use the payment links for the product to earn revenue from product sales. Use th
 
 # How to design an «In the bot» product
 URL: /help-center-preview/en/digital-products/how-to-design-an-in-the-bot-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/how-to-design-an-in-the-bot-product.mdx
 
 ### Bot username [#h_5a2b08b94c]
 
@@ -16777,7 +16781,6 @@ Write clear descriptions for each command so that the subscriber understands wha
 
 # How to view subscriber statistics in a product
 URL: /help-center-preview/en/digital-products/how-to-view-subscriber-statistics-in-a-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/how-to-view-subscriber-statistics-in-a-product.mdx
 
 In each product, you can see subscriber statistics:
 
@@ -16855,7 +16858,6 @@ In the list of subscribers that opens, you will be able to see how much each cli
 
 # Digital products
 URL: /help-center-preview/en/digital-products
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/index.mdx
 
 - [Steps](/en/digital-products/steps/)
 - [Lessons](/en/digital-products/lessons/)
@@ -16871,7 +16873,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digita
 
 # How to add a video to a lesson
 URL: /help-center-preview/en/digital-products/lessons/how-to-add-a-video-to-a-lesson
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/lessons/how-to-add-a-video-to-a-lesson.mdx
 
 ## How to add a video to a lesson in a "In the portal" product [#h_87351a52c9]
 
@@ -16958,13 +16959,11 @@ Therefore, even if the video size does not exceed 2 GB, we recommend compressing
 
 # Lessons
 URL: /help-center-preview/en/digital-products/lessons
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/lessons/index.mdx
 
 - [How to add a video to a lesson](/en/digital-products/lessons/how-to-add-a-video-to-a-lesson/)
 
 # How to create question
 URL: /help-center-preview/en/digital-products/quiz-and-survey/how-to-create-question
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/quiz-and-survey/how-to-create-question.mdx
 
 > Adding a “Question” step is only available in the “Bot” product
 
@@ -17034,7 +17033,6 @@ Or inside the step:
 
 # How to create quiz
 URL: /help-center-preview/en/digital-products/quiz-and-survey/how-to-create-quiz
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/quiz-and-survey/how-to-create-quiz.mdx
 
 > Adding a “Test” step is only available in the “Bot” product
 
@@ -17098,7 +17096,6 @@ Or inside the step in Answers tab
 
 # How to create survey
 URL: /help-center-preview/en/digital-products/quiz-and-survey/how-to-create-survey
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/quiz-and-survey/how-to-create-survey.mdx
 
 > Adding a “Survey” step is only available in the “Bot” product
 
@@ -17140,7 +17137,6 @@ In the bot, the survey looks like this
 
 # Quiz and survey
 URL: /help-center-preview/en/digital-products/quiz-and-survey
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/quiz-and-survey/index.mdx
 
 - [How to create quiz](/en/digital-products/quiz-and-survey/how-to-create-quiz/)
 - [How to create survey](/en/digital-products/quiz-and-survey/how-to-create-survey/)
@@ -17148,7 +17144,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digita
 
 # How to limit the time of access to the product
 URL: /help-center-preview/en/digital-products/settings/how-to-limit-the-time-of-access-to-the-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/settings/how-to-limit-the-time-of-access-to-the-product.mdx
 
 ## How Product Access Time Works [#h_b9fb2ef0f1]
 
@@ -17282,7 +17277,6 @@ The updated access time will be displayed in the subscriber's product list:
 
 # How to protect content
 URL: /help-center-preview/en/digital-products/settings/how-to-protect-content
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/settings/how-to-protect-content.mdx
 
 > For a product in the portal, you can enable text copy protection in the product settings. It is off by default. All lessons and materials you add to the lessons will be protected from downloading and copying the link to the lesson or course.
 
@@ -17391,7 +17385,6 @@ If you need to disable content deletion after access is closed, all you need to 
 
 # How to share a product or funnel template
 URL: /help-center-preview/en/digital-products/settings/how-to-share-a-product-or-funnel-template
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/settings/how-to-share-a-product-or-funnel-template.mdx
 
 > You can share a product or funnel template with another Zenedu user. They can follow the link to create a copy in their own bot.
 
@@ -17420,7 +17413,6 @@ Clicking the link will prompt the subscriber to create a new product or funnel b
 
 # Settings
 URL: /help-center-preview/en/digital-products/settings
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/settings/index.mdx
 
 - [How to protect content](/en/digital-products/settings/how-to-protect-content/)
 - [How to limit the time of access to the product](/en/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/)
@@ -17428,7 +17420,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digita
 
 # Adding tags through buttons
 URL: /help-center-preview/en/digital-products/steps/adding-tags-through-buttons
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/adding-tags-through-buttons.mdx
 
 This article applies to **Bot** products. It does not apply to **App** products. Learn more in [Product types in Zenedu](/en/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot/).
 
@@ -17484,7 +17475,6 @@ After configuring the button, click **Add**. If you are editing an existing butt
 
 # How to add and edit a step
 URL: /help-center-preview/en/digital-products/steps/how-to-add-and-edit-a-step
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/how-to-add-and-edit-a-step.mdx
 
 ## **How to add a step** [#h_bc37e4422e]
 
@@ -17574,7 +17564,6 @@ In the bot, an **Active** step is sent according to its schedule; a **Stopped** 
 
 # How to add attachments to a step
 URL: /help-center-preview/en/digital-products/steps/how-to-add-attachments-to-a-step
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/how-to-add-attachments-to-a-step.mdx
 
 ### How to add videos and attachments in a "In the portal" product [#h_930b7d9b58]
 
@@ -17649,7 +17638,6 @@ You can add in one step:
 
 # How to add buttons to a step
 URL: /help-center-preview/en/digital-products/steps/how-to-add-buttons-to-a-step
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/how-to-add-buttons-to-a-step.mdx
 
 This article applies to **Bot** products. It does not apply to **App** products. Learn more in [Product types in Zenedu](/en/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot/).
 
@@ -17741,7 +17729,6 @@ In direct mode, the tags field is hidden. Tags you have already selected are ret
 
 # How to hide an attachment under a spoiler
 URL: /help-center-preview/en/digital-products/steps/how-to-hide-an-attachment-under-a-spoiler
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/how-to-hide-an-attachment-under-a-spoiler.mdx
 
 > **This article is relevant for you if your product is a "In the bot"**.
 >
@@ -17767,7 +17754,6 @@ Go to edit step, in the **"Attachments"** block enable the **"Hide with spoiler"
 
 # How to send a step manually
 URL: /help-center-preview/en/digital-products/steps/how-to-send-a-step-manually
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/how-to-send-a-step-manually.mdx
 
 > **This article is relevant for you if your product is a "In the bot"**.
 >
@@ -17805,7 +17791,6 @@ After a successful send, the subscriber is counted among the step’s recipients
 
 # How to set the step send time
 URL: /help-center-preview/en/digital-products/steps/how-to-set-the-step-send-time
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/how-to-set-the-step-send-time.mdx
 
 > **This article is relevant for you if your product is a «In the bot»**.
 >
@@ -17927,7 +17912,6 @@ This step is excluded from course progress. If a subscriber receives it manually
 
 # How to turn on auto-delete steps
 URL: /help-center-preview/en/digital-products/steps/how-to-turn-on-auto-delete-steps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/how-to-turn-on-auto-delete-steps.mdx
 
 > **This article is relevant for you if your product is a "In the bot"**.
 >
@@ -17995,7 +17979,6 @@ Select **Never**, click **Done**, and save the step. If automatic deletion is en
 
 # How to work with steps
 URL: /help-center-preview/en/digital-products/steps/how-to-work-with-steps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/how-to-work-with-steps.mdx
 
 ## **What are steps** [#h_ce62d8b2a9]
 
@@ -18156,7 +18139,6 @@ If you delete a step that subscribers were waiting for, immediately after the de
 
 # Steps
 URL: /help-center-preview/en/digital-products/steps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/index.mdx
 
 - [How to work with steps](/en/digital-products/steps/how-to-work-with-steps/)
 - [A step is not arriving: what to check](/en/digital-products/steps/step-not-arriving/)
@@ -18172,7 +18154,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digita
 
 # Why the Resume button disappeared
 URL: /help-center-preview/en/digital-products/steps/resume-button-missing
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/resume-button-missing.mdx
 
 The button is shown only when the furthest step a subscriber received, by order in the product, is not the last active step.
 
@@ -18197,7 +18178,6 @@ How resuming works is described in [How to work with steps](/en/digital-products
 
 # A step is not arriving: what to check
 URL: /help-center-preview/en/digital-products/steps/step-not-arriving
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/step-not-arriving.mdx
 
 Check the preview, the bot and product status, the send condition, and the attachments.
 
@@ -18239,7 +18219,6 @@ A new step does not arrive for people who already reached the end of the product
 
 # Which product type to choose: In the portal or in the bot
 URL: /help-center-preview/en/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot.mdx
 
 If you are creating a course, mentorship, a club with lessons, or any structured learning — **choose a product in the portal**. This is our main format for educational products, and it’s the one we prioritize developing.
 
@@ -18285,9 +18264,13 @@ It’s important to understand that 100% content protection does not exist: even
 >
 > Start with a product **in the portal**. It’s the main format for educational products, and new platform features are released there first. If later you realize your use case fits a bot better — contact our support, and we’ll help you figure it out.
 
+# All features
+URL: /help-center-preview/en/functions
+
+Browse instructions and settings by feature in Zenedu.
+
 # Funnel lendings
 URL: /help-center-preview/en/funnels/funnel-lendings
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/funnels/funnel-lendings.mdx
 
 Through this feature you can promote your bot, increase and track conversions.  
 ​  
@@ -18358,7 +18341,6 @@ To get the link to the landing page, you need to:
 
 # How to collect contacts of subscribers
 URL: /help-center-preview/en/funnels/how-to-collect-contacts-of-subscribers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/funnels/how-to-collect-contacts-of-subscribers.mdx
 
 ## What happens when you request contacts [#h_af8c30f8aa]
 
@@ -18392,7 +18374,6 @@ The information appears under **Contacts** on the subscriber’s **Overview** ta
 
 # How to work with funnels
 URL: /help-center-preview/en/funnels/how-to-work-with-funnels
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/funnels/how-to-work-with-funnels.mdx
 
 **Funnels** is a section on the platform that is designed for free content.  
 With funnels, you can warm up your audience before buying products through webinars, marathons, and consultations.  
@@ -18463,7 +18444,6 @@ In order to work with funnels, you will need the following information:
 
 # Funnels
 URL: /help-center-preview/en/funnels
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/funnels/index.mdx
 
 - [How to work with funnels](/en/funnels/how-to-work-with-funnels/)
 - [How to collect contacts of subscribers](/en/funnels/how-to-collect-contacts-of-subscribers/)
@@ -18471,7 +18451,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/funnel
 
 # Get started with Zenedu
 URL: /help-center-preview/en/get-started/get-started-with-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/get-started/get-started-with-zenedu.mdx
 
 Connect a bot, create a product, and check that a subscriber receives the first lesson.
 
@@ -18649,7 +18628,6 @@ If you have any questions, feel free to ask them in the [community](https://t.me
 
 # How to create your digital product
 URL: /help-center-preview/en/get-started/how-to-create-your-digital-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/get-started/how-to-create-your-digital-product.mdx
 
 **Zenedu** is perfect for creators, course authors, and entrepreneurs who want to quickly and conveniently launch their digital product in a bot and control content monetization.
 
@@ -18830,7 +18808,6 @@ To conclude, we’ve compiled key tips to help you manage your products more eff
 
 # How to start a paid community or Telegram channel
 URL: /help-center-preview/en/get-started/how-to-start-a-paid-community-or-telegram-channel
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/get-started/how-to-start-a-paid-community-or-telegram-channel.mdx
 
 The Zenedu platform is perfect for projects where the main source of income is paid access to a community or Telegram channel. In this section, we’ll explain how to step-by-step create a community and set up payment processing.
 
@@ -18975,7 +18952,6 @@ If necessary, you can customize the invitation to the channel. More details [her
 
 # Get started
 URL: /help-center-preview/en/get-started
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/get-started/index.mdx
 
 Choose a guide to launch a course or paid channel.
 
@@ -18986,7 +18962,6 @@ Choose a guide to launch a course or paid channel.
 
 # What is a funnel in Zenedu
 URL: /help-center-preview/en/get-started/what-is-a-funnel-in-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/get-started/what-is-a-funnel-in-zenedu.mdx
 
 Funnels are a marketing tool on our platform designed for multi-step audience warming. They are launched before the main product to engage users, allow them to see the value of your core offering, and remind them about it.
 
@@ -19033,32 +19008,111 @@ We also recommend actually breaking this content into several steps so it's clea
 
 How to set up funnels — [read in the detailed article.](/en/funnels/how-to-work-with-funnels/)
 
+# Choose a course format
+URL: /help-center-preview/en/guides/choose-course-format
+
+Compare a lesson library in the portal with messages in Telegram.
+
+Start with where students should open their first lesson and how they will return to it later.
+
+| How students will learn | Format |
+| --- | --- |
+| Open a list of lessons, revisit materials, and pick up where they left off | **In the portal**. Lessons open in the Telegram Mini App and in Zenedu Web if you publish it. |
+| Receive content in the chat on a schedule or after an action | **In the bot**. Course materials arrive as steps in Telegram. |
+
+For a course with a lesson library, start with the portal. If you want messages to deliver each lesson directly in the chat, use the bot. [Compare both formats in detail](/en/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot/).
+
+For the portal, choose the student’s entry point. The [Mini App](/en/mini-app/mini-app-what-it-is-and-how-to-set-it-up/) opens inside Telegram. [Zenedu Web](/en/zenedu-web/what-is-zenedu-web/) runs in a browser and uses Telegram for sign-in.
+
+[Continue setting up your first course](/en/guides/first-course/).
+
+# Launch and sell your first course
+URL: /help-center-preview/en/guides/first-course
+
+Prepare one lesson and test the path from the link to the lesson as a buyer.
+
+## Choose a format and payment model [#choose-a-format-and-payment-model]
+
+For a lesson library, start with an **In the portal** product. If materials should arrive as messages, choose **In the bot**. [Compare formats and sign-in options](/en/guides/choose-course-format/).
+
+For a trial run, use an [access link without payment](/en/sales/offers/access-links/). Use a [one-time payment](/en/sales/offers/how-to-work-with-offers/) for a single purchase or a [subscription offer](/en/sales/offers/how-to-work-with-subscription-plans/) for automatically renewing access.
+
+## Prepare your first lesson [#prepare-your-first-lesson]
+
+[Connect your bot](/en/bots/how-to-create-and-add-a-bot-in-zenedu/). Create a product [in the portal](/en/digital-products/how-to-create-an-in-the-portal-product/) or [in the bot](/en/get-started/how-to-create-your-digital-product/). For the portal, add a lesson that opens immediately. For the bot, add a step and set it to send when the student is added if it should arrive immediately.
+
+## Set up access and open the course [#set-up-access-and-open-the-course]
+
+Add the product to a [buyer offer](/en/sales/offers/how-to-work-with-offers/) and check how long access lasts. To sell the course, [connect a payment method](/en/sales/how-to-accept-payments-in-zenedu/). [Activate the product](/en/get-started/get-started-with-zenedu/#h_1c6dde5305), publish the portal lesson or verify that the bot step is ready, then copy the student link.
+
+## Test the buyer journey [#test-the-buyer-journey]
+
+1. Open the link with a separate Telegram account. Claim free access or make a test purchase through the method you chose.
+2. In Zenedu, check the [order status](/en/sales/orders/how-to-work-with-payments/) for a paid offer and confirm access in the subscriber profile.
+3. Open the first lesson in the Mini App or Zenedu Web, or wait for the first step in the chat. Check that the material opens.
+
+If you can’t open the lesson, [troubleshoot access](/en/help/). After launch, share the [first-lesson instructions](/en/students/open-first-lesson/) with students.
+
+# Guides
+URL: /help-center-preview/en/guides
+
+Choose a task and work through it from the first decision to a check of the result.
+
+# Launch a paid club or Telegram channel
+URL: /help-center-preview/en/guides/paid-community
+
+Set up club payments and test how members join and when access ends.
+
+## Decide what members will get [#decide-what-members-will-get]
+
+Choose a **channel** for posts, a **group** for discussion, or add a **portal product** if the club needs a library. A single [offer](/en/sales/offers/how-to-work-with-offers/) can include multiple resources.
+
+Choose a one-time payment for fixed-term or indefinite access. Use a subscription for automatic renewal. Check the [requirements for recurring payments](/en/sales/offers/how-to-work-with-subscription-plans/#h_6857ceb93d) and confirm that your merchant account’s payment method is available in the offer settings.
+
+## Connect the resource and set up an offer [#connect-the-resource-and-set-up-an-offer]
+
+1. [Connect your bot](/en/bots/how-to-create-and-add-a-bot-in-zenedu/), make it an admin, and [add the channel or group](/en/chanels-groups/how-to-add-a-channel-or-group-in-zenedu/).
+2. Add the resources to an offer. For a one-time payment, set the [access period](/en/chanels-groups/access-time-to-groups-and-channels/). For a subscription, set the price and billing period.
+3. [Set up the invitation](/en/chanels-groups/how-to-set-up-an-invite-message-to-a-group-or-channel/). Check that it tells the buyer how to join each resource.
+
+## Test joining and access expiry [#test-joining-and-access-expiry]
+
+Open the link with a separate account, make a test purchase, and use the invitation to join. Check the order and access in the subscriber profile.
+
+For a subscription, [cancel from the bot menu](/en/students/cancel-subscription/). Cancellation stops future charges and keeps access open through the paid period. Use a short test period to check what happens when access expires. If a member also has access through another offer, check that offer’s expiration date.
+
+If the invitation doesn’t arrive, [check the order and what the offer includes](/en/sales/orders/paid-no-access/).
+
+# Troubleshooting
+URL: /help-center-preview/en/help
+
+Check access, payments, and message delivery, or contact support.
+
+## What happened? [#what-happened]
+
+- **Payment went through, but the course didn’t open.** Students can [check their access after payment](/en/students/access-after-payment/). Authors can [check the order, offer contents, and subscriber profile](/en/sales/orders/paid-no-access/).
+- **The course appears, but a lesson is locked.** Check the [lesson schedule and start date](/en/students/open-first-lesson/).
+- **A Telegram step didn’t arrive.** [Check the schedule and delivery status](/en/digital-products/steps/step-not-arriving/).
+- **A payment for the Zenedu platform failed.** [Check your Zenedu subscription payment method](/en/zenedu-overview/zenedu-plans-and-pricing/#h_e6fdbdcf68). For questions about a course payment, contact the course author.
+
+## Get help [#get-help]
+
+Students can contact the course author or club organizer with the product name, Telegram account, and what appeared on screen.
+
+Authors can use the chat in Zenedu or [contact Zenedu support in Telegram](https://t.me/zenedusupportbot). Include the bot and product names, the time and time zone, what you expected, and what the student saw. Add the order number if you have one. Keep payment details and sign-in codes private.
+
 # Zenedu Help Center
 URL: /help-center-preview/en
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/index.mdx
 
-Guides for using Zenedu.
+Launch a course, set up sales, or help a student get access.
 
-- [Zenedu overview](/en/zenedu-overview/)
-- [Get started](/en/get-started/)
-- [Bots](/en/bots/)
-- [Mini App](/en/mini-app/)
-- [Digital products](/en/digital-products/)
-- [Channels &amp; groups](/en/chanels-groups/)
-- [Funnels](/en/funnels/)
-- [Broadcasts](/en/broadcasts/)
-- [Affiliates](/en/affiliates/)
-- [Automations](/en/automations/)
-- [Sales](/en/sales/)
-- [Zenedu Web](/en/zenedu-web/)
-- [Audience](/en/audience/)
-- [Chats](/en/chats/)
-- [Integrations](/en/integrations/)
-- [Settings](/en/settings/)
+- [Guides](/en/guides/)
+- [For students](/en/students/)
+- [All features](/en/functions/)
+- [Troubleshooting](/en/help/)
 
 # Google Sheets
 URL: /help-center-preview/en/integrations/google-sheets
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/integrations/google-sheets.mdx
 
 Connect Google Sheets to send data such as new orders or subscriber details to a spreadsheet through automations.
 
@@ -19130,7 +19184,6 @@ Rows in spreadsheets that **were not** populated through Automations **cannot be
 
 # Google Tag Manager
 URL: /help-center-preview/en/integrations/google-tag-manager
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/integrations/google-tag-manager.mdx
 
 Google Tag Manager allows you to manage JS codes on your website. It is a free tool that allows you to quickly and easily manage tags on your website or mobile app without having to tamper with the code.
 
@@ -19189,7 +19242,6 @@ Open **Settings → Bot → Integrations**. Paste the ID into **Google Tag Manag
 
 # How to connect Google Analytics to Zenedu
 URL: /help-center-preview/en/integrations/how-to-connect-google-analytics-to-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/integrations/how-to-connect-google-analytics-to-zenedu.mdx
 
 Google Analytics is a platform for collecting data from websites and apps and creating reports with information useful for your business.  
   
@@ -19249,7 +19301,6 @@ Open the Zenedu page you’re tracking and check for the visit in Google Analyti
 
 # How to connect Meta Pixel and CAPI
 URL: /help-center-preview/en/integrations/how-to-connect-meta-pixel-and-capi
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/integrations/how-to-connect-meta-pixel-and-capi.mdx
 
 Meta Pixel allows you to track the actions of visitors to your landing pages. Tracked conversions will be displayed in Meta Events Manager, helping you analyze the effectiveness of your funnels and fine-tune your advertising campaigns.
 
@@ -19323,7 +19374,6 @@ In Meta Events Manager, select the pixel you connected to Zenedu. In **Overview*
 
 # How to integrate Zenedu with Zapier apps
 URL: /help-center-preview/en/integrations/how-to-integrate-zenedu-with-zapier-apps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/integrations/how-to-integrate-zenedu-with-zapier-apps.mdx
 
 Use Zapier to pass data from Zenedu to another app. For example, you can add new orders to a spreadsheet or send subscriber contacts to a CRM.
 
@@ -19470,7 +19520,6 @@ On a PRO plan through Zapier, you can set up actions like this in Zenedu:
 
 # Integrations
 URL: /help-center-preview/en/integrations
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/integrations/index.mdx
 
 - [Zenedu API &amp; Webhooks](/en/integrations/zenedu-api-webhooks/)
 - [How to integrate Zenedu with Zapier apps](/en/integrations/how-to-integrate-zenedu-with-zapier-apps/)
@@ -19482,7 +19531,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/integr
 
 # Zenedu API & Webhooks
 URL: /help-center-preview/en/integrations/zenedu-api-webhooks
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/integrations/zenedu-api-webhooks.mdx
 
 Connect Zenedu to other services using API and webhooks.
 
@@ -19541,7 +19589,6 @@ For setup examples and the request format, see the [webhook documentation](https
 
 # Zenedu MCP
 URL: /help-center-preview/en/integrations/zenedu-mcp
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/integrations/zenedu-mcp.mdx
 
 **MCP (Model Context Protocol)** lets you connect an AI agent to Zenedu and work with your project through chat. Describe a task in plain language, and the agent retrieves the data it needs and performs available actions: creating courses and funnels, helping with subscribers, sales, broadcasts, and automations.
 
@@ -19768,7 +19815,6 @@ In Zenedu, open **Settings → Account → MCP** and revoke the relevant connect
 
 # How to add Mini App to the home screen
 URL: /help-center-preview/en/mini-app/how-to-add-mini-app-to-the-home-screen
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/mini-app/how-to-add-mini-app-to-the-home-screen.mdx
 
 If you add your **Mini App** to the **Home Screen**, users will be able to open the Mini App in two taps — without searching for the bot in chats and without navigating through the menu. This is convenient because:
 
@@ -19824,14 +19870,12 @@ Done: now the user can launch the Mini App directly from the home screen.
 
 # Mini App
 URL: /help-center-preview/en/mini-app
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/mini-app/index.mdx
 
 - [Mini App: what it is and how to set it up](/en/mini-app/mini-app-what-it-is-and-how-to-set-it-up/)
 - [How to add Mini App to the home screen](/en/mini-app/how-to-add-mini-app-to-the-home-screen/)
 
 # Mini App: what it is and how to set it up
 URL: /help-center-preview/en/mini-app/mini-app-what-it-is-and-how-to-set-it-up
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/mini-app/mini-app-what-it-is-and-how-to-set-it-up.mdx
 
 A **Mini App** in Zenedu brings learning, materials, and subscriptions together inside Telegram. The selected payment provider may open its own payment page.
 
@@ -20050,7 +20094,6 @@ You:
 
 # How to accept payments in Zenedu
 URL: /help-center-preview/en/sales/how-to-accept-payments-in-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/how-to-accept-payments-in-zenedu.mdx
 
 Automatically or manually
 
@@ -20142,7 +20185,6 @@ See [how to create an access link](/en/sales/offers/access-links/).
 
 # How to use coupons
 URL: /help-center-preview/en/sales/how-to-use-coupons
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/how-to-use-coupons.mdx
 
 To set up a coupon, do the following:
 
@@ -20190,7 +20232,6 @@ To set a deadline for new purchases, see [how to limit sales of an offer](/en/sa
 
 # How to use UTM-tags
 URL: /help-center-preview/en/sales/how-to-use-utm-tags
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/how-to-use-utm-tags.mdx
 
 UTM tags are URL parameters that tell you which source or campaign brought someone to your link.
 
@@ -20259,7 +20300,6 @@ Example, *`https://app.zenedu.io/l/6fjA9pbHFUNEhQF1?utm_source=facebook&utm_medi
 
 # Sales
 URL: /help-center-preview/en/sales
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/index.mdx
 
 - [Store](/en/sales/store/)
 - [Offers](/en/sales/offers/)
@@ -20271,7 +20311,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/
 
 # Access links
 URL: /help-center-preview/en/sales/offers/access-links
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/offers/access-links.mdx
 
 An access link gives a subscriber free access to the products, channels, and groups included in an offer.
 
@@ -20307,7 +20346,6 @@ Return to the **Access links** tab to see the count next to each link. To change
 
 # How to set up payment recovery
 URL: /help-center-preview/en/sales/offers/how-to-set-up-payment-recovery
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/offers/how-to-set-up-payment-recovery.mdx
 
 If your subscriber has not completed the payment process — you can set up to send a notification reminding them to pay.  
 ​  
@@ -20360,7 +20398,6 @@ Now in case of unsuccessful payment, subscribers will receive a reminder notific
 
 # How to work with landings
 URL: /help-center-preview/en/sales/offers/how-to-work-with-landings
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/offers/how-to-work-with-landings.mdx
 
 With this feature, you now have the ability to accept payments outside of the bot. And present your project to your future subscribers.
 
@@ -20447,7 +20484,6 @@ After payment, you will see information about the paid rate on the landing page 
 
 # How to work with offers
 URL: /help-center-preview/en/sales/offers/how-to-work-with-offers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/offers/how-to-work-with-offers.mdx
 
 An offer defines what buyers get, what they pay, and how long they have access to the products, channels, or groups you include.
 
@@ -20538,7 +20574,6 @@ For automation settings, we recommend reviewing [this article](/en/automations/h
 
 # How to work with subscription plans
 URL: /help-center-preview/en/sales/offers/how-to-work-with-subscription-plans
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/offers/how-to-work-with-subscription-plans.mdx
 
 Create subscription plans, set up paid trials and payment recovery, and manage cancellations, subscription prices, and next payment dates.
 
@@ -20715,7 +20750,6 @@ You can change the subscription amount or the next charge date for an individual
 
 # Offers
 URL: /help-center-preview/en/sales/offers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/offers/index.mdx
 
 - [How to work with offers](/en/sales/offers/how-to-work-with-offers/)
 - [How to set up payment recovery](/en/sales/offers/how-to-set-up-payment-recovery/)
@@ -20727,7 +20761,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/
 
 # Restrictions on access to the offer
 URL: /help-center-preview/en/sales/offers/restrictions-on-access-to-the-offer
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/offers/restrictions-on-access-to-the-offer.mdx
 
 With this function you can limit the time of operation of the offer or the number of payments per offer.  
 ​
@@ -20784,7 +20817,6 @@ For discounts on subscriptions, see [how to use coupons](/en/sales/how-to-use-co
 
 # Subscription payment retries
 URL: /help-center-preview/en/sales/offers/subscription-retry-schedule
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/offers/subscription-retry-schedule.mdx
 
 How Zenedu chooses the days of retry attempts after a scheduled subscription charge fails.
 
@@ -20810,7 +20842,6 @@ On **Basic** the standard schedule applies, even if a custom schedule was saved 
 
 # How to create an upsell for your main product
 URL: /help-center-preview/en/sales/orders/how-to-create-an-upsell-for-your-main-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/orders/how-to-create-an-upsell-for-your-main-product.mdx
 
 An important element of your marketing funnel is upselling additional products to your main offering. For example, you may have a core course and want to sell an additional module, consultation, or checklist separately. Let’s walk through how to set this up in Zenedu.
 
@@ -20874,7 +20905,6 @@ Zenedu sends the reminder the specified number of days before access ends. The s
 
 # How to work with orders
 URL: /help-center-preview/en/sales/orders/how-to-work-with-payments
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/orders/how-to-work-with-payments.mdx
 
 Use the Orders page to see sales statistics, find individual orders, and manage payments.
 
@@ -20938,7 +20968,6 @@ In **Make a refund**, check the amount. Leave the payment provider option select
 
 # Orders
 URL: /help-center-preview/en/sales/orders
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/orders/index.mdx
 
 - [How to work with payments](/en/sales/orders/how-to-work-with-payments/)
 - [How to create an upsell for your main product](/en/sales/orders/how-to-create-an-upsell-for-your-main-product/)
@@ -20947,7 +20976,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/
 
 # A customer paid but cannot access their purchase
 URL: /help-center-preview/en/sales/orders/paid-no-access
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/orders/paid-no-access.mdx
 
 Find the order and check which product the customer can access.
 
@@ -20971,7 +20999,6 @@ Open the subscriber profile and check the product and its access period. If acce
 
 # A repeat purchase and the student’s access
 URL: /help-center-preview/en/sales/orders/repeat-purchase-and-access
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/orders/repeat-purchase-and-access.mdx
 
 A new payment extends access and does not start a finished product over.
 
@@ -20995,7 +21022,6 @@ Leave restart off for students who should stay where they are. A repeat payment 
 
 # How to choose a payment method and make your first sale
 URL: /help-center-preview/en/sales/payment-method/article-16800448
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/payment-method/article-16800448.mdx
 
 Choose a payment method, then verify that the purchase creates an order and grants the customer access.
 
@@ -21063,7 +21089,6 @@ For manual payments, also check the receipt if your method requests one. Confirm
 
 # How to add a manual payment method
 URL: /help-center-preview/en/sales/payment-method/how-to-add-a-manual-payment-method
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/payment-method/how-to-add-a-manual-payment-method.mdx
 
 Use a manual payment method to show buyers how to pay outside Zenedu. Check each transfer and confirm the order in Zenedu to give the buyer access.
 
@@ -21089,7 +21114,6 @@ Use a manual payment method to show buyers how to pay outside Zenedu. Check each
 
 # How to connect LiqPay
 URL: /help-center-preview/en/sales/payment-method/how-to-connect-liqpay
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/payment-method/how-to-connect-liqpay.mdx
 
 ## **How to connect** [LiqPay](https://www.liqpay.ua/) **to Zenedu** [#h_0946d924c3]
 
@@ -21146,7 +21170,6 @@ If recurring payments are not enabled:
 
 # How to connect Mollie
 URL: /help-center-preview/en/sales/payment-method/how-to-connect-mollie
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/payment-method/how-to-connect-mollie.mdx
 
 To connect Mollie to Zenedu, you need to:
 
@@ -21169,7 +21192,6 @@ To connect Mollie to Zenedu, you need to:
 
 # How to connect NOWPayments
 URL: /help-center-preview/en/sales/payment-method/how-to-connect-nowpayments
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/payment-method/how-to-connect-nowpayments.mdx
 
 To connect NowPayments to Zenedu, you need to:
 
@@ -21207,7 +21229,6 @@ You can now accept payments through NOWPayments!
 
 # How to connect PayPal
 URL: /help-center-preview/en/sales/payment-method/how-to-connect-paypal
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/payment-method/how-to-connect-paypal.mdx
 
 PayPal Business is not currently available for use in Ukraine. Please take into account this information and use payment systems suitable for your region.
 
@@ -21270,7 +21291,6 @@ PayPal Business is not currently available for use in Ukraine. Please take into 
 
 # How to connect plata by mono
 URL: /help-center-preview/en/sales/payment-method/how-to-connect-plata-by-mono
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/payment-method/how-to-connect-plata-by-mono.mdx
 
 To connect payments from Monopay you need:   
   
@@ -21320,7 +21340,6 @@ If you do not activate subscription payment acceptance on the plata by mono side
 
 # How to connect Stripe
 URL: /help-center-preview/en/sales/payment-method/how-to-connect-stripe
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/payment-method/how-to-connect-stripe.mdx
 
 Stripe is currently not available for use in Ukraine. Please consider this information and use payment systems that are appropriate for your region.
 
@@ -21382,7 +21401,6 @@ Stripe also lets you create a **restricted key** that starts with `rk_live_`. A 
 
 # How to connect Telegram Stars
 URL: /help-center-preview/en/sales/payment-method/how-to-connect-telegram-stars
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/payment-method/how-to-connect-telegram-stars.mdx
 
 Telegram has introduced a new currency — Telegram Stars, thanks to which chatbot developers can accept payments for digital goods and services.
 
@@ -21454,7 +21472,6 @@ If the customer does not have enough Stars to purchase, they will be prompted to
 
 # How to connect Wayforpay
 URL: /help-center-preview/en/sales/payment-method/how-to-connect-wayforpay
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/payment-method/how-to-connect-wayforpay.mdx
 
 ## How to connect [WayForPay](https://m.wayforpay.com/en/account/site/login) to Zenedu [#h_d2aa81d8f1]
 
@@ -21496,7 +21513,6 @@ If you don't activate subscription payments on the WayForPay side, the customer 
 
 # How to connect Whitepay
 URL: /help-center-preview/en/sales/payment-method/how-to-connect-whitepay
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/payment-method/how-to-connect-whitepay.mdx
 
 **Whitepay and Zenedu integration is available for sole proprietors and legal entities**
 
@@ -21583,7 +21599,6 @@ Paste the token into **Webhook Token** in Zenedu and click **Add**.
 
 # Payment method
 URL: /help-center-preview/en/sales/payment-method
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/payment-method/index.mdx
 
 - [How to choose a payment method and make your first sale](/en/sales/payment-method/article-16800448/)
 - [How to connect Wayforpay](/en/sales/payment-method/how-to-connect-wayforpay/)
@@ -21599,7 +21614,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/
 
 # Store
 URL: /help-center-preview/en/sales/store
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/store/index.mdx
 
 Your offers to sell
 
@@ -21607,7 +21621,6 @@ Your offers to sell
 
 # Store: what it is and how to set it up
 URL: /help-center-preview/en/sales/store/store-what-it-is-and-how-to-set-it-up
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/store/store-what-it-is-and-how-to-set-it-up.mdx
 
 <iframe src="https://www.youtube-nocookie.com/embed/ObtrRxFEtWY" title="YouTube video" loading="lazy" className="aspect-video w-full" allowFullScreen />
 
@@ -21684,7 +21697,6 @@ Publish your store:
 
 # How to add an employee
 URL: /help-center-preview/en/settings/how-to-add-an-employee
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/settings/how-to-add-an-employee.mdx
 
 ## Team roles [#h_053a8ddd64]
 
@@ -21724,7 +21736,6 @@ Open the member’s **Actions** menu, choose **Delete**, and confirm.
 
 # How to enable "Away message"
 URL: /help-center-preview/en/settings/how-to-enable-away-message
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/settings/how-to-enable-away-message.mdx
 
 This bot allows you to set up an auto-reply for messages from subscribers received out of business hours.
 
@@ -21752,7 +21763,6 @@ If a subscriber sends a message to the bot out of your business hours, the bot w
 
 # How to enable notifications
 URL: /help-center-preview/en/settings/how-to-enable-notifications
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/settings/how-to-enable-notifications.mdx
 
 About new events on the platform
 
@@ -21766,15 +21776,62 @@ Zenedu sends those notifications to you in Telegram.
 
 # Settings
 URL: /help-center-preview/en/settings
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/settings/index.mdx
 
 - [How to enable notifications](/en/settings/how-to-enable-notifications/)
 - [How to add an employee](/en/settings/how-to-add-an-employee/)
 - [How to enable "Away message"](/en/settings/how-to-enable-away-message/)
 
+# Get access after payment
+URL: /help-center-preview/en/students/access-after-payment
+
+Find the invitation, check your Telegram account, and contact the author if the course is missing.
+
+1. Confirm the payment went through. Look for an invitation in your email, including spam, or in your chat with the bot.
+2. [Sign in](/en/students/sign-in/) with the Telegram account you used to get access. Check the start date if the course opens later.
+3. If you can’t find the invitation or open the course, contact the author with the purchase date, course name, email used to order, and order number if you have one. Use your original payment for this check.
+
+If you can see the course and the lesson is locked, [check when the lesson opens](/en/students/open-first-lesson/).
+
+# Cancel a course or club subscription
+URL: /help-center-preview/en/students/cancel-subscription
+
+Stop future charges in the Telegram bot and check when access ends.
+
+1. Open the course bot with the Telegram account you used to subscribe.
+2. Select **/subscriptions** in the menu or send it as a message. Find the subscription and cancel it.
+3. Check the subscription status and access expiration date. Future charges stop and your access continues until the end of the paid period.
+
+If you can’t find the command or subscription, contact the author with the offer name and your Telegram account.
+
+# For students
+URL: /help-center-preview/en/students
+
+Sign in, open a lesson, get access after payment, or manage a subscription.
+
+# Open your first lesson
+URL: /help-center-preview/en/students/open-first-lesson
+
+Find the lesson in the course library or receive the first step in Telegram.
+
+1. Open the author’s invitation or the link from your confirmation message.
+2. If you see a library, select your course and open the first available lesson. If the course sends lessons as messages, check your chat with the bot or the course menu if the author added one.
+3. If the lesson is locked, check the course start date. Some lessons open on a schedule or after you finish the previous one.
+
+If the course itself is missing, [check your access after payment](/en/students/access-after-payment/). If the lesson should already be open, send the course name and a screenshot to the author.
+
+# Sign in to your course
+URL: /help-center-preview/en/students/sign-in
+
+Open the school’s link with the Telegram account that received access.
+
+1. Open the link from your email, confirmation message, or course invitation. Ask the author for a link if you don’t have one.
+2. A bot link opens in Telegram. Tap **Start** if the bot prompts you, then open the invitation or course menu.
+3. A web link opens in your browser. Choose an available sign-in option, confirm with the same Telegram account that received access, then return to the browser.
+
+[Open your first lesson](/en/students/open-first-lesson/). If you’ve paid and the course is missing, [check your access](/en/students/access-after-payment/).
+
 # Advantages of the Telegram video player
 URL: /help-center-preview/en/zenedu-overview/advantages-of-the-telegram-video-player
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/zenedu-overview/advantages-of-the-telegram-video-player.mdx
 
 #### 1. Download videos of any length up to 2 GB. For Telegram Premium owners — up to 4 GB. [#h_278aea6c11]
 
@@ -21831,7 +21888,6 @@ Host sales webinars, masterminds, lectures or live assignments directly inside T
 
 # How to become a Zenedu partner
 URL: /help-center-preview/en/zenedu-overview/how-to-become-a-zenedu-partner
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/zenedu-overview/how-to-become-a-zenedu-partner.mdx
 
 With the Zenedu affiliate program, you can earn $600 – $3,300 per year for every 10 referred users.
 
@@ -21913,7 +21969,6 @@ After that, your data will be synced and you can continue working within the Zen
 
 # How to move to Zenedu from another platform
 URL: /help-center-preview/en/zenedu-overview/how-to-move-to-zenedu-from-another-platform
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/zenedu-overview/how-to-move-to-zenedu-from-another-platform.mdx
 
 ## **Three steps to move** [#h_2a81971b24]
 
@@ -21937,7 +21992,9 @@ Create an account and get to know the platform with the [getting-started guide](
 
 ![Work From Home Typing GIF by Blue Stahli](</help-center-preview/_next/static/media/50118ae05895753015c0ef2c.3o4ho2ua__o7s.gif>)
 
-## 📚 [Create products and fill them with content](/en/get-started/how-to-create-your-digital-product/) [#h_54a6ceab4b]
+## 📚 Create products and fill them with content [#h_54a6ceab4b]
+
+[Product setup instructions](/en/get-started/how-to-create-your-digital-product/).
 
 Add text, images, video, audio, and files to lessons. Telegram materials do not use a separate Zenedu storage quota; portal videos use the storage limit of your plan.
 
@@ -21945,7 +22002,9 @@ Add text, images, video, audio, and files to lessons. Telegram materials do not 
 
 For an **In the bot** product, set when messages and steps are sent. For an **In the portal** product, set when each lesson becomes available in the portal.
 
-## 🔒 [Customize the time and conditions of access to products](/en/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/) [#h_ed65349796]
+## 🔒 Customize the time and conditions of access to products [#h_ed65349796]
+
+[Access period instructions](/en/digital-products/settings/how-to-limit-the-time-of-access-to-the-product/).
 
 Give subscribers access to the product for a certain time. For example, for 3 months or before the New Year. After this time passes, they will lose access to the content.
 
@@ -21977,7 +22036,6 @@ If you are moving from a chatbot constructor (BotHelp, Salebot, ManyChat…) and
 
 # Zenedu overview
 URL: /help-center-preview/en/zenedu-overview
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/zenedu-overview/index.mdx
 
 - [Zenedu features](/en/zenedu-overview/zenedu-features/)
 - [Zenedu plans and pricing](/en/zenedu-overview/zenedu-plans-and-pricing/)
@@ -21987,7 +22045,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/zenedu
 
 # Zenedu features
 URL: /help-center-preview/en/zenedu-overview/zenedu-features
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/zenedu-overview/zenedu-features.mdx
 
 Zenedu is a platform for selling content and delivering learning in Telegram: courses, subscriptions, payments, and automatic access.
 
@@ -22060,7 +22117,6 @@ To get started with Zenedu, log in to the platform using the button below and [f
 
 # Zenedu plans and pricing
 URL: /help-center-preview/en/zenedu-overview/zenedu-plans-and-pricing
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/zenedu-overview/zenedu-plans-and-pricing.mdx
 
 ## Zenedu plans [#h_716e6e70b8]
 
@@ -22188,7 +22244,6 @@ Refunds are possible within 7 days from the date of payment for the first subscr
 
 # Zenedu Web
 URL: /help-center-preview/en/zenedu-web
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/zenedu-web/index.mdx
 
  
 
@@ -22196,7 +22251,6 @@ Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/zenedu
 
 # What is Zenedu Web
 URL: /help-center-preview/en/zenedu-web/what-is-zenedu-web
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/zenedu-web/what-is-zenedu-web.mdx
 
 **Zenedu Web** is a web platform where your students can undergo training through a regular browser: from a computer, tablet, or phone.
 

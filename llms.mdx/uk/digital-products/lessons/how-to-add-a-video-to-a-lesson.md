@@ -1,6 +1,5 @@
 # Як додати відео до уроку
 URL: /help-center-preview/uk/digital-products/lessons/how-to-add-a-video-to-a-lesson
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/lessons/how-to-add-a-video-to-a-lesson.mdx
 
 ## Як додати відео до уроку в продукті «У кабінеті» [#h_648b5390dd]
 

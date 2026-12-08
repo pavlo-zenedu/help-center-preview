@@ -1,6 +1,5 @@
 # How to delete or edit a message in a chat?
 URL: /help-center-preview/en/chats/how-to-delete-or-edit-a-message-in-a-chat
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/chats/how-to-delete-or-edit-a-message-in-a-chat.mdx
 
 You can delete a message from the chat and the subscriber's bot at the same time within 48 hours after sending. Edit previously sent messages of any format, except for video messages (in a circle) and stickers without a time limit.
 

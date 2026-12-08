@@ -1,6 +1,5 @@
 # Як створити свій діджитал-продукт
 URL: /help-center-preview/uk/get-started/how-to-create-your-digital-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/get-started/how-to-create-your-digital-product.mdx
 
 **Zenedu** ідеально підходить для креаторів, авторів курсів та підприємців, які хочуть швидко й зручно запустити свій цифровий продукт у боті та контролювати монетизацію контенту.
 

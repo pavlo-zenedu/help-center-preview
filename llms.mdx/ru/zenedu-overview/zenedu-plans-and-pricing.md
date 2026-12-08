@@ -1,6 +1,5 @@
 # Тарифы и оплата Zenedu
 URL: /help-center-preview/ru/zenedu-overview/zenedu-plans-and-pricing
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/zenedu-overview/zenedu-plans-and-pricing.mdx
 
 ## **Тарифы Zenedu** [#h_589d411fe8]
 

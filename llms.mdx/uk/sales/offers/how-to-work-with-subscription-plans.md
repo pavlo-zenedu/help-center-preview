@@ -1,6 +1,5 @@
 # Як працювати з тарифами за підпискою
 URL: /help-center-preview/uk/sales/offers/how-to-work-with-subscription-plans
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/sales/offers/how-to-work-with-subscription-plans.mdx
 
 Тарифи за підпискою дають змогу приймати регулярні платежі й автоматично продовжувати доступ до продуктів, каналів і груп. Ви задаєте вартість і період підписки, а Zenedu списує оплату під час продовження.
 

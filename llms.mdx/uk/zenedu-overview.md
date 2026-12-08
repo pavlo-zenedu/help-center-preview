@@ -1,6 +1,5 @@
 # Про Zenedu
 URL: /help-center-preview/uk/zenedu-overview
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu-overview/index.mdx
 
 - [Можливості Zenedu](/uk/zenedu-overview/zenedu-features/)
 - [Тарифи та оплата Zenedu](/uk/zenedu-overview/zenedu-plans-and-pricing/)

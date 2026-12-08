@@ -1,6 +1,5 @@
 # Кроки
 URL: /help-center-preview/uk/digital-products/steps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/index.mdx
 
 - [Як працювати з кроками](/uk/digital-products/steps/how-to-work-with-steps/)
 - [Крок не приходить підписнику: що перевірити](/uk/digital-products/steps/step-not-arriving/)

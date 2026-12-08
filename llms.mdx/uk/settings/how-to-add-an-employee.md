@@ -1,6 +1,5 @@
 # Як додати співробітника
 URL: /help-center-preview/uk/settings/how-to-add-an-employee
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/settings/how-to-add-an-employee.mdx
 
 **Ролі співробітника**  
 ​

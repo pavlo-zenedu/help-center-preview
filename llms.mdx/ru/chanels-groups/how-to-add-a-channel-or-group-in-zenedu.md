@@ -1,6 +1,5 @@
 # Как добавить группу или канал в Zenedu
 URL: /help-center-preview/ru/chanels-groups/how-to-add-a-channel-or-group-in-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chanels-groups/how-to-add-a-channel-or-group-in-zenedu.mdx
 
 В Zenedu вы можете монетизировать не только курсы, но и доступ к вашим Telegram-каналам и группам. После подключения система автоматически будет принимать подписки и добавлять или удалять участников из канала или группы в зависимости от статуса подписки — например, после оплаты или окончания доступа.
 

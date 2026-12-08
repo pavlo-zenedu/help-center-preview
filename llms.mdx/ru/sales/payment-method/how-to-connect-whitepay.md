@@ -1,6 +1,5 @@
 # Как подключить Whitepay
 URL: /help-center-preview/ru/sales/payment-method/how-to-connect-whitepay
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/payment-method/how-to-connect-whitepay.mdx
 
 > **Интеграция Whitepay и Zenedu доступна для ФЛП и юридических лиц**
 >

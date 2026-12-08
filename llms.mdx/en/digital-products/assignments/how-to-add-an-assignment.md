@@ -1,6 +1,5 @@
 # How to add an assignment
 URL: /help-center-preview/en/digital-products/assignments/how-to-add-an-assignment
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/assignments/how-to-add-an-assignment.mdx
 
 > Adding a "Assignment" step is only available in the "Bot" product
 

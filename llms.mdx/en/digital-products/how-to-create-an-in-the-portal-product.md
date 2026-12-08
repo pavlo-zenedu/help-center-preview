@@ -1,6 +1,5 @@
 # How to Create an "In the portal" product
 URL: /help-center-preview/en/digital-products/how-to-create-an-in-the-portal-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/how-to-create-an-in-the-portal-product.mdx
 
 The "Mini App" product is **a format in which all content is displayed within the app interface** rather than in a Telegram bot. Users gain access to a personal dashboard where all lessons and materials are collected and their learning progress is visible.
 

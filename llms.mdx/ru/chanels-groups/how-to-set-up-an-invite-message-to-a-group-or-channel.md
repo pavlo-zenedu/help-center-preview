@@ -1,6 +1,5 @@
 # Как настроить приглашение в группу или канал
 URL: /help-center-preview/ru/chanels-groups/how-to-set-up-an-invite-message-to-a-group-or-channel
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/chanels-groups/how-to-set-up-an-invite-message-to-a-group-or-channel.mdx
 
 Данный функционал нужен, чтобы выслать клиенту приглашение в группу или канал после оплаты.
 

@@ -1,6 +1,5 @@
 # Steps
 URL: /help-center-preview/en/digital-products/steps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/index.mdx
 
 - [How to work with steps](/en/digital-products/steps/how-to-work-with-steps/)
 - [A step is not arriving: what to check](/en/digital-products/steps/step-not-arriving/)

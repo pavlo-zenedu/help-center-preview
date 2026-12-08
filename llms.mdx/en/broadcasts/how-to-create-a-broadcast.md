@@ -1,6 +1,5 @@
 # How to create a broadcast
 URL: /help-center-preview/en/broadcasts/how-to-create-a-broadcast
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/broadcasts/how-to-create-a-broadcast.mdx
 
 Broadcasts are a tool that allows you to manually send important information, updates, or useful materials to your subscribers. You create the message yourself, choose the audience, and set the delivery time. This is an ideal solution for announcements, upsells, and targeted marketing messages to clients.
 

@@ -1,6 +1,5 @@
 # Как работать с шагами
 URL: /help-center-preview/ru/digital-products/steps/how-to-work-with-steps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/how-to-work-with-steps.mdx
 
 ## **Что такое шаги** [#h_a8b80c1a6f]
 

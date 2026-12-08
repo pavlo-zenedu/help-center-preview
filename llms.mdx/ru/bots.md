@@ -1,6 +1,5 @@
 # Боты
 URL: /help-center-preview/ru/bots
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/bots/index.mdx
 
 - [Как создать и добавить бота в Zenedu](/ru/bots/how-to-create-and-add-a-bot-in-zenedu/)
 - [Как изменить информацию о боте](/ru/bots/how-to-change-bot-information/)

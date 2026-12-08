@@ -1,6 +1,5 @@
 # Какой тип продукта выбрать: приложение или бот
 URL: /help-center-preview/ru/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/which-product-type-to-choose-in-the-portal-or-in-the-bot.mdx
 
 Если вы создаёте курс, наставничество, клуб с уроками или любое структурированное обучение — **выбирайте продукт «В кабинете»**. Это наш основной формат для обучающих продуктов, именно в него мы развиваем платформу в первую очередь.
 

@@ -1,6 +1,5 @@
 # Як стати партнером Zenedu
 URL: /help-center-preview/uk/zenedu-overview/how-to-become-a-zenedu-partner
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/zenedu-overview/how-to-become-a-zenedu-partner.mdx
 
 Завдяки партнерській програмі Zenedu ви можете заробляти 600 – 3300 $ на рік за кожні 10 запрошених користувачів.
 

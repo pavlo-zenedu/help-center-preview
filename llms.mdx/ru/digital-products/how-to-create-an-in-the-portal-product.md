@@ -1,6 +1,5 @@
 # Как создать продукт «В кабинете»
 URL: /help-center-preview/ru/digital-products/how-to-create-an-in-the-portal-product
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/how-to-create-an-in-the-portal-product.mdx
 
 Продукт «В кабинете» — это **формат продукта, при котором весь контент открывается в интерфейсе приложения**, а не в Telegram-боте. Пользователь получает доступ к личному кабинету, где собраны все уроки, материалы и виден прогресс обучения.
 

@@ -1,6 +1,5 @@
 # Як увімкнути автовидалення кроків
 URL: /help-center-preview/uk/digital-products/steps/how-to-turn-on-auto-delete-steps
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/steps/how-to-turn-on-auto-delete-steps.mdx
 
 > **Ця стаття актуальна для вас, якщо у вас продукт «У боті».**
 >

@@ -1,6 +1,5 @@
 # Як виконувати масові дії з підписниками
 URL: /help-center-preview/uk/audience/how-to-do-mass-actions-with-subscribers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/audience/how-to-do-mass-actions-with-subscribers.mdx
 
 Масові дії – зручний інструмент управління підписниками.
 

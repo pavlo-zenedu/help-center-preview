@@ -1,6 +1,5 @@
 # Как настроить время отправки шага
 URL: /help-center-preview/ru/digital-products/steps/how-to-set-the-step-send-time
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/digital-products/steps/how-to-set-the-step-send-time.mdx
 
 > **Эта статья актуальна для вас, если у вас продукт «В боте»**.
 >

@@ -1,6 +1,5 @@
 # Як налаштувати умову для автоматизації
 URL: /help-center-preview/uk/automations/how-to-set-up-a-condition-for-automation
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/automations/how-to-set-up-a-condition-for-automation.mdx
 
 Умова дає змогу робити більш гнучкі налаштування в автоматизації. Завдяки цьому налаштуванню, автоматизації зможуть запускатися тільки за певних умов.
 

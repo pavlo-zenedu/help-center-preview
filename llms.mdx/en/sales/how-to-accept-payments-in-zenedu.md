@@ -1,6 +1,5 @@
 # How to accept payments in Zenedu
 URL: /help-center-preview/en/sales/how-to-accept-payments-in-zenedu
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/how-to-accept-payments-in-zenedu.mdx
 
 Automatically or manually
 

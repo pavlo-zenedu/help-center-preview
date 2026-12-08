@@ -1,6 +1,5 @@
 # Як працювати із завданнями
 URL: /help-center-preview/uk/digital-products/assignments/how-to-work-with-assignments
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/digital-products/assignments/how-to-work-with-assignments.mdx
 
 > Додати крок «Завдання» можна лише в продукт «Бот»
 

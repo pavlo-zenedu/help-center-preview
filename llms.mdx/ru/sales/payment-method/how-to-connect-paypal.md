@@ -1,6 +1,5 @@
 # Как подключить PayPal
 URL: /help-center-preview/ru/sales/payment-method/how-to-connect-paypal
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/ru/sales/payment-method/how-to-connect-paypal.mdx
 
 > PayPal Business в настоящее время недоступен для использования в Украине. Просим вас учесть эту информацию и использовать платежные системы подходящие для вашего региона.
 

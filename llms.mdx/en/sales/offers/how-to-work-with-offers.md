@@ -1,6 +1,5 @@
 # How to work with offers
 URL: /help-center-preview/en/sales/offers/how-to-work-with-offers
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/offers/how-to-work-with-offers.mdx
 
 An offer defines what buyers get, what they pay, and how long they have access to the products, channels, or groups you include.
 

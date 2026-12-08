@@ -1,6 +1,5 @@
 # How to reply to messages from subscribers in Telegram
 URL: /help-center-preview/en/chats/how-to-reply-to-messages-from-subscribers-in-telegram
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/chats/how-to-reply-to-messages-from-subscribers-in-telegram.mdx
 
 You can reply to subscribers directly in Telegram.
 

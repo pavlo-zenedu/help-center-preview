@@ -1,6 +1,5 @@
 # How to send a step manually
 URL: /help-center-preview/en/digital-products/steps/how-to-send-a-step-manually
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/how-to-send-a-step-manually.mdx
 
 > **This article is relevant for you if your product is a "In the bot"**.
 >

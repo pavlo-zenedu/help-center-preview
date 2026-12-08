@@ -1,6 +1,5 @@
 # How to add an employee
 URL: /help-center-preview/en/settings/how-to-add-an-employee
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/settings/how-to-add-an-employee.mdx
 
 ## Team roles [#h_053a8ddd64]
 

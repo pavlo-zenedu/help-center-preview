@@ -1,6 +1,5 @@
 # Як запустити партнерку
 URL: /help-center-preview/uk/affiliates/how-to-launch-an-affiliates
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/uk/affiliates/how-to-launch-an-affiliates.mdx
 
 **Партнерська програма** — це маркетинговий інструмент, який ви можете використовувати для збільшення доходу в Zenedu.
 

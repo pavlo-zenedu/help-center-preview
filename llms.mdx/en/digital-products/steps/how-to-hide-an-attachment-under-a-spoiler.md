@@ -1,6 +1,5 @@
 # How to hide an attachment under a spoiler
 URL: /help-center-preview/en/digital-products/steps/how-to-hide-an-attachment-under-a-spoiler
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/digital-products/steps/how-to-hide-an-attachment-under-a-spoiler.mdx
 
 > **This article is relevant for you if your product is a "In the bot"**.
 >

@@ -1,6 +1,5 @@
 # Payment method
 URL: /help-center-preview/en/sales/payment-method
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/sales/payment-method/index.mdx
 
 - [How to choose a payment method and make your first sale](/en/sales/payment-method/article-16800448/)
 - [How to connect Wayforpay](/en/sales/payment-method/how-to-connect-wayforpay/)

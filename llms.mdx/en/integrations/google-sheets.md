@@ -1,6 +1,5 @@
 # Google Sheets
 URL: /help-center-preview/en/integrations/google-sheets
-Source: https://github.com/zeneduhq/help-center/blob/main/content/docs/en/integrations/google-sheets.mdx
 
 Connect Google Sheets to send data such as new orders or subscriber details to a spreadsheet through automations.
 
