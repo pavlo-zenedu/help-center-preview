@@ -7,13 +7,10 @@
 @container (min-width:560px){.kb-help-home .kb-shortcuts{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}}
 .kb-shortcuts>li:has(a[href*="/functions/"]){display:none!important}
 .kb-shortcuts>li:has(a[href*="/help/"]){display:flex;flex-direction:column}
-/* Same paint as .kb-home-cta a (Try Zenedu for free): foreground fill, background text, 8px radius, opacity hover, ring focus. Tokens flip in .dark. */
-.kb-shortcuts a.kb-task-card[href*="/help/"]{background:var(--color-fd-foreground);color:var(--color-fd-background);border-width:0;border-radius:8px;padding:12px 18px;font-size:14px;font-weight:600;line-height:1.4}
-.kb-shortcuts a.kb-task-card[href*="/help/"] .kb-task-icon,.kb-shortcuts a.kb-task-card[href*="/help/"] strong,.kb-shortcuts a.kb-task-card[href*="/help/"] span span{color:var(--color-fd-background)}
-.kb-shortcuts a.kb-task-card[href*="/help/"]:hover{background:var(--color-fd-foreground);opacity:.87}
-.kb-shortcuts a.kb-task-card[href*="/help/"]:focus-visible{outline:2px solid var(--color-fd-ring);outline-offset:3px}
-/* Layout only. Color comes from the header secondary button classes: border-fd-border bg-transparent text-fd-foreground hover:bg-fd-accent. */
-.kb-support-btn{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;margin-top:8px;text-decoration:none}
+/* Exact copy of .kb-home-cta a. Tokens flip with .dark. */
+.kb-support-btn{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;margin-top:8px;text-decoration:none;background:var(--color-fd-foreground);color:var(--color-fd-background);border-width:0;border-radius:8px;padding:12px 18px;font-size:14px;font-weight:600;line-height:1.4}
+.kb-support-btn:hover{background:var(--color-fd-foreground);opacity:.87}
+.kb-support-btn:focus-visible{outline:2px solid var(--color-fd-ring);outline-offset:3px}
 .kb-nav-features{margin:18px 0 6px;padding:0 10px;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--color-fd-muted-foreground)}
 .kb-guide-group{margin:0;padding:12px 16px 6px;font-size:12px;font-weight:650;letter-spacing:.04em;text-transform:uppercase;color:var(--color-fd-muted-foreground);background:color-mix(in oklab,var(--color-fd-foreground) 4%,var(--color-fd-background));border-top:1px solid var(--color-fd-border)}
 .kb-collection>.kb-guide-group:first-child{border-top:0}

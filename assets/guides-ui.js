@@ -90,7 +90,7 @@
       card.classList.add("kb-task-card-help");
       if (card.parentElement.querySelector(".kb-support-btn")) return;
       var b = document.createElement("a");
-      b.className = "kb-support-btn inline-flex h-9 items-center justify-center rounded-md border border-fd-border bg-transparent px-4 text-sm font-medium text-fd-foreground transition-colors hover:bg-fd-accent";
+      b.className = "kb-support-btn";
       b.href = SUPPORT_URL;
       b.target = "_blank";
       b.rel = "noreferrer noopener";
