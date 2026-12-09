@@ -44,6 +44,7 @@
     orderSidebar(L);
   }
   function groupCollection(L) {
+    if (!/\/guides\/?$/.test(location.pathname)) return;
     var box = document.querySelector(".kb-collection");
     if (!box) return;
     var links = Array.prototype.slice.call(box.querySelectorAll("a"));
