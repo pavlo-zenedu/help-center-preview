@@ -20,7 +20,7 @@
   text-align: center;
 }
 .kb-home-v2 .kb-home-resources { display: none !important; }
-.kb-home-v2 .kb-home-intro { width: 100%; max-width: 720px; margin: 0 auto; }
+.kb-home-v2 .kb-home-intro { width: 100%; max-width: 800px; margin: 0 auto; }
 .kb-home-v2 .kb-home-find { max-width: 640px; margin: 0 auto; }
 .kb-home-v2 .kb-home-intro h1 { font-size: 40px; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 10px; }
 .kb-home-v2 .kb-home-intro > p { max-width: 520px; margin: 0 auto 26px; color: var(--kbv2-muted); font-size: 16px; }
