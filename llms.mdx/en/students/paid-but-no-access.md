@@ -1,6 +1,8 @@
 # What to do if you paid but have no access
 URL: /help-center-preview/en/students/paid-but-no-access
 
+How to get the course if it is missing after you pay.
+
 What to do depends on where you paid. The course format only affects where the lessons show up afterwards.
 
 ## Before you start

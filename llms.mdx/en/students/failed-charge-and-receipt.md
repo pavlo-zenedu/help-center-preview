@@ -1,6 +1,8 @@
 # What to do if a charge failed, how to change the card, and how to get a receipt
 URL: /help-center-preview/en/students/failed-charge-and-receipt
 
+How to change the card or get a receipt if a charge failed.
+
 You cannot change the card in advance. **Pay with another card** appears only when an automatic charge failed and retries are still running. Zenedu does not send receipts. You have no payment history in the bot or in the app.
 
 ## Before you start

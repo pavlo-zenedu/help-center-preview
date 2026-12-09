@@ -1,7 +1,7 @@
 # What to do if your access ended: how to renew or come back
 URL: /help-center-preview/en/students/access-ended
 
-Access does not always close in the same way. That decides whether the course stays open and whether you need to pay again.
+How to renew or come back when your course access has ended.
 
 ## Before you start
 

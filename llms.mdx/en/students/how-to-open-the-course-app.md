@@ -1,6 +1,8 @@
 # How to open the course app
 URL: /help-center-preview/en/students/how-to-open-the-course-app
 
+How to open the course in the Telegram app or in a browser.
+
 There is no username or password. Zenedu knows you only by your Telegram account. The phone and email from payment do not sign you in. Zenedu does not send sign-in codes by SMS or email.
 
 The author calls this format “In the portal”. For you it is the app inside Telegram and, if the author turned it on, the web platform in a browser.
