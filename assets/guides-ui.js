@@ -1,3 +1,17 @@
+/* Loads the new home page layout (home-ui.css + home-ui.js). It only acts on /ru/. */
+(function () {
+  if (document.getElementById("kb-home-ui-css")) return;
+  var v = "1";
+  var css = document.createElement("link");
+  css.id = "kb-home-ui-css";
+  css.rel = "stylesheet";
+  css.href = "/help-center-preview/assets/home-ui.css?v=" + v;
+  document.head.appendChild(css);
+  var js = document.createElement("script");
+  js.src = "/help-center-preview/assets/home-ui.js?v=" + v;
+  js.async = true;
+  document.head.appendChild(js);
+})();
 (function () {
   var SUPPORT_URL = "https://t.me/zenedusupportbot";
   function lang() {
