@@ -43,7 +43,7 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 20:["$","p",null,{"children":"For example, if a task has not been completed in 1 hour, you can send a message reminding you that the task is pending"}]
 21:["$","p",null,{"children":["$","$L17",null,{"alt":"","src":{"src":"/help-center-preview/_next/static/media/1ffbbe80ecf0423ed0b2c24c.40lbszie3bz8b.webp","width":1288,"height":1246,"blurWidth":8,"blurHeight":8,"blurDataURL":"data:image/webp;base64,UklGRtgAAABXRUJQVlA4TMwAAAAvB8ABAM1VICICHggwEgIAAIDt/uiEQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEgQBAA4W/7AACAB0IOwwAAAHD+9wUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAY2nggLTEIAAAA5/8uBggQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKD9yOues3+vCljvW+k4bdIyyTXCYNQWUMNwSJLjACAKwUIMKM6cz2QcY7R1C4sRf1u/Z7jVpSTPPP97fx8="}}]}]
 22:["$","p",null,{"children":"​"}]
-23:["$","aside",null,{"className":"kb-related-guides","aria-label":"Related guides","children":[["$","h2",null,{"children":"Related guides"}],["$","ul",null,{"children":[["$","li","/en/guides/collect-contacts",{"children":["$","$L31",null,{"href":"/en/guides/collect-contacts","children":"Collect contacts and offer a course"}]}]]}]]}]
+23:["$","aside",null,{"className":"kb-related-guides","aria-label":"Related guides","children":[["$","h2",null,{"children":"Related guides"}],["$","ul",null,{"children":[["$","li","/en/guides/collect-contacts",{"children":["$","$L31",null,{"href":"/en/guides/collect-contacts","children":"How to collect customer contacts"}]}]]}]]}]
 24:["$","$L32",null,{}]
 25:["$","link","0",{"rel":"stylesheet","href":"/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css","precedence":"next"}]
 26:["$","script","script-0",{"src":"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js","async":true}]

@@ -1,4 +1,4 @@
-# Launch and sell your first course
+# How to launch your first course
 URL: /help-center-preview/en/guides/first-course
 
 Prepare one lesson and test the path from the link to the lesson as a buyer.
@@ -7,7 +7,7 @@ Prepare one lesson and test the path from the link to the lesson as a buyer.
 
 For a lesson library, start with an **In the portal** product. If materials should arrive as messages, choose **In the bot**. [Compare formats and sign-in options](/en/guides/choose-course-format/).
 
-For a trial run, use an [access link without payment](/en/sales/offers/access-links/). Use a [one-time payment](/en/sales/offers/how-to-work-with-offers/) for a single purchase or a [subscription offer](/en/sales/offers/how-to-work-with-subscription-plans/) for automatically renewing access.
+For a trial run, use an [access link without payment](/en/sales/offers/access-links/). A new link without payment allows 1 grant by default. For another test, set the limit up to 99999 or remove it. Use a [one-time payment](/en/sales/offers/how-to-work-with-offers/) for a single purchase or a [subscription offer](/en/sales/offers/how-to-work-with-subscription-plans/) for automatically renewing access.
 
 ## Prepare your first lesson [#prepare-your-first-lesson]
 

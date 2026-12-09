@@ -1,7 +1,7 @@
-# Connect AI to Zenedu
+# How to connect AI
 URL: /help-center-preview/en/guides/connect-ai
 
-Connect ChatGPT, Claude, or another AI model through MCP to create courses and manage your project from a chat.
+Connect Claude (claude.ai), ChatGPT, Cursor, VS Code, or Windsurf through MCP to create courses and manage your project from a chat.
 
 ## Choose your first task [#choose-your-first-task]
 
@@ -10,7 +10,7 @@ Connect ChatGPT, Claude, or another AI model through MCP to create courses and m
 
 ## Connect MCP [#connect-mcp]
 
-Choose an AI service that supports remote MCP servers and OAuth. In Zenedu, go to **Settings → Account → MCP**, click **Copy prompt**, and send it to your AI agent. When the authorization page opens, check the account, select your project, then click **Allow access**. The agent can work in that project within your permissions.
+Choose an AI service that supports remote MCP servers and OAuth. In Zenedu, go to **Settings → Account → MCP**, click **Copy prompt**, and send it to your AI agent. When the authorization page opens, check the account, select your project, then click **Allow access**. The agent can work in that project within your permissions. OAuth connects only Claude (claude.ai), ChatGPT, Cursor, VS Code, and Windsurf. The agent can create a broadcast and also send it. Deletions, refunds, cancelling subscriptions, and payment systems are not available to the agent. Pro features through MCP return an error without Pro. MCP is unavailable if the project is blocked for non-payment.
 
 If your AI service requires manual setup, follow the [Zenedu MCP setup instructions](/en/integrations/zenedu-mcp/#h_3159533621).
 

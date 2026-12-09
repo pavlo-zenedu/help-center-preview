@@ -112,7 +112,7 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 65:["$","p",null,{"children":"Все сообщения, отправленные из Zenedu, придут людям в том же боте."}]
 66:["$","hr",null,{}]
 67:["$","p",null,{"children":["Если возникнут вопросы — смело задавайте их ",["$","$L17",null,{"href":"https://t.me/zeneducommunity","children":"в сообществе"}],", в чате на платформе или ",["$","$L17",null,{"href":"https://t.me/zenedusupportbot","children":"в Telegram"}],". Всегда рады помочь 🖖🏻"]}]
-68:["$","aside",null,{"className":"kb-related-guides","aria-label":"Связанные сценарии","children":[["$","h2",null,{"children":"Связанные сценарии"}],["$","ul",null,{"children":[["$","li","/ru/guides/first-course",{"children":["$","$L76",null,{"href":"/ru/guides/first-course","children":"Запустить и продать первый курс"}]}]]}]]}]
+68:["$","aside",null,{"className":"kb-related-guides","aria-label":"Связанные сценарии","children":[["$","h2",null,{"children":"Связанные сценарии"}],["$","ul",null,{"children":[["$","li","/ru/guides/first-course",{"children":["$","$L76",null,{"href":"/ru/guides/first-course","children":"Как запустить первый курс"}]}]]}]]}]
 69:["$","$L77",null,{}]
 6a:["$","link","0",{"rel":"stylesheet","href":"/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css","precedence":"next"}]
 6b:["$","script","script-0",{"src":"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js","async":true}]

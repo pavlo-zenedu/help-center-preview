@@ -119,7 +119,7 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 69:["$","details",null,{"children":[["$","summary",null,{"children":"Как отключить доступ?"}],["$","p",null,{"children":"Откройте «Настройки → Аккаунт → MCP» и отзовите нужное подключение. ИИ-сервис потеряет доступ к проекту. Чтобы остановить уже созданные автоматизации и запланированные рассылки, откройте их настройки в Zenedu."}]]}]
 6a:["$","hr",null,{}]
 6b:["$","p",null,{"children":[["$","$L7f",null,{"href":"https://api.zenedu.io/ru/mcp-server","children":"Документация MCP →"}]," · ",["$","$L7f",null,{"href":"https://api.zenedu.io/ru","children":"Документация API →"}]]}]
-6c:["$","aside",null,{"className":"kb-related-guides","aria-label":"Связанные сценарии","children":[["$","h2",null,{"children":"Связанные сценарии"}],["$","ul",null,{"children":[["$","li","/ru/guides/connect-ai",{"children":["$","$L82",null,{"href":"/ru/guides/connect-ai","children":"Подключить ИИ к Zenedu"}]}]]}]]}]
+6c:["$","aside",null,{"className":"kb-related-guides","aria-label":"Связанные сценарии","children":[["$","h2",null,{"children":"Связанные сценарии"}],["$","ul",null,{"children":[["$","li","/ru/guides/connect-ai",{"children":["$","$L82",null,{"href":"/ru/guides/connect-ai","children":"Как подключить ИИ"}]}]]}]]}]
 6d:["$","$L83",null,{}]
 6e:["$","link","0",{"rel":"stylesheet","href":"/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css","precedence":"next"}]
 6f:["$","script","script-0",{"src":"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js","async":true}]

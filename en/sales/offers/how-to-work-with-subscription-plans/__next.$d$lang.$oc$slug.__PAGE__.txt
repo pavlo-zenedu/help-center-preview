@@ -100,7 +100,7 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 57:["$","$L17",null,{"as":"h2","id":"h_c5d53fe180","children":"How to change the subscription price or next payment date"}]
 58:["$","p",null,{"children":"You can change the subscription amount or the next charge date for an individual customer:"}]
 59:["$","ol",null,{"children":["\n",["$","li",null,{"children":["Open ",["$","strong",null,{"children":"Subscriptions"}]," and find the subscription."]}],"\n",["$","li",null,{"children":["Click ",["$","strong",null,{"children":"⋮"}]," to its right and select the action to change the price or the next payment date."]}],"\n",["$","li",null,{"children":["Enter the new value and click ",["$","strong",null,{"children":"Save"}],"."]}],"\n"]}]
-5a:["$","aside",null,{"className":"kb-related-guides","aria-label":"Related guides","children":[["$","h2",null,{"children":"Related guides"}],["$","ul",null,{"children":[["$","li","/en/guides/paid-community",{"children":["$","$L6a",null,{"href":"/en/guides/paid-community","children":"Launch a paid club or Telegram channel"}]}]]}]]}]
+5a:["$","aside",null,{"className":"kb-related-guides","aria-label":"Related guides","children":[["$","h2",null,{"children":"Related guides"}],["$","ul",null,{"children":[["$","li","/en/guides/paid-community",{"children":["$","$L6a",null,{"href":"/en/guides/paid-community","children":"How to launch a paid club"}]}]]}]]}]
 5b:["$","$L6b",null,{}]
 5c:["$","link","0",{"rel":"stylesheet","href":"/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css","precedence":"next"}]
 5d:["$","script","script-0",{"src":"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js","async":true}]

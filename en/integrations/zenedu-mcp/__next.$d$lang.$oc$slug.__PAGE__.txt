@@ -133,7 +133,7 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 77:["$","details",null,{"children":[["$","summary",null,{"id":"mcp-faq-revoke","children":"How do I revoke access?"}],["$","p",null,{"children":["In Zenedu, open ",["$","strong",null,{"children":"Settings → Account → MCP"}]," and revoke the relevant connection. The AI service loses access to the project. Existing funnels, automations, and scheduled broadcasts remain in Zenedu; stop them separately in their respective settings."]}]]}]
 78:["$","hr",null,{}]
 79:["$","p",null,{"children":[["$","$L88",null,{"href":"https://api.zenedu.io/mcp-server","children":"MCP Documentation →"}]," · ",["$","$L88",null,{"href":"https://api.zenedu.io/","children":"API Documentation →"}]]}]
-7a:["$","aside",null,{"className":"kb-related-guides","aria-label":"Related guides","children":[["$","h2",null,{"children":"Related guides"}],["$","ul",null,{"children":[["$","li","/en/guides/connect-ai",{"children":["$","$L8b",null,{"href":"/en/guides/connect-ai","children":"Connect AI to Zenedu"}]}]]}]]}]
+7a:["$","aside",null,{"className":"kb-related-guides","aria-label":"Related guides","children":[["$","h2",null,{"children":"Related guides"}],["$","ul",null,{"children":[["$","li","/en/guides/connect-ai",{"children":["$","$L8b",null,{"href":"/en/guides/connect-ai","children":"How to connect AI"}]}]]}]]}]
 7b:["$","$L8c",null,{}]
 7c:["$","link","0",{"rel":"stylesheet","href":"/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css","precedence":"next"}]
 7d:["$","script","script-0",{"src":"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js","async":true}]

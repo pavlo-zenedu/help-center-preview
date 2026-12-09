@@ -45,7 +45,7 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 22:["$","p",null,{"children":"Для каждого из событий вы можете настроить время, за какое они не выполнились."}]
 23:["$","p",null,{"children":"Например, если задание не было сдано за 1 час, то вы можете отправить сообщение с напоминанием про ожидание задания"}]
 24:["$","p",null,{"children":["$","$L17",null,{"alt":"","src":{"src":"/help-center-preview/_next/static/media/293d67f3f8474b35f7f286d0.0mv3x-6gbsq_z.png","width":742,"height":702,"blurWidth":8,"blurHeight":8,"blurDataURL":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAc0lEQVR42m2OCQoEIQwE/f9r1XjH2GuyKMMwQqGkj+i89wghgIjAzJhzGvrWmSNKaK2h944xhglrLaOUAldrvQIPtltkGTlnOBVPQhERW6HzlBKcuv4puQZmNfBu2CtijDimZ9P9Q9k1baOD9zHDV/KgzT9Y0Ptqwg0wkAAAAABJRU5ErkJggg=="}}]}]
-25:["$","aside",null,{"className":"kb-related-guides","aria-label":"Связанные сценарии","children":[["$","h2",null,{"children":"Связанные сценарии"}],["$","ul",null,{"children":[["$","li","/ru/guides/collect-contacts",{"children":["$","$L33",null,{"href":"/ru/guides/collect-contacts","children":"Собрать контакты и предложить курс"}]}]]}]]}]
+25:["$","aside",null,{"className":"kb-related-guides","aria-label":"Связанные сценарии","children":[["$","h2",null,{"children":"Связанные сценарии"}],["$","ul",null,{"children":[["$","li","/ru/guides/collect-contacts",{"children":["$","$L33",null,{"href":"/ru/guides/collect-contacts","children":"Как собрать контакты клиентов"}]}]]}]]}]
 26:["$","$L34",null,{}]
 27:["$","link","0",{"rel":"stylesheet","href":"/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css","precedence":"next"}]
 28:["$","script","script-0",{"src":"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js","async":true}]

@@ -114,7 +114,7 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 67:["$","p",null,{"children":"Всі повідомлення, надіслані з Zenedu, прийдуть людям у тому ж боті."}]
 68:["$","hr",null,{}]
 69:["$","p",null,{"children":["Якщо виникнуть питання, сміливо ставте їх ",["$","$L17",null,{"href":"https://t.me/zeneducommunity","children":"у спільноті"}],", у чаті на платформі або ",["$","$L17",null,{"href":"https://t.me/zenedusupportbot","children":"в Telegram"}],". Завжди раді допомогти 🖖🏻"]}]
-6a:["$","aside",null,{"className":"kb-related-guides","aria-label":"Пов’язані сценарії","children":[["$","h2",null,{"children":"Пов’язані сценарії"}],["$","ul",null,{"children":[["$","li","/uk/guides/first-course",{"children":["$","$L78",null,{"href":"/uk/guides/first-course","children":"Запустити й продати перший курс"}]}]]}]]}]
+6a:["$","aside",null,{"className":"kb-related-guides","aria-label":"Пов’язані сценарії","children":[["$","h2",null,{"children":"Пов’язані сценарії"}],["$","ul",null,{"children":[["$","li","/uk/guides/first-course",{"children":["$","$L78",null,{"href":"/uk/guides/first-course","children":"Як запустити перший курс"}]}]]}]]}]
 6b:["$","$L79",null,{}]
 6c:["$","link","0",{"rel":"stylesheet","href":"/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css","precedence":"next"}]
 6d:["$","script","script-0",{"src":"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js","async":true}]

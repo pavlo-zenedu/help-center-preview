@@ -119,7 +119,7 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 69:["$","details",null,{"children":[["$","summary",null,{"children":"Як відкликати доступ агента?"}],["$","p",null,{"children":["У Zenedu відкрийте ",["$","strong",null,{"children":"Налаштування → Акаунт → MCP"}]," та відкличте потрібне підключення. Після цього клієнт втратить доступ; для подальшої роботи знадобиться повторне підключення. Уже створені правила, воронки та заплановані розсилки продовжать працювати в Zenedu. Щоб зупинити їх, вимкніть відповідні сценарії або скасуйте надсилання окремо."]}]]}]
 6a:["$","hr",null,{}]
 6b:["$","p",null,{"children":[["$","$L7f",null,{"href":"https://api.zenedu.io/uk/mcp-server","children":"Документація MCP →"}]," · ",["$","$L7f",null,{"href":"https://api.zenedu.io/uk","children":"Документація API →"}]]}]
-6c:["$","aside",null,{"className":"kb-related-guides","aria-label":"Пов’язані сценарії","children":[["$","h2",null,{"children":"Пов’язані сценарії"}],["$","ul",null,{"children":[["$","li","/uk/guides/connect-ai",{"children":["$","$L82",null,{"href":"/uk/guides/connect-ai","children":"Підключити ШІ до Zenedu"}]}]]}]]}]
+6c:["$","aside",null,{"className":"kb-related-guides","aria-label":"Пов’язані сценарії","children":[["$","h2",null,{"children":"Пов’язані сценарії"}],["$","ul",null,{"children":[["$","li","/uk/guides/connect-ai",{"children":["$","$L82",null,{"href":"/uk/guides/connect-ai","children":"Як підключити ШІ"}]}]]}]]}]
 6d:["$","$L83",null,{}]
 6e:["$","link","0",{"rel":"stylesheet","href":"/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css","precedence":"next"}]
 6f:["$","script","script-0",{"src":"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js","async":true}]

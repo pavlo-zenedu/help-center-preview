@@ -112,7 +112,7 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 65:["$","p",null,{"children":"All messages sent from Zenedu will arrive to people in the same bot."}]
 66:["$","hr",null,{}]
 67:["$","p",null,{"children":["If you have any questions, feel free to ask them in the ",["$","$L17",null,{"href":"https://t.me/zeneducommunity","children":"community"}],", in the chat on the platform or ",["$","$L17",null,{"href":"https://t.me/zenedusupportbot","children":"on Telegram"}],". Always happy to help 🖖🏻"]}]
-68:["$","aside",null,{"className":"kb-related-guides","aria-label":"Related guides","children":[["$","h2",null,{"children":"Related guides"}],["$","ul",null,{"children":[["$","li","/en/guides/first-course",{"children":["$","$L76",null,{"href":"/en/guides/first-course","children":"Launch and sell your first course"}]}]]}]]}]
+68:["$","aside",null,{"className":"kb-related-guides","aria-label":"Related guides","children":[["$","h2",null,{"children":"Related guides"}],["$","ul",null,{"children":[["$","li","/en/guides/first-course",{"children":["$","$L76",null,{"href":"/en/guides/first-course","children":"How to launch your first course"}]}]]}]]}]
 69:["$","$L77",null,{}]
 6a:["$","link","0",{"rel":"stylesheet","href":"/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css","precedence":"next"}]
 6b:["$","script","script-0",{"src":"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js","async":true}]
