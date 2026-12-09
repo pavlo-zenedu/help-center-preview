@@ -126,12 +126,7 @@
   .kb-home-v2 .kb-home-intro > p { font-size: 15px; margin-bottom: 20px; }
   .kb-home-v2 .kb-home-search { height: 52px !important; padding: 0 12px 0 14px !important; }
   .kbv2-kbd { display: none; }
-  .kbv2-popular {
-    flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none;
-    margin: 16px -20px 0; padding: 0 20px;
-  }
-  .kbv2-popular::-webkit-scrollbar { display: none; }
-  .kbv2-popular > * { flex: none; }
+  .kbv2-popular { display: none; }
   .kbv2-help-grid, .kbv2-community { grid-template-columns: minmax(0, 1fr); }
   .kbv2-actions { padding-left: 0; }
   .kbv2-actions .kbv2-btn { flex: 1; height: 40px; }
