@@ -25,7 +25,10 @@
       help: "Нужна помощь?",
       student: "Я ученик",
       studentText: "Вход, первый урок, доступ после оплаты и управление подпиской.",
-      studentLinks: ["Не могу войти", "Нет доступа после оплаты", "Отменить подписку"],
+      studentLinks: [
+        ["Нет доступа после оплаты", "students/paid-but-no-access/"],
+        ["Отменить подписку", "students/how-to-cancel-subscription/"]
+      ],
       problem: "Решить проблему",
       problemText: "Проверьте доступ, оплату и доставку сообщений по шагам. Не помогло — напишите нам.",
       support: "Написать в поддержку",
@@ -48,7 +51,10 @@
       help: "Потрібна допомога?",
       student: "Я учень",
       studentText: "Вхід, перший урок, доступ після оплати й керування підпискою.",
-      studentLinks: ["Не можу увійти", "Немає доступу після оплати", "Скасувати підписку"],
+      studentLinks: [
+        ["Немає доступу після оплати", "students/paid-but-no-access/"],
+        ["Скасувати підписку", "students/how-to-cancel-subscription/"]
+      ],
       problem: "Розв’язати проблему",
       problemText: "Перевірте доступ, оплату й доставку повідомлень покроково. Не допомогло — напишіть нам.",
       support: "Написати в підтримку",
@@ -71,7 +77,10 @@
       help: "Need help?",
       student: "I'm a student",
       studentText: "Sign in, open a lesson, get access after payment, or manage a subscription.",
-      studentLinks: ["Can't sign in", "No access after payment", "Cancel a subscription"],
+      studentLinks: [
+        ["No access after payment", "students/paid-but-no-access/"],
+        ["Cancel a subscription", "students/how-to-cancel-subscription/"]
+      ],
       problem: "Troubleshooting",
       problemText: "Check access, payments, and message delivery step by step. Still stuck? Write to us.",
       support: "Contact support",
@@ -123,8 +132,8 @@
 
   function helpHTML(L, base) {
     var a = icon(I.arrow, 16);
-    var quick = L.studentLinks.map(function (t) {
-      return '<a class="kbv2-chip" href="' + base + 'students/">' + t + "</a>";
+    var quick = L.studentLinks.map(function (item) {
+      return '<a class="kbv2-chip" href="' + base + item[1] + '">' + item[0] + "</a>";
     }).join("");
     return (
       '<section class="kbv2-help" aria-labelledby="kbv2-help-title">' +
