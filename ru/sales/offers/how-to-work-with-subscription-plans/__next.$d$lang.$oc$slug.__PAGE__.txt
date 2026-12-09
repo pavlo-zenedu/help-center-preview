@@ -98,7 +98,7 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 56:["$","$L16",null,{"as":"h2","id":"h_604527d1d2","children":"Как изменить стоимость подписки или дату следующего платежа"}]
 57:["$","p",null,{"children":"Для отдельного клиента можно изменить сумму подписки или дату следующего списания:"}]
 58:["$","ol",null,{"children":["\n",["$","li",null,{"children":["Откройте раздел ",["$","strong",null,{"children":"«Подписки»"}]," и найдите нужную подписку."]}],"\n",["$","li",null,{"children":["Нажмите ",["$","strong",null,{"children":"⋮"}]," справа и выберите действие для изменения стоимости или даты следующего платежа."]}],"\n",["$","li",null,{"children":["Укажите новое значение и нажмите ",["$","strong",null,{"children":"«Сохранить»"}],"."]}],"\n"]}]
-59:["$","aside",null,{"className":"kb-related-guides","aria-label":"Связанные сценарии","children":[["$","h2",null,{"children":"Связанные сценарии"}],["$","ul",null,{"children":[["$","li","/ru/guides/paid-community",{"children":["$","$L68",null,{"href":"/ru/guides/paid-community","children":"Запустить платный клуб или Telegram-канал"}]}]]}]]}]
+59:["$","aside",null,{"className":"kb-related-guides","aria-label":"Связанные сценарии","children":[["$","h2",null,{"children":"Связанные сценарии"}],["$","ul",null,{"children":[["$","li","/ru/guides/paid-community",{"children":["$","$L68",null,{"href":"/ru/guides/paid-community","children":"Как запустить платный клуб"}]}]]}]]}]
 5a:["$","$L69",null,{}]
 5b:["$","link","0",{"rel":"stylesheet","href":"/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css","precedence":"next"}]
 5c:["$","script","script-0",{"src":"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js","async":true}]

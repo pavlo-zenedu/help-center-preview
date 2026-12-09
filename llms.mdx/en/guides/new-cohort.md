@@ -1,4 +1,4 @@
-# Start a new course cohort
+# How to start a new cohort
 URL: /help-center-preview/en/guides/new-cohort
 
 Set the schedule for new students and check the previous group’s access and progress.
@@ -10,7 +10,7 @@ Set the schedule for new students and check the previous group’s access and pr
 | The whole cohort starts on the same day | Open portal lessons on a specific date, or schedule bot steps for an exact date. |
 | Each student starts when they join | Open portal lessons immediately or after a delay. In the bot, send the first step immediately and set delays for later steps. |
 
-Write down how long previous students should keep access and whether they should resume from where they left off. If the shared dates for lessons or steps change, set up a separate product for the new cohort. Changing the send time in a shared product may affect people already waiting for a step. If the schedule is relative to enrollment and the course rules stay the same, you can keep the same product and use a separate offer or link for the new intake.
+Write down how long previous students should keep access and whether they should resume from where they left off. If the shared dates for lessons or steps change, set up a separate product for the new cohort. Changing the send time in a shared product reschedules everyone already waiting for that step. Before you save, a warning lists the subscribers who are waiting. If the schedule is relative to enrollment and the course rules stay the same, you can keep the same product and use a separate offer or link for the new intake.
 
 ## Set up the product and enrollment for the new cohort [#set-up-the-product-and-enrollment-for-the-new-cohort]
 

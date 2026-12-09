@@ -1,4 +1,4 @@
-# Move a project to Zenedu
+# How to move a project to Zenedu
 URL: /help-center-preview/en/guides/move-to-zenedu
 
 Plan content, audience, access, and payments separately, then test with a small group.

@@ -1,4 +1,4 @@
-# Launch a paid club or Telegram channel
+# How to launch a paid club
 URL: /help-center-preview/en/guides/paid-community
 
 Set up club payments and test how members join and when access ends.

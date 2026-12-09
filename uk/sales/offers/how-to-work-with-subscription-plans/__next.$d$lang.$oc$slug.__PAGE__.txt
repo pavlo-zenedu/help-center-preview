@@ -98,7 +98,7 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 56:["$","$L16",null,{"as":"h2","id":"h_a9cb258625","children":"Як змінити вартість підписки або дату наступного платежу"}]
 57:["$","p",null,{"children":"Для окремого клієнта можна змінити суму підписки або дату наступного списання:"}]
 58:["$","ol",null,{"children":["\n",["$","li",null,{"children":["Відкрийте розділ ",["$","strong",null,{"children":"«Підписки»"}]," й знайдіть потрібну підписку."]}],"\n",["$","li",null,{"children":["Натисніть ",["$","strong",null,{"children":"⋮"}]," праворуч і виберіть дію для зміни вартості або дати наступного платежу."]}],"\n",["$","li",null,{"children":["Укажіть нове значення й натисніть ",["$","strong",null,{"children":"«Зберегти»"}],"."]}],"\n"]}]
-59:["$","aside",null,{"className":"kb-related-guides","aria-label":"Пов’язані сценарії","children":[["$","h2",null,{"children":"Пов’язані сценарії"}],["$","ul",null,{"children":[["$","li","/uk/guides/paid-community",{"children":["$","$L68",null,{"href":"/uk/guides/paid-community","children":"Запустити платний клуб або Telegram-канал"}]}]]}]]}]
+59:["$","aside",null,{"className":"kb-related-guides","aria-label":"Пов’язані сценарії","children":[["$","h2",null,{"children":"Пов’язані сценарії"}],["$","ul",null,{"children":[["$","li","/uk/guides/paid-community",{"children":["$","$L68",null,{"href":"/uk/guides/paid-community","children":"Як запустити платний клуб"}]}]]}]]}]
 5a:["$","$L69",null,{}]
 5b:["$","link","0",{"rel":"stylesheet","href":"/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css","precedence":"next"}]
 5c:["$","script","script-0",{"src":"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js","async":true}]

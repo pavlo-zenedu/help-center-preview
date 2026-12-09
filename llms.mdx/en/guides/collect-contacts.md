@@ -1,17 +1,17 @@
-# Collect contacts and offer a course
+# How to collect customer contacts
 URL: /help-center-preview/en/guides/collect-contacts
 
 Send a PDF after signup and stop the sequence for people who buy the course.
 
 ## Choose where people share their contact details [#choose-where-people-share-their-contact-details]
 
-Use an additional funnel link to ask for an email before adding a subscriber. A landing page helps when you want to explain what the person will receive. For your first run, start with one link, one PDF, and one offer.
+Use an additional funnel link to ask for an email and/or a phone number before adding a subscriber. Create the link under Additional links, in the Contact request block. The subscriber joins the funnel only after they share a contact. A landing page helps when you want to explain what the person will receive. For your first run, start with one link, one PDF, and one offer.
 
 A funnel delivers steps in sequence. An automation responds to an event, such as a paid order. Use a [broadcast](/en/broadcasts/how-to-create-a-broadcast/) for a one-off announcement to people already in the bot.
 
 ## Send a PDF after signup [#send-a-pdf-after-signup]
 
-[Create a funnel](/en/funnels/how-to-work-with-funnels/) and add an active first step that sends immediately. [Attach the PDF](/en/digital-products/steps/how-to-add-attachments-to-a-step/) and say what the file contains. Activate the funnel and create an [additional link that asks for an email address](/en/funnels/how-to-collect-contacts-of-subscribers/).
+[Create a funnel](/en/funnels/how-to-work-with-funnels/) and add an active first step that sends immediately. [Attach the PDF](/en/digital-products/steps/how-to-add-attachments-to-a-step/) and say what the file contains. Activate the funnel and create an [additional link](/en/funnels/how-to-collect-contacts-of-subscribers/).
 
 ## Schedule the offer and stop the sequence after a purchase [#schedule-the-offer-and-stop-the-sequence-after-a-purchase]
 

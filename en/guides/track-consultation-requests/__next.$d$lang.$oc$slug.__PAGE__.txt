@@ -1,0 +1,47 @@
+3:"$Sreact.fragment"
+4:"/help-center-preview/_next/static/chunks/0ur1gf9pj4r1b.js"
+5:I[339756,["$4"],"default"]
+6:I[837457,["$4"],"default"]
+b:"/help-center-preview/_next/static/chunks/171nwnj7htutt.js"
+c:"/help-center-preview/_next/static/chunks/2ax_oexwdh1i6.js"
+d:"/help-center-preview/_next/static/chunks/0e-jdjqmr2sk4.js"
+e:"/help-center-preview/_next/static/chunks/1mlydgyhagqrn.js"
+f:"/help-center-preview/_next/static/chunks/3meb8zgnq8y74.js"
+10:"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js"
+11:I[784436,["$4","$b","$c","$d","$e","$f","$10"],"DocsPage"]
+12:I[936010,["$4","$b","$c","$d","$e","$f","$10"],"PageFooter"]
+13:I[189047,["$4","$b","$c","$d","$e","$f","$10"],"ArticlePath"]
+14:I[784436,["$4","$b","$c","$d","$e","$f","$10"],"DocsTitle"]
+15:I[784436,["$4","$b","$c","$d","$e","$f","$10"],"DocsDescription"]
+16:I[784436,["$4","$b","$c","$d","$e","$f","$10"],"DocsBody"]
+17:I[495492,["$4","$b","$c","$d","$e","$f","$10"],"Heading"]
+18:I[647873,["$4","$b","$c","$d","$e","$f","$10"],"default"]
+20:"ViewportBoundary"
+21:I[897367,["$4"],"$20"]
+22:"MetadataBoundary"
+23:I[897367,["$4"],"$22"]
+24:"$Sreact.suspense"
+25:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L11",null,{"toc":[{"depth":2,"url":"#set-tags-on-the-buttons","title":"Set tags on the buttons"},{"depth":2,"url":"#find-the-requests-and-check-the-sources","title":"Find the requests and check the sources"}],"tableOfContentPopover":{"trigger":{"aria-label":"On this page","className":"kb-toc-trigger"}},"breadcrumb":{"enabled":false},"tableOfContent":{"style":"normal","single":true},"slots":{"footer":"$12"},"children":[["$","$L13",null,{"lang":"en","crumbs":[{"href":"/en","title":"Home"},{"href":"/en/guides","title":"How to set up"},{"title":"How to track consultation requests"}],"markdownUrl":"/help-center-preview/llms.mdx/en/guides/track-consultation-requests.md","pageUrl":"https://pavlo-zenedu.github.io/help-center-preview/en/guides/track-consultation-requests","label":"Breadcrumbs"}],["$","$L14",null,{"className":"kb-display","children":"How to track consultation requests"}],["$","$L15",null,{"className":"mb-2","children":"Add one shared request tag and a separate tag for each button."}],["$","$L16",null,{"children":[["$","p",null,{"children":"Imagine the “Book a consultation” button can be pressed after a live session and after a lesson. A shared tag, “Consultation request”, puts everyone on one list. Tags such as “Consultation — after the session” and “Consultation — after the lesson” show which button they used."}],"\n",["$","$L17",null,{"as":"h2","id":"set-tags-on-the-buttons","children":"Set tags on the buttons"}],"\n",["$","ol",null,{"children":["\n",["$","li",null,{"children":"Decide when a request counts as received. In this example, that is the moment they press the button. If the button opens a questionnaire, add the shared tag when the request is confirmed."}],"\n",["$","li",null,{"children":["Open the first button of type ",["$","strong",null,{"children":"Action"}],". Under ",["$","strong",null,{"children":"Actions"}],", choose ",["$","strong",null,{"children":"Add tags"}]," and set the shared tag “Consultation request” plus a source tag, for example “Consultation — after the session”."]}],"\n",["$","li",null,{"children":"Save the button and the step. Repeat for the other buttons. Keep the shared tag the same, and give each message its own source tag."}],"\n"]}],"\n",["$","p",null,{"children":["For a button that opens a website, choose type ",["$","strong",null,{"children":"Link"}],", mode ",["$","strong",null,{"children":"Track clicks"}],", and add tags in ",["$","strong",null,{"children":"Tags on click"}],". That tag marks the click. If the site has a form, the click alone does not confirm that the form was submitted. For Telegram links, the interface recommends ",["$","strong",null,{"children":"Open directly"}],", and tags are not applied in that mode. ",["$","$L18",null,{"href":"/en/digital-products/steps/adding-tags-through-buttons/","children":"More about tags on buttons"}]]}],"\n",["$","$L17",null,{"as":"h2","id":"find-the-requests-and-check-the-sources","children":"Find the requests and check the sources"}],"\n",["$","p",null,{"children":["Open ",["$","strong",null,{"children":"Audience → Subscribers"}]," and filter by the tag “Consultation request”. The source tag is on the subscriber’s profile. To list requests from one button, add that button’s tag to the filter."]}],"\n",["$","p",null,{"children":"Press the buttons in different messages from two test accounts. Both should get the shared tag, and each should get its own source tag. Tags reflect clicks made after you set them up. If someone presses several buttons, their profile can have several source tags."}]]}],false,"$L1b"]}],["$L1c","$L1d"],"$L1e"]}],"p":"$@1f","v":null,"s":"$9"}}]]
+2:[["children",{"s":{"n":"slug","t":"oc","k":"guides/collect-contacts","s":[]},"h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":["fonts","llms-full.txt","llms.mdx","llms.txt","og","search-index.json"]},"h":393216,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"How to track consultation requests"}],["$","meta","1",{"name":"description","content":"Add one shared request tag and a separate tag for each button."}],["$","link","2",{"rel":"manifest","href":"/help-center-preview/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","link","4",{"rel":"alternate","type":"text/markdown","href":"https://pavlo-zenedu.github.io/help-center-preview/llms.mdx/en/guides/track-consultation-requests.md"}],["$","meta","5",{"property":"og:title","content":"How to track consultation requests"}],["$","meta","6",{"property":"og:description","content":"Add one shared request tag and a separate tag for each button."}],["$","meta","7",{"property":"og:locale","content":"en_US"}],["$","meta","8",{"property":"og:image","content":"https://pavlo-zenedu.github.io/help-center-preview"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"How to track consultation requests"}],["$","meta","12",{"property":"og:type","content":"article"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"How to track consultation requests"}],["$","meta","15",{"name":"twitter:description","content":"Add one shared request tag and a separate tag for each button."}],["$","meta","16",{"name":"twitter:image","content":"https://pavlo-zenedu.github.io/help-center-preview"}],["$","meta","17",{"name":"twitter:image:alt","content":"How to track consultation requests"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/help-center-preview/favicon.svg","type":"image/svg+xml"}],["$","link","21",{"rel":"icon","href":"/help-center-preview/favicon.ico","sizes":"48x48"}],["$","link","22",{"rel":"apple-touch-icon","href":"/help-center-preview/favicon-180.png","sizes":"180x180","type":"image/png"}],["$","$L25","23",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@26","v":null,"s":"$9"}},"u":"$@27","b":"rlUcWMPjNoslEUrwGlOkY"}
+28:I[775459,["$4","$b","$c","$d","$e","$f","$10"],"TocRail"]
+29:I[897367,["$4"],"OutletBoundary"]
+:HL["/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css","style"]
+19:["$","ol",null,{"children":["\n",["$","li",null,{"children":"Open the link with a separate account. Confirm the email appears in the subscriber profile and the PDF opens in Telegram."}],"\n",["$","li",null,{"children":"Wait for the offer and open its link. Use a short delay in your test funnel."}],"\n",["$","li",null,{"children":"In a second test, buy the course before the offer step is sent, such as through the same checkout link outside the funnel. Check that the buyer leaves the funnel and the step stays unsent after the delay."}],"\n"]}]
+1a:["$","p",null,{"children":["If a step is missing, ",["$","$L18",null,{"href":"/en/digital-products/steps/step-not-arriving/","children":"troubleshoot delivery"}],"."]}]
+1b:["$","$L28",null,{}]
+1c:["$","link","0",{"rel":"stylesheet","href":"/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css","precedence":"next"}]
+1d:["$","script","script-0",{"src":"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js","async":true}]
+1e:["$","$L29",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
+27:true
+9:300
+2a:null
+9:C
+7:"$undefined"
+26:"$undefined"
+1f:"$undefined"

@@ -1,28 +1,36 @@
 # База знаний Zenedu
 
 - Сценарии
-  - [Сценарии](/help-center-preview/llms.mdx/ru/guides.md): Выберите задачу и пройдите путь от первого решения до проверки результата.
-  - [Запустить и продать первый курс](/help-center-preview/llms.mdx/ru/guides/first-course.md): Подготовьте один урок и пройдите путь от ссылки до обучения с аккаунта покупателя.
-  - [Запустить платный клуб или Telegram-канал](/help-center-preview/llms.mdx/ru/guides/paid-community.md): Настройте оплату клуба и проверьте вступление и окончание доступа.
-  - [Собрать контакты и предложить курс](/help-center-preview/llms.mdx/ru/guides/collect-contacts.md): Выдайте PDF после регистрации и остановите серию для тех, кто купил курс.
-  - [Запустить новый поток курса](/help-center-preview/llms.mdx/ru/guides/new-cohort.md): Задайте расписание для новичков и проверьте доступ и прогресс предыдущей группы.
-  - [Перенести проект на Zenedu](/help-center-preview/llms.mdx/ru/guides/move-to-zenedu.md): Разделите контент, аудиторию, доступ и платежи, затем проверьте переезд на небольшой группе.
-  - [Подключить ИИ к Zenedu](/help-center-preview/llms.mdx/ru/guides/connect-ai.md): Подключите ChatGPT, Claude или другую ИИ-модель через MCP, чтобы создавать курсы и управлять проектом из чата.
-  - [Выбрать формат курса](/help-center-preview/llms.mdx/ru/guides/choose-course-format.md): Сравните библиотеку уроков в кабинете и сообщения в Telegram.
-  - [Как отправить предложение через 24 часа после заполнения анкеты](/help-center-preview/llms.mdx/ru/guides/offer-after-questionnaire.md): Запустите отдельную воронку после ответа на последний вопрос и отправьте кнопку оплаты через сутки.
-  - [Как запустить догрев после сообщения или завершения воронки](/help-center-preview/llms.mdx/ru/guides/follow-up-funnel.md): Выберите, когда начать следующую серию сообщений, и свяжите её с основной воронкой.
-  - [Как напомнить об опросе тем, кто ещё не начал или не ответил](/help-center-preview/llms.mdx/ru/guides/survey-reminders.md): Повторите приглашение после эфира или настройте автонапоминание по конкретному вопросу.
-  - [Как собирать заявки на разбор и видеть, откуда они пришли](/help-center-preview/llms.mdx/ru/guides/track-consultation-requests.md): Добавьте общий тег заявки и отдельные теги для кнопок из разных сообщений.
-  - [Как проводить ежемесячные наборы в клуб через один «Предстарт»](/help-center-preview/llms.mdx/ru/guides/monthly-club-prelaunch.md): Выдайте бонус сразу после оплаты, а доступ к клубу откройте нужному набору в день старта.
-  - [Как отправлять Zoom-приглашения тем, кто продлил подписку на клуб](/help-center-preview/llms.mdx/ru/guides/zoom-invitations-after-renewal.md): Добавляйте участника в воронку после продления и прекращайте приглашения по окончании клубного доступа.
-  - [Как продавать доступ в один клуб на разные сроки по одной ссылке](/help-center-preview/llms.mdx/ru/guides/club-access-periods.md): Покажите в одном сообщении несколько тарифов с доступом к одному каналу или группе.
-  - [Как предложить платное продление курса по специальной цене](/help-center-preview/llms.mdx/ru/guides/paid-course-extension.md): Настройте напоминание об окончании доступа с кнопкой на отдельный тариф продления.
+  - [Как настроить](/help-center-preview/llms.mdx/ru/guides.md): Выберите задачу и пройдите путь от первого решения до проверки результата.
+  - [Как запустить первый курс](/help-center-preview/llms.mdx/ru/guides/first-course.md): Подготовьте один урок и пройдите путь от ссылки до обучения с аккаунта покупателя.
+  - [Как запустить платный клуб](/help-center-preview/llms.mdx/ru/guides/paid-community.md): Настройте оплату клуба и проверьте вступление и окончание доступа.
+  - [Как собрать контакты клиентов](/help-center-preview/llms.mdx/ru/guides/collect-contacts.md): Выдайте PDF после регистрации и остановите серию для тех, кто купил курс.
+  - [Как запустить новый поток](/help-center-preview/llms.mdx/ru/guides/new-cohort.md): Задайте расписание для новичков и проверьте доступ и прогресс предыдущей группы.
+  - [Как перенести проект на Zenedu](/help-center-preview/llms.mdx/ru/guides/move-to-zenedu.md): Разделите контент, аудиторию, доступ и платежи, затем проверьте переезд на небольшой группе.
+  - [Как подключить ИИ](/help-center-preview/llms.mdx/ru/guides/connect-ai.md): Подключите Claude (claude.ai), ChatGPT, Cursor, VS Code или Windsurf через MCP, чтобы создавать курсы и управлять проектом из чата.
+  - [Как выбрать формат курса](/help-center-preview/llms.mdx/ru/guides/choose-course-format.md): Сравните библиотеку уроков в кабинете и сообщения в Telegram.
+  - [Как отправить предложение после анкеты](/help-center-preview/llms.mdx/ru/guides/offer-after-questionnaire.md): Запустите отдельную воронку после ответа на последний вопрос и отправьте кнопку оплаты через сутки.
+  - [Как напомнить тем, кто не купил](/help-center-preview/llms.mdx/ru/guides/follow-up-funnel.md): Выберите, когда начать следующую серию сообщений, и свяжите её с основной воронкой.
+  - [Как напомнить об опросе](/help-center-preview/llms.mdx/ru/guides/survey-reminders.md): Повторите приглашение после эфира или настройте автонапоминание по конкретному вопросу.
+  - [Как собирать заявки на разбор](/help-center-preview/llms.mdx/ru/guides/track-consultation-requests.md): Добавьте общий тег заявки и отдельные теги для кнопок из разных сообщений.
+  - [Как открыть набор в клуб](/help-center-preview/llms.mdx/ru/guides/monthly-club-prelaunch.md): Выдайте бонус сразу после оплаты, а доступ к клубу откройте нужному набору в день старта.
+  - [Как отправлять приглашения на Zoom](/help-center-preview/llms.mdx/ru/guides/zoom-invitations-after-renewal.md): Добавляйте участника в воронку после продления и прекращайте приглашения по окончании клубного доступа.
+  - [Как продавать доступ на разные сроки](/help-center-preview/llms.mdx/ru/guides/club-access-periods.md): Покажите в одном сообщении несколько тарифов с доступом к одному каналу или группе.
+  - [Как продлить доступ к курсу](/help-center-preview/llms.mdx/ru/guides/paid-course-extension.md): Настройте напоминание об окончании доступа с кнопкой на отдельный тариф продления.
 - Для учеников
-  - [Для учеников](/help-center-preview/llms.mdx/ru/students.md): Вход, первый урок, доступ после оплаты и управление подпиской.
+  - [Я ученик](/help-center-preview/llms.mdx/ru/students.md): Вход, первый урок, доступ после оплаты и управление подпиской.
   - [Войти в курс](/help-center-preview/llms.mdx/ru/students/sign-in.md): Откройте ссылку школы с аккаунта Telegram, на который выдан доступ.
   - [Открыть первый урок](/help-center-preview/llms.mdx/ru/students/open-first-lesson.md): Если ученик не видит урок, проверьте доступ, способ входа и дату старта.
   - [Получить доступ после оплаты](/help-center-preview/llms.mdx/ru/students/access-after-payment.md): Найдите приглашение, проверьте Telegram-аккаунт и сообщите автору, если курс не открылся.
   - [Отменить подписку на курс или клуб](/help-center-preview/llms.mdx/ru/students/cancel-subscription.md): Остановите будущие списания через Telegram-бота и проверьте дату окончания доступа.
+  - [Как отменить подписку](/help-center-preview/llms.mdx/ru/students/how-to-cancel-subscription.md): Новых списаний не будет. Если подписка уже оплачена, доступ останется до конца оплаченного периода.
+  - [Что делать, если оплатили, а доступа нет](/help-center-preview/llms.mdx/ru/students/paid-but-no-access.md): Что делать, зависит от того, где прошла оплата. Формат курса влияет только на то, где потом появятся уроки.
+  - [Что делать, если не пришёл урок или бот не отвечает](/help-center-preview/llms.mdx/ru/students/lesson-or-bot-not-responding.md): У вас нет отдельного логина: Zenedu узнаёт вас по Telegram-аккаунту. Если урок не открылся или бот молчит, сначала проверьте доступ и то, ждёт ли бот вашего действия.
+  - [Что делать, если закончился доступ: как продлить или вернуться](/help-center-preview/llms.mdx/ru/students/access-ended.md): Доступ закрывается не всегда одинаково. От этого зависит, останется ли курс открытым и нужно ли платить заново.
+  - [Что делать, если сменили или потеряли Telegram-аккаунт](/help-center-preview/llms.mdx/ru/students/lost-telegram-account.md): Перенести доступ и подписку на другой Telegram-аккаунт одной кнопкой нельзя. Zenedu узнаёт вас по Telegram-аккаунту, поэтому новый аккаунт для него — новый ученик. Автор может только выдать доступ заново. Прогресс, история платежей и автоподписка остаются на старом аккаунте.
+  - [Как вернуть деньги за курс](/help-center-preview/llms.mdx/ru/students/how-to-get-a-refund.md): Вернуть деньги себе самому нельзя ни в приложении, ни в боте. Кнопки возврата нет. Вы пишете автору, он решает и делает возврат у себя. Отмена подписки деньги не возвращает: она только останавливает следующие списания.
+  - [Что делать, если не прошло списание, как сменить карту и получить чек](/help-center-preview/llms.mdx/ru/students/failed-charge-and-receipt.md): Заранее поменять карту нельзя. Кнопка **«Оплатить другой картой»** появляется, только когда автосписание не прошло и ещё идут повторные попытки. Чеки Zenedu не присылает. Истории платежей у вас нет ни в боте, ни в приложении.
+  - [Как войти в приложение курса](/help-center-preview/llms.mdx/ru/students/how-to-open-the-course-app.md): Логина и пароля нет. Zenedu узнаёт вас только по Telegram-аккаунту. Телефон и e-mail из оплаты на вход не влияют. Кодов по SMS или на почту для входа Zenedu не шлёт.
 - [Все функции](/help-center-preview/llms.mdx/ru/functions.md): Полный каталог инструкций и настроек Zenedu.
 - [Решить проблему](/help-center-preview/llms.mdx/ru/help.md): Проверьте доступ, оплату и доставку сообщений или свяжитесь с поддержкой.
 - О Zenedu
@@ -174,21 +182,37 @@
 
 # База знань Zenedu
 
-- Сценарії
-  - [Сценарії](/help-center-preview/llms.mdx/uk/guides.md): Виберіть задачу й пройдіть шлях від першого рішення до перевірки результату.
-  - [Запустити й продати перший курс](/help-center-preview/llms.mdx/uk/guides/first-course.md): Підготуйте один урок і пройдіть шлях від посилання до навчання з акаунта покупця.
-  - [Запустити платний клуб або Telegram-канал](/help-center-preview/llms.mdx/uk/guides/paid-community.md): Налаштуйте оплату клубу й перевірте вступ і завершення доступу.
-  - [Зібрати контакти й запропонувати курс](/help-center-preview/llms.mdx/uk/guides/collect-contacts.md): Видайте PDF після реєстрації та зупиніть серію для тих, хто купив курс.
-  - [Запустити новий потік курсу](/help-center-preview/llms.mdx/uk/guides/new-cohort.md): Задайте розклад для новачків і перевірте доступ та прогрес попередньої групи.
-  - [Перенести проєкт на Zenedu](/help-center-preview/llms.mdx/uk/guides/move-to-zenedu.md): Розділіть контент, аудиторію, доступ і платежі, а потім перевірте переїзд із малою групою.
-  - [Підключити ШІ до Zenedu](/help-center-preview/llms.mdx/uk/guides/connect-ai.md): Підключіть ChatGPT, Claude або іншу ШІ-модель через MCP, щоб створювати курси й керувати проєктом із чату.
-  - [Вибрати формат курсу](/help-center-preview/llms.mdx/uk/guides/choose-course-format.md): Порівняйте бібліотеку уроків у кабінеті та повідомлення в Telegram.
+- Як налаштувати
+  - [Як налаштувати](/help-center-preview/llms.mdx/uk/guides.md): Виберіть задачу й пройдіть шлях від першого рішення до перевірки результату.
+  - [Як запустити перший курс](/help-center-preview/llms.mdx/uk/guides/first-course.md): Підготуйте один урок і пройдіть шлях від посилання до навчання з акаунта покупця.
+  - [Як запустити платний клуб](/help-center-preview/llms.mdx/uk/guides/paid-community.md): Налаштуйте оплату клубу й перевірте вступ і завершення доступу.
+  - [Як зібрати контакти клієнтів](/help-center-preview/llms.mdx/uk/guides/collect-contacts.md): Видайте PDF після реєстрації та зупиніть серію для тих, хто купив курс.
+  - [Як запустити новий потік](/help-center-preview/llms.mdx/uk/guides/new-cohort.md): Задайте розклад для новачків і перевірте доступ та прогрес попередньої групи.
+  - [Як перенести проєкт на Zenedu](/help-center-preview/llms.mdx/uk/guides/move-to-zenedu.md): Розділіть контент, аудиторію, доступ і платежі, а потім перевірте переїзд із малою групою.
+  - [Як підключити ШІ](/help-center-preview/llms.mdx/uk/guides/connect-ai.md): Підключіть Claude (claude.ai), ChatGPT, Cursor, VS Code або Windsurf через MCP, щоб створювати курси й керувати проєктом із чату.
+  - [Як вибрати формат курсу](/help-center-preview/llms.mdx/uk/guides/choose-course-format.md): Порівняйте бібліотеку уроків у кабінеті та повідомлення в Telegram.
+  - [Як надіслати пропозицію після анкети](/help-center-preview/llms.mdx/uk/guides/offer-after-questionnaire.md): Запустіть окрему воронку після відповіді на останнє питання й надішліть кнопку оплати за добу.
+  - [Як нагадати тим, хто не купив](/help-center-preview/llms.mdx/uk/guides/follow-up-funnel.md): Виберіть, коли почати наступну серію повідомлень, і зв’яжіть її з основною воронкою.
+  - [Як нагадати про опитування](/help-center-preview/llms.mdx/uk/guides/survey-reminders.md): Повторіть запрошення після ефіру або налаштуйте автонагадування за конкретним питанням.
+  - [Як збирати заявки на розбір](/help-center-preview/llms.mdx/uk/guides/track-consultation-requests.md): Додайте спільний тег заявки й окремі теги для кнопок із різних повідомлень.
+  - [Як відкрити набір у клуб](/help-center-preview/llms.mdx/uk/guides/monthly-club-prelaunch.md): Видайте бонус одразу після оплати, а доступ до клубу відкрийте потрібному набору в день старту.
+  - [Як надсилати запрошення на Zoom](/help-center-preview/llms.mdx/uk/guides/zoom-invitations-after-renewal.md): Додавайте учасника у воронку після продовження й зупиняйте запрошення, коли доступ закрився.
+  - [Як продавати доступ на різні строки](/help-center-preview/llms.mdx/uk/guides/club-access-periods.md): Покажіть в одному повідомленні кілька тарифів із доступом до одного каналу або групи.
+  - [Як продовжити доступ до курсу](/help-center-preview/llms.mdx/uk/guides/paid-course-extension.md): Налаштуйте нагадування про закінчення доступу з кнопкою на окремий тариф продовження.
 - Для учнів
-  - [Для учнів](/help-center-preview/llms.mdx/uk/students.md): Вхід, перший урок, доступ після оплати й керування підпискою.
+  - [Я учень](/help-center-preview/llms.mdx/uk/students.md): Вхід, перший урок, доступ після оплати й керування підпискою.
   - [Увійти в курс](/help-center-preview/llms.mdx/uk/students/sign-in.md): Відкрийте посилання школи з акаунта Telegram, на який видано доступ.
   - [Відкрити перший урок](/help-center-preview/llms.mdx/uk/students/open-first-lesson.md): Якщо учень не бачить урок, перевірте доступ, спосіб входу й дату старту.
   - [Отримати доступ після оплати](/help-center-preview/llms.mdx/uk/students/access-after-payment.md): Знайдіть запрошення, перевірте акаунт Telegram і повідомте автору, якщо курс не відкрився.
   - [Скасувати підписку на курс або клуб](/help-center-preview/llms.mdx/uk/students/cancel-subscription.md): Зупиніть майбутні списання через Telegram-бота й перевірте дату завершення доступу.
+  - [Як скасувати підписку](/help-center-preview/llms.mdx/uk/students/how-to-cancel-subscription.md): Нових списань не буде. Якщо підписку вже оплачено, доступ залишиться до кінця оплаченого періоду.
+  - [Що робити, якщо оплатили, а доступу немає](/help-center-preview/llms.mdx/uk/students/paid-but-no-access.md): Що робити, залежить від того, де пройшла оплата. Формат курсу впливає лише на те, де потім з’являться уроки.
+  - [Що робити, якщо не надійшов урок або бот не відповідає](/help-center-preview/llms.mdx/uk/students/lesson-or-bot-not-responding.md): Окремого логіна немає: Zenedu впізнає вас за Telegram-акаунтом. Якщо урок не відкрився або бот мовчить, спочатку перевірте доступ і чи бот чекає на вашу дію.
+  - [Що робити, якщо закінчився доступ: як продовжити або повернутися](/help-center-preview/llms.mdx/uk/students/access-ended.md): Доступ закривається не завжди однаково. Від цього залежить, чи лишиться курс відкритим і чи треба платити знову.
+  - [Що робити, якщо змінили або втратили Telegram-акаунт](/help-center-preview/llms.mdx/uk/students/lost-telegram-account.md): Перенести доступ і підписку на інший Telegram-акаунт однією кнопкою не можна. Zenedu впізнає вас за Telegram-акаунтом, тому новий акаунт для нього — новий учень. Автор може лише видати доступ знову. Прогрес, історія платежів і автопідписка лишаються на старому акаунті.
+  - [Як повернути гроші за курс](/help-center-preview/llms.mdx/uk/students/how-to-get-a-refund.md): Повернути гроші собі самому не можна ні в додатку, ні в боті. Кнопки повернення немає. Ви пишете автору, він вирішує і робить повернення у себе. Скасування підписки гроші не повертає: воно лише зупиняє наступні списання.
+  - [Що робити, якщо не пройшло списання, як змінити картку й отримати чек](/help-center-preview/llms.mdx/uk/students/failed-charge-and-receipt.md): Заздалегідь змінити картку не можна. Кнопка **«Оплатити іншою карткою»** з’являється, лише коли автосписання не пройшло і ще йдуть повторні спроби. Чеки Zenedu не надсилає. Історії платежів у вас немає ні в боті, ні в додатку.
+  - [Як увійти в додаток курсу](/help-center-preview/llms.mdx/uk/students/how-to-open-the-course-app.md): Логіна і пароля немає. Zenedu впізнає вас лише за Telegram-акаунтом. Телефон і e-mail з оплати на вхід не впливають. Кодів через SMS або на пошту для входу Zenedu не надсилає.
 - [Усі функції](/help-center-preview/llms.mdx/uk/functions.md): Повний каталог інструкцій і налаштувань Zenedu.
 - [Розв’язати проблему](/help-center-preview/llms.mdx/uk/help.md): Перевірте доступ, оплату й доставку повідомлень або зверніться до підтримки.
 - Про Zenedu
@@ -341,20 +365,36 @@
 # Zenedu Help Center
 
 - Guides
-  - [Guides](/help-center-preview/llms.mdx/en/guides.md): Choose a task and work through it from the first decision to a check of the result.
-  - [Launch and sell your first course](/help-center-preview/llms.mdx/en/guides/first-course.md): Prepare one lesson and test the path from the link to the lesson as a buyer.
-  - [Launch a paid club or Telegram channel](/help-center-preview/llms.mdx/en/guides/paid-community.md): Set up club payments and test how members join and when access ends.
-  - [Collect contacts and offer a course](/help-center-preview/llms.mdx/en/guides/collect-contacts.md): Send a PDF after signup and stop the sequence for people who buy the course.
-  - [Start a new course cohort](/help-center-preview/llms.mdx/en/guides/new-cohort.md): Set the schedule for new students and check the previous group’s access and progress.
-  - [Move a project to Zenedu](/help-center-preview/llms.mdx/en/guides/move-to-zenedu.md): Plan content, audience, access, and payments separately, then test with a small group.
-  - [Connect AI to Zenedu](/help-center-preview/llms.mdx/en/guides/connect-ai.md): Connect ChatGPT, Claude, or another AI model through MCP to create courses and manage your project from a chat.
-  - [Choose a course format](/help-center-preview/llms.mdx/en/guides/choose-course-format.md): Compare a lesson library in the portal with messages in Telegram.
+  - [How to set up](/help-center-preview/llms.mdx/en/guides.md): Choose a task and work through it from the first decision to a check of the result.
+  - [How to launch your first course](/help-center-preview/llms.mdx/en/guides/first-course.md): Prepare one lesson and test the path from the link to the lesson as a buyer.
+  - [How to launch a paid club](/help-center-preview/llms.mdx/en/guides/paid-community.md): Set up club payments and test how members join and when access ends.
+  - [How to collect customer contacts](/help-center-preview/llms.mdx/en/guides/collect-contacts.md): Send a PDF after signup and stop the sequence for people who buy the course.
+  - [How to start a new cohort](/help-center-preview/llms.mdx/en/guides/new-cohort.md): Set the schedule for new students and check the previous group’s access and progress.
+  - [How to move a project to Zenedu](/help-center-preview/llms.mdx/en/guides/move-to-zenedu.md): Plan content, audience, access, and payments separately, then test with a small group.
+  - [How to connect AI](/help-center-preview/llms.mdx/en/guides/connect-ai.md): Connect Claude (claude.ai), ChatGPT, Cursor, VS Code, or Windsurf through MCP to create courses and manage your project from a chat.
+  - [How to choose a course format](/help-center-preview/llms.mdx/en/guides/choose-course-format.md): Compare a lesson library in the portal with messages in Telegram.
+  - [How to send an offer after a questionnaire](/help-center-preview/llms.mdx/en/guides/offer-after-questionnaire.md): Start a separate funnel after the last answer and send the payment button a day later.
+  - [How to follow up with people who didn't buy](/help-center-preview/llms.mdx/en/guides/follow-up-funnel.md): Choose when the next message series starts and connect it to the main funnel.
+  - [How to remind people about a survey](/help-center-preview/llms.mdx/en/guides/survey-reminders.md): Resend the invitation after a live session, or remind people who have not answered a question.
+  - [How to track consultation requests](/help-center-preview/llms.mdx/en/guides/track-consultation-requests.md): Add one shared request tag and a separate tag for each button.
+  - [How to open a club intake](/help-center-preview/llms.mdx/en/guides/monthly-club-prelaunch.md): Give the bonus right after payment, and open the club for the right intake on the start date.
+  - [How to send Zoom invitations](/help-center-preview/llms.mdx/en/guides/zoom-invitations-after-renewal.md): Add a member to the invitation funnel after renewal and stop invitations when access closes.
+  - [How to sell access for different periods](/help-center-preview/llms.mdx/en/guides/club-access-periods.md): Show several offers for the same channel or group in one message.
+  - [How to extend course access](/help-center-preview/llms.mdx/en/guides/paid-course-extension.md): Remind people before access ends, with a button to a separate extension offer.
 - For students
-  - [For students](/help-center-preview/llms.mdx/en/students.md): Sign in, open a lesson, get access after payment, or manage a subscription.
+  - [I'm a student](/help-center-preview/llms.mdx/en/students.md): Sign in, open a lesson, get access after payment, or manage a subscription.
   - [Sign in to your course](/help-center-preview/llms.mdx/en/students/sign-in.md): Open the school’s link with the Telegram account that received access.
   - [Open your first lesson](/help-center-preview/llms.mdx/en/students/open-first-lesson.md): If a student can’t see a lesson, check access, sign-in, and the start date.
   - [Get access after payment](/help-center-preview/llms.mdx/en/students/access-after-payment.md): Find the invitation, check your Telegram account, and contact the author if the course is missing.
   - [Cancel a course or club subscription](/help-center-preview/llms.mdx/en/students/cancel-subscription.md): Stop future charges in the Telegram bot and check when access ends.
+  - [How to cancel a subscription](/help-center-preview/llms.mdx/en/students/how-to-cancel-subscription.md): There will be no new charges. If the subscription is already paid, access stays until the end of the paid period.
+  - [What to do if you paid but have no access](/help-center-preview/llms.mdx/en/students/paid-but-no-access.md): What to do depends on where you paid. The course format only affects where the lessons show up afterwards.
+  - [What to do if a lesson didn't arrive or the bot doesn't reply](/help-center-preview/llms.mdx/en/students/lesson-or-bot-not-responding.md): You do not have a separate login: Zenedu knows you by your Telegram account. If a lesson does not open or the bot is silent, first check access and whether the bot is waiting for you to do something.
+  - [What to do if your access ended: how to renew or come back](/help-center-preview/llms.mdx/en/students/access-ended.md): Access does not always close in the same way. That decides whether the course stays open and whether you need to pay again.
+  - [What to do if you changed or lost your Telegram account](/help-center-preview/llms.mdx/en/students/lost-telegram-account.md): You cannot move access and a subscription to another Telegram account with one button. Zenedu knows you by your Telegram account, so a new account is a new student. The author can only grant access again. Progress, payment history, and the auto-renewing subscription stay on the old account.
+  - [How to get a refund for a course](/help-center-preview/llms.mdx/en/students/how-to-get-a-refund.md): You cannot refund yourself, in the app or in the bot. There is no refund button. You write to the author; they decide and make the refund on their side. Cancelling a subscription does not return money: it only stops later charges.
+  - [What to do if a charge failed, how to change the card, and how to get a receipt](/help-center-preview/llms.mdx/en/students/failed-charge-and-receipt.md): You cannot change the card in advance. **Pay with another card** appears only when an automatic charge failed and retries are still running. Zenedu does not send receipts. You have no payment history in the bot or in the app.
+  - [How to open the course app](/help-center-preview/llms.mdx/en/students/how-to-open-the-course-app.md): There is no username or password. Zenedu knows you only by your Telegram account. The phone and email from payment do not sign you in. Zenedu does not send sign-in codes by SMS or email.
 - [All features](/help-center-preview/llms.mdx/en/functions.md): Browse instructions and settings by feature in Zenedu.
 - [Troubleshooting](/help-center-preview/llms.mdx/en/help.md): Check access, payments, and message delivery, or contact support.
 - Zenedu overview

@@ -48,7 +48,7 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 25:["$","p",null,{"children":"Якщо вам потрібно відкрити доступ одночасно до кількох продуктів і зробити так, щоб за посиланням змогли перейти тільки діючі клієнти — напишіть нам на підтримку в чаті на цій сторінці або в Telegram. Ми допоможемо."}]
 26:["$","p",null,{"children":"Якщо ви переїжджаєте з чат-бот конструктора (BotHelp, Salebot, ManyChat…) і у вас вже є Telegram-бот з підписниками, який ви хочете перенести на Zenedu, напишіть нам на підтримку."}]
 27:["$","p",null,{"children":"У цьому випадку вашим клієнтам не доведеться переходити за посиланнями, вони отримають доступи до продуктів у тому самому боті."}]
-28:["$","aside",null,{"className":"kb-related-guides","aria-label":"Пов’язані сценарії","children":[["$","h2",null,{"children":"Пов’язані сценарії"}],["$","ul",null,{"children":[["$","li","/uk/guides/move-to-zenedu",{"children":["$","$L36",null,{"href":"/uk/guides/move-to-zenedu","children":"Перенести проєкт на Zenedu"}]}]]}]]}]
+28:["$","aside",null,{"className":"kb-related-guides","aria-label":"Пов’язані сценарії","children":[["$","h2",null,{"children":"Пов’язані сценарії"}],["$","ul",null,{"children":[["$","li","/uk/guides/move-to-zenedu",{"children":["$","$L36",null,{"href":"/uk/guides/move-to-zenedu","children":"Як перенести проєкт на Zenedu"}]}]]}]]}]
 29:["$","$L37",null,{}]
 2a:["$","link","0",{"rel":"stylesheet","href":"/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css","precedence":"next"}]
 2b:["$","script","script-0",{"src":"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js","async":true}]
