@@ -1,4 +1,4 @@
-/* Loads the new home page layout (home-ui.css + home-ui.js). It only acts on /ru/. */
+/* Loads the new home page layout (home-ui.css + home-ui.js). It only acts on the /ru/, /uk/ and /en/ home pages. */
 (function () {
   if (document.getElementById("kb-home-ui-css")) return;
   var v = "1";

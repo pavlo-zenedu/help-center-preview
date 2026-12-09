@@ -1,24 +1,88 @@
-/* New home page layout (RU only).
-   Loaded by guides-ui.js on every page; acts only on /ru/.
+/* New home page layout for /ru/, /uk/ and /en/.
+   Loaded by guides-ui.js on every page; acts only on the home pages.
    It does not remove anything React renders: it hides old blocks with CSS (home-ui.css)
    and adds its own blocks next to them, so client-side navigation keeps working. */
 (function () {
   if (window.__kbHomeV2) return;
   window.__kbHomeV2 = true;
 
-  var BASE = "/help-center-preview/ru/";
   var SUPPORT_URL = "https://t.me/zenedusupportbot";
   var EXPERTS_URL = "https://zenedu.notion.site/Zenedu-Experts-1f041263415647c0853c30bdbdbf0ec8?pvs=74";
   var COMMUNITY_URL = "https://t.me/zeneducommunity";
   var SIGNUP_URL = "https://app.zenedu.io/login";
 
-  // label shown on the chip -> query sent to the site search
-  var POPULAR = [
-    ["Выдать доступ ученику", "доступ ученику"],
-    ["Подключить оплату", "оплата"],
-    ["Создать бота", "бот"],
-    ["Настроить рассылку", "рассылка"]
-  ];
+  // popular: [label shown on the chip, query sent to the site search]
+  var T = {
+    ru: {
+      popularLabel: "Часто ищут:",
+      popular: [
+        ["Выдать доступ ученику", "доступ ученику"],
+        ["Подключить оплату", "оплата"],
+        ["Создать бота", "бот"],
+        ["Настроить рассылку", "рассылка"]
+      ],
+      allGuides: "Все инструкции",
+      help: "Нужна помощь?",
+      student: "Я ученик",
+      studentText: "Вход, первый урок, доступ после оплаты и управление подпиской.",
+      studentLinks: ["Не могу войти", "Нет доступа после оплаты", "Отменить подписку"],
+      problem: "Решить проблему",
+      problemText: "Проверьте доступ, оплату и доставку сообщений по шагам. Не помогло — напишите нам.",
+      support: "Написать в поддержку",
+      expert: "Найти эксперта",
+      expertText: "Специалист для запуска или настройки проекта",
+      community: "Спросить сообщество",
+      communityText: "Авторы Zenedu в Telegram",
+      ctaText: "Ещё не пользуетесь Zenedu?",
+      cta: "Попробовать бесплатно"
+    },
+    uk: {
+      popularLabel: "Часто шукають:",
+      popular: [
+        ["Надати доступ учню", "доступ учню"],
+        ["Підключити оплату", "оплата"],
+        ["Створити бота", "бот"],
+        ["Налаштувати розсилку", "розсилка"]
+      ],
+      allGuides: "Усі інструкції",
+      help: "Потрібна допомога?",
+      student: "Я учень",
+      studentText: "Вхід, перший урок, доступ після оплати й керування підпискою.",
+      studentLinks: ["Не можу увійти", "Немає доступу після оплати", "Скасувати підписку"],
+      problem: "Розв’язати проблему",
+      problemText: "Перевірте доступ, оплату й доставку повідомлень покроково. Не допомогло — напишіть нам.",
+      support: "Написати в підтримку",
+      expert: "Знайти експерта",
+      expertText: "Фахівець для запуску чи налаштування проєкту",
+      community: "Запитати у спільноті",
+      communityText: "Автори Zenedu в Telegram",
+      ctaText: "Ще не користуєтеся Zenedu?",
+      cta: "Спробувати безплатно"
+    },
+    en: {
+      popularLabel: "Popular:",
+      popular: [
+        ["Grant student access", "student access"],
+        ["Accept payments", "payment"],
+        ["Create a bot", "bot"],
+        ["Send a broadcast", "broadcast"]
+      ],
+      allGuides: "All guides",
+      help: "Need help?",
+      student: "I'm a student",
+      studentText: "Sign in, open a lesson, get access after payment, or manage a subscription.",
+      studentLinks: ["Can't sign in", "No access after payment", "Cancel a subscription"],
+      problem: "Troubleshooting",
+      problemText: "Check access, payments, and message delivery step by step. Still stuck? Write to us.",
+      support: "Contact support",
+      expert: "Find an expert",
+      expertText: "A specialist to help launch or set up your project",
+      community: "Ask the community",
+      communityText: "Zenedu creators in Telegram",
+      ctaText: "Not using Zenedu yet?",
+      cta: "Try it for free"
+    }
+  };
 
   // Lucide icons (ISC)
   function icon(body, size) {
@@ -34,68 +98,71 @@
     msgs: '<path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/>'
   };
 
-  function isHome() {
-    return /\/help-center-preview\/ru\/?$/.test(location.pathname);
+  // Returns "ru" | "uk" | "en" on a home page, otherwise null.
+  function homeLang() {
+    var m = location.pathname.match(/\/help-center-preview\/(ru|uk|en)\/?$/);
+    return m ? m[1] : null;
   }
   function isMac() {
     return /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
   }
-  function el(html) {
+  function el(html, lang) {
     var t = document.createElement("template");
     t.innerHTML = html.trim();
-    return t.content.firstChild;
+    var node = t.content.firstChild;
+    node.setAttribute("data-kbv2", lang);
+    return node;
   }
 
-  function popularHTML() {
-    var chips = POPULAR.map(function (p) {
+  function popularHTML(L) {
+    var chips = L.popular.map(function (p) {
       return '<button type="button" class="kbv2-chip" data-kbv2-query="' + p[1] + '">' + p[0] + "</button>";
     }).join("");
-    return '<div class="kbv2-popular"><span>Часто ищут:</span>' + chips + "</div>";
+    return '<div class="kbv2-popular"><span>' + L.popularLabel + "</span>" + chips + "</div>";
   }
 
-  function helpHTML() {
+  function helpHTML(L, base) {
     var a = icon(I.arrow, 16);
+    var quick = L.studentLinks.map(function (t) {
+      return '<a class="kbv2-chip" href="' + base + 'students/">' + t + "</a>";
+    }).join("");
     return (
       '<section class="kbv2-help" aria-labelledby="kbv2-help-title">' +
-        '<h2 id="kbv2-help-title">Нужна помощь?</h2>' +
+        '<h2 id="kbv2-help-title">' + L.help + "</h2>" +
         '<div class="kbv2-help-grid">' +
           '<div class="kbv2-card">' +
-            '<a class="kbv2-row" href="' + BASE + 'students/">' +
+            '<a class="kbv2-row" href="' + base + 'students/">' +
               '<span class="kbv2-ic">' + icon(I.cap) + "</span>" +
-              '<span><strong>Я ученик</strong><span class="kbv2-desc">Вход, первый урок, доступ после оплаты и управление подпиской.</span></span>' +
+              "<span><strong>" + L.student + '</strong><span class="kbv2-desc">' + L.studentText + "</span></span>" +
             "</a>" +
             '<span class="kbv2-arrow">' + a + "</span>" +
-            '<div class="kbv2-actions">' +
-              '<a class="kbv2-chip" href="' + BASE + 'students/">Не могу войти</a>' +
-              '<a class="kbv2-chip" href="' + BASE + 'students/">Нет доступа после оплаты</a>' +
-              '<a class="kbv2-chip" href="' + BASE + 'students/">Отменить подписку</a>' +
-            "</div>" +
+            '<div class="kbv2-actions">' + quick + "</div>" +
           "</div>" +
           '<div class="kbv2-card">' +
-            '<a class="kbv2-row" href="' + BASE + 'help/">' +
+            '<a class="kbv2-row" href="' + base + 'help/">' +
               '<span class="kbv2-ic">' + icon(I.buoy) + "</span>" +
-              '<span><strong>Решить проблему</strong><span class="kbv2-desc">Проверьте доступ, оплату и доставку сообщений по шагам. Не помогло — напишите нам.</span></span>' +
+              "<span><strong>" + L.problem + '</strong><span class="kbv2-desc">' + L.problemText + "</span></span>" +
             "</a>" +
             '<span class="kbv2-arrow">' + a + "</span>" +
             '<div class="kbv2-actions">' +
-              '<a class="kbv2-btn" href="' + SUPPORT_URL + '" target="_blank" rel="noreferrer noopener">' + icon(I.send, 16) + "Написать в поддержку</a>" +
+              '<a class="kbv2-btn" href="' + SUPPORT_URL + '" target="_blank" rel="noreferrer noopener">' + icon(I.send, 16) + L.support + "</a>" +
             "</div>" +
           "</div>" +
         "</div>" +
         '<div class="kbv2-community">' +
           '<a class="kbv2-mini" href="' + EXPERTS_URL + '" target="_blank" rel="noreferrer noopener">' + icon(I.expert, 16) +
-            '<span><strong>Найти эксперта</strong><span class="kbv2-desc">Специалист для запуска или настройки проекта</span></span>' +
+            "<span><strong>" + L.expert + '</strong><span class="kbv2-desc">' + L.expertText + "</span></span>" +
             '<span class="kbv2-arrow">' + a + "</span></a>" +
           '<a class="kbv2-mini" href="' + COMMUNITY_URL + '" target="_blank" rel="noreferrer noopener">' + icon(I.msgs, 16) +
-            '<span><strong>Спросить сообщество</strong><span class="kbv2-desc">Авторы Zenedu в Telegram</span></span>' +
+            "<span><strong>" + L.community + '</strong><span class="kbv2-desc">' + L.communityText + "</span></span>" +
             '<span class="kbv2-arrow">' + a + "</span></a>" +
         "</div>" +
       "</section>"
     );
   }
 
-  function ctaHTML() {
-    return '<div class="kbv2-cta">Ещё не пользуетесь Zenedu? <a href="' + SIGNUP_URL + '">Попробовать бесплатно ' + icon(I.arrow, 14) + "</a></div>";
+  function ctaHTML(L) {
+    return '<div class="kbv2-cta">' + L.ctaText + ' <a href="' + SIGNUP_URL + '">' + L.cta + " " + icon(I.arrow, 14) + "</a></div>";
   }
 
   // Opens the site search (Fumadocs dialog) and types the query into it.
@@ -118,18 +185,26 @@
   }
 
   function apply() {
+    var lang = homeLang();
     var home = document.querySelector(".kb-help-home");
-    if (!home || !isHome()) return;
+    if (!home || !lang) return;
+    var L = T[lang];
+    var base = "/help-center-preview/" + lang + "/";
     home.classList.add("kb-home-v2");
+
+    // After a language switch React may keep the same page: drop blocks added for another language.
+    home.querySelectorAll("[data-kbv2]").forEach(function (n) {
+      if (n.getAttribute("data-kbv2") !== lang) n.remove();
+    });
 
     var search = home.querySelector('[data-kb-search="hero"]');
     if (search && !search.querySelector(".kbv2-kbd")) {
-      search.appendChild(el('<kbd class="kbv2-kbd">' + (isMac() ? "⌘K" : "Ctrl K") + "</kbd>"));
+      search.appendChild(el('<kbd class="kbv2-kbd">' + (isMac() ? "⌘K" : "Ctrl K") + "</kbd>", lang));
     }
 
     var find = home.querySelector(".kb-home-find");
     if (find && !home.querySelector(".kbv2-popular")) {
-      find.insertAdjacentElement("afterend", el(popularHTML()));
+      find.insertAdjacentElement("afterend", el(popularHTML(L), lang));
     }
 
     var section = home.querySelector('section[aria-labelledby="home-guides"]');
@@ -138,18 +213,18 @@
       // .kb-all-guides keeps guides-ui.js from renaming this link
       heading.insertAdjacentElement(
         "afterend",
-        el('<span class="kb-all-guides kbv2-all"><a href="' + BASE + 'guides/">Все инструкции ' + icon(I.arrow, 14) + "</a></span>")
+        el('<span class="kb-all-guides kbv2-all"><a href="' + base + 'guides/">' + L.allGuides + " " + icon(I.arrow, 14) + "</a></span>", lang)
       );
     }
 
     var shortcuts = home.querySelector(".kb-shortcuts");
     if (shortcuts && !home.querySelector(".kbv2-help")) {
-      shortcuts.insertAdjacentElement("afterend", el(helpHTML()));
+      shortcuts.insertAdjacentElement("afterend", el(helpHTML(L, base), lang));
     }
 
     var cta = home.querySelector(".kb-home-cta");
     if (cta && !home.querySelector(".kbv2-cta")) {
-      cta.insertAdjacentElement("afterend", el(ctaHTML()));
+      cta.insertAdjacentElement("afterend", el(ctaHTML(L), lang));
     }
   }
 
