@@ -1,7 +1,7 @@
 # How to cancel a subscription
 URL: /help-center-preview/en/students/how-to-cancel-subscription
 
-There will be no new charges. If the subscription is already paid, access stays until the end of the paid period.
+How to stop automatic charges in the bot or the app.
 
 ## Before you start
 

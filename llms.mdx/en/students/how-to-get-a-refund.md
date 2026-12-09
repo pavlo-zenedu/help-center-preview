@@ -1,6 +1,8 @@
 # How to get a refund for a course
 URL: /help-center-preview/en/students/how-to-get-a-refund
 
+How to ask the author for a refund of a course you paid for.
+
 You cannot refund yourself, in the app or in the bot. There is no refund button. You write to the author; they decide and make the refund on their side. Cancelling a subscription does not return money: it only stops later charges.
 
 ## Before you start

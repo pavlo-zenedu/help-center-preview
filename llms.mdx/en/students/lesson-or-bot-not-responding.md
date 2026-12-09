@@ -1,6 +1,8 @@
 # What to do if a lesson didn't arrive or the bot doesn't reply
 URL: /help-center-preview/en/students/lesson-or-bot-not-responding
 
+What to check if a lesson did not arrive or the bot is silent.
+
 You do not have a separate login: Zenedu knows you by your Telegram account. If a lesson does not open or the bot is silent, first check access and whether the bot is waiting for you to do something.
 
 ## Before you start

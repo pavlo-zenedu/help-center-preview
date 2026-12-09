@@ -1,6 +1,8 @@
 # What to do if you changed or lost your Telegram account
 URL: /help-center-preview/en/students/lost-telegram-account
 
+How to get the course back after changing or losing Telegram.
+
 You cannot move access and a subscription to another Telegram account with one button. Zenedu knows you by your Telegram account, so a new account is a new student. The author can only grant access again. Progress, payment history, and the auto-renewing subscription stay on the old account.
 
 Losing the account, or blocking or deleting the bot, does not cancel the subscription. Charges continue until you or the author cancel it.
