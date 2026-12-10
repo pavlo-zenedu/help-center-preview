@@ -1,114 +1,83 @@
 # How to create a broadcast
 URL: /help-center-preview/en/broadcasts/how-to-create-a-broadcast
 
-Broadcasts are a tool that allows you to manually send important information, updates, or useful materials to your subscribers. You create the message yourself, choose the audience, and set the delivery time. This is an ideal solution for announcements, upsells, and targeted marketing messages to clients.
+How to send a broadcast to subscribers of your Telegram bot.
 
-#### 1. Go to the “Broadcasts” section [#h_76f79be1d9]
+A broadcast is one message you send to your bot's subscribers yourself.
 
-Open the **Marketing → Broadcasts**.
+## Before you start
 
-![](</help-center-preview/_next/static/media/7be7441b2f83aaa721217ada.2w66cqa4znb-3.png>)
+- You need the **Basic** plan, the **Pro** plan, or the trial.
+- The owner and an administrator can open it. An employee needs the permission **«Доступ к разделу «Рассылки»»**. [How to add an employee](/en/settings/how-to-add-an-employee/).
+- You need a connected bot and at least one active subscriber. [How to create and add a bot in Zenedu](/en/bots/how-to-create-and-add-a-bot-in-zenedu/).
 
-#### 2. Create a new broadcast [#h_7910111e43]
+## Step 1. Content
 
-Click on «**+ Create broadcast**»**.**
+1. Open **Marketing** → **Broadcasts**.
 
-![](</help-center-preview/_next/static/media/ffa07894d847150d80b00198.1su1284julq8e.png>)
+![Broadcasts in the Marketing menu](/help-center-preview/_next/static/media/7be7441b2f83aaa721217ada.2w66cqa4znb-3.png)
 
-#### 3. Fill in the broadcast content [#h_2b2bacc32f]
+2. Click **New broadcast**. The **New broadcast** wizard opens. In an empty list the button is **Create broadcast**.
 
-In the first step, provide:
+![Create broadcast button in an empty list](/help-center-preview/_next/static/media/ffa07894d847150d80b00198.1su1284julq8e.png)
 
-- **Broadcast name** — for internal use only
-- **Text** — this is what your subscribers will see
+3. On the **Content** step, fill in **Name** and **Text**. You need text or an attachment. Text is up to 4096 characters, or 1024 when it sits with an attachment.
 
-If needed, you can add:
+![Content step: name, text, attachments, and buttons](/help-center-preview/_next/static/media/f71167336097dbab2ae7dbe8.01xnpjo6w9rxy.png)
 
-- **Attachments** (PDF, images, videos, etc.)
-- **Buttons** (You can also choose a color for the buttons)
+4. You cannot upload a file in the cabinet. Click **Add**: the bot opens, and you send the file from the same account.
 
-**Important**: You can upload only one type of file as an attachment per step.
+5. Click **Save and continue**. The broadcast becomes a **Draft**.
 
-After filling in the content, you can enable additional settings:
+**Content protection** is off by default. **Preview links** is on.
 
-- **Content protection** — restricts the ability to copy or forward the broadcast content;
-- **Preview** **links** — enabled by default.  
-  Allows Telegram to display images or descriptions for links inside your message.
+![Settings: content protection off, preview links on](/help-center-preview/_next/static/media/0545e346e5ecf5ec29b0707d.2dan18il7yymq.png)
 
-![](</help-center-preview/_next/static/media/f71167336097dbab2ae7dbe8.01xnpjo6w9rxy.png>)
+## Step 2. Recipients
 
-![](</help-center-preview/_next/static/media/0545e346e5ecf5ec29b0707d.2dan18il7yymq.png>)
+1. On the **Recipients** step, keep everyone or open **Filters**.
 
-When everything is ready, click **Save and continue**.
+![Recipients step: the counter and filters](/help-center-preview/_next/static/media/b8e54d78d7d9eed5747757e1.1y_z_1tuokt2z.png)
 
-#### 4. Select recipients [#h_f3ed69e586]
+By default every active subscriber gets the message. Someone who blocked the bot does not. The counter shows how many people will receive it. To narrow the list, add a tag and filter by it. You cannot pick people one by one.
 
-At this step, choose who will receive your message.
+2. Click **Save and continue**.
 
-You’ll see a list of all your subscribers. Use **filters** to target specific groups (for example, only those who are enrolled in a specific product).
+## Step 3. Send
 
-![](</help-center-preview/_next/static/media/b8e54d78d7d9eed5747757e1.1y_z_1tuokt2z.png>)
+1. On the **Send** step, click **Send now** or **Schedule**.
 
-After selecting recipients, click **Save and continue**.
+![Send step: send now or schedule](/help-center-preview/_next/static/media/559319f7cf8af3059185b31a.30aa56iywe_hx.png)
 
-#### 5. Set the delivery time [#h_4fea96c567]
+**Send now** puts the broadcast in the queue. **Schedule** uses the project time zone. Before you send, click **Preview**: a test message arrives in your Telegram.
 
-The final step is to choose **when** to send your broadcast:
+2. If you are not sending yet, click **Save and exit**.
 
-- **Send now** — the broadcast will be delivered immediately
-- **Schedule** — set the date and time for sending
+## How to check that it worked
 
-![](</help-center-preview/_next/static/media/559319f7cf8af3059185b31a.30aa56iywe_hx.png>)
+In the list the status is **Sent**. In **Delivered**, "6 / 8" means 8 people matched the filter and Telegram accepted 6 messages. That is not "read". **Clicked** is the percentage of people who clicked at least one button.
 
-Once done, click **Send now** or **Schedule**, depending on your goal.
+![Broadcast list: status, delivered, and clicked](/help-center-preview/_next/static/media/9faae36dc483201c1fa8ae3e.02vuxnf47j9z7.png)
 
-✅ Done! You’ve created a broadcast. Now you can use this tool to stay connected with your audience, share updates, and increase engagement.
+## Change or cancel
 
----
+Cancel a scheduled broadcast with **Unschedule**. It becomes a **Draft** again, and nothing is sent. You cannot edit a sent broadcast: click **Duplicate**. **Delete from subscribers** is available for 48 hours from the start of sending. After that the statistic numbers are gone. If you stop the bot, cancel scheduled broadcasts first.
 
-### Managing broadcasts [#h_0a1fb473a0]
+## Limits
 
-After creation, all your broadcasts will appear in a list. From there, you can track the **status**, **date/time of sending**, **delivery**, and **click statistics**.
+- A personal message in the Telegram bot only. Not email, not a channel, and not the web platform.
+- One broadcast is one send. There is no repeat schedule.
+- You cannot pick recipients one by one. Add a tag and a filter, or write to one person in the chat.
+- A link sent directly is not counted in **Clicked**.
 
-![](</help-center-preview/_next/static/media/9faae36dc483201c1fa8ae3e.02vuxnf47j9z7.png>)
+## Related articles
 
-**Broadcast statuses:**
+- [How to do mass actions with subscribers](/en/audience/how-to-do-mass-actions-with-subscribers/)
+- [How to send a message to a specific subscriber](/en/chats/how-to-send-a-message-to-a-specific-subscriber/)
+- [How to work with funnels](/en/funnels/how-to-work-with-funnels/)
+- [How to set up automations](/en/automations/how-to-set-up-automations/)
+- [How to add an employee](/en/settings/how-to-add-an-employee/)
 
-- **Draft** — not yet finished or sent;
-- **Scheduled** — will be sent at the specified time in the future;
-- **Sent** — already delivered to subscribers;
-- **Deleted** — the broadcast was sent and then deleted from the bot's subscribers.
+## Still stuck? Contact support
 
-**"Delivered" column:**
-
-This column shows how many subscribers successfully received the message.
-
-For example, **6/8** means that 6 out of 8 subscribers received the broadcast, while 2 did not — due to technical reasons.
-
-**"Clicked" column:**
-
-If your broadcast includes buttons, you’ll see how many subscribers clicked them.
-
-For example, **1/8** means that only one person out of eight who received the message clicked the button.
-
----
-
-### Actions menu (three dots on the right) [#h_75437fd712]
-
-Click the three dots next to any broadcast to access more options:
-
-**For scheduled broadcasts:**
-
-- **Preview** — see what the message looks like before it’s sent.
-- **Duplicate** — create a copy of the broadcast.
-- **Cancel** — stop the message from being sent. After canceling, the status will change to *Deleted*.
-
-**For sent broadcasts:**
-
-- **Preview**
-- **Duplicate**
-- **Delete from subscribers** — removes the message from the subscribers’ bot.
-
-  ⚠️ Available only within 48 hours after sending.
-
-  Use it carefully: the message will disappear from the subscriber's chat.
+Write to [Zenedu support](https://t.me/zenedusupportbot).

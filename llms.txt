@@ -107,7 +107,7 @@
   - [Как работать с лендингами для воронок](/help-center-preview/llms.mdx/ru/funnels/funnel-lendings.md)
 - Рассылки
   - [Рассылки](/help-center-preview/llms.mdx/ru/broadcasts.md)
-  - [Как создать рассылку](/help-center-preview/llms.mdx/ru/broadcasts/how-to-create-a-broadcast.md)
+  - [Как создать рассылку](/help-center-preview/llms.mdx/ru/broadcasts/how-to-create-a-broadcast.md): Как отправить рассылку подписчикам бота в Telegram.
 - Партнёрка
   - [Партнёрка](/help-center-preview/llms.mdx/ru/affiliates.md)
   - [Как запустить партнёрку](/help-center-preview/llms.mdx/ru/affiliates/how-to-launch-an-affiliates.md)
@@ -289,7 +289,7 @@
   - [Лендінги для воронок](/help-center-preview/llms.mdx/uk/funnels/funnel-lendings.md)
 - Розсилки
   - [Розсилки](/help-center-preview/llms.mdx/uk/broadcasts.md)
-  - [Як створити розсилку](/help-center-preview/llms.mdx/uk/broadcasts/how-to-create-a-broadcast.md)
+  - [Як створити розсилку](/help-center-preview/llms.mdx/uk/broadcasts/how-to-create-a-broadcast.md): Як надіслати розсилку підписникам бота в Telegram.
 - Партнерка
   - [Партнерка](/help-center-preview/llms.mdx/uk/affiliates.md)
   - [Як запустити партнерку](/help-center-preview/llms.mdx/uk/affiliates/how-to-launch-an-affiliates.md)
@@ -471,7 +471,7 @@
   - [Funnel lendings](/help-center-preview/llms.mdx/en/funnels/funnel-lendings.md)
 - Broadcasts
   - [Broadcasts](/help-center-preview/llms.mdx/en/broadcasts.md)
-  - [How to create a broadcast](/help-center-preview/llms.mdx/en/broadcasts/how-to-create-a-broadcast.md)
+  - [How to create a broadcast](/help-center-preview/llms.mdx/en/broadcasts/how-to-create-a-broadcast.md): How to send a broadcast to subscribers of your Telegram bot.
 - Affiliates
   - [Affiliates](/help-center-preview/llms.mdx/en/affiliates.md)
   - [How to launch an affiliates](/help-center-preview/llms.mdx/en/affiliates/how-to-launch-an-affiliates.md)
