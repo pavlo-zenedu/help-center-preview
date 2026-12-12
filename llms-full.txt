@@ -615,74 +615,61 @@ URL: /help-center-preview/ru/bots
 # Как создать рассылку
 URL: /help-center-preview/ru/broadcasts/how-to-create-a-broadcast
 
-Как отправить рассылку подписчикам бота в Telegram.
+Рассылка — это сообщение, которое вы сами отправляете подписчикам бота в Telegram. Так удобно напомнить о старте потока, рассказать о новом курсе или поделиться скидкой.
 
-Рассылка — это одно сообщение, которое вы сами отправляете подписчикам бота.
+Сообщение приходит в личный чат с ботом: не на почту, не в канал и не на веб-платформу. Подготовить рассылку можно за несколько минут, а отправить сразу или в выбранное время.
 
-## Перед началом
+### Откройте раздел «Рассылки»
 
-- Нужен тариф **Basic**, **Pro** или пробный период.
-- Владелец и администратор заходят сами. Сотруднику нужно право **«Доступ к разделу «Рассылки»»**. [Как добавить сотрудника](/ru/settings/how-to-add-an-employee/).
-- Нужен подключённый бот и хотя бы один активный подписчик. [Как создать и добавить бота в Zenedu](/ru/bots/how-to-create-and-add-a-bot-in-zenedu/).
+Перейдите в **Маркетинг** → **Рассылки** и нажмите **Создать рассылку**. Раздел доступен на тарифах **Basic** и **Pro** и в пробном периоде.
 
-## Шаг 1. Контент
-
-1. Откройте **Маркетинг** → **Рассылки**.
+Владелец и администратор видят раздел сразу. Сотруднику нужно право **«Доступ к разделу «Рассылки»»**, если его нет — [выдайте право в настройках сотрудника](/ru/settings/how-to-add-an-employee/).
 
 ![Раздел «Рассылки» в меню «Маркетинг»](/help-center-preview/_next/static/media/f8b98042bc090f62e530ad09.3te6sm5n70_8e.png)
 
-2. Нажмите **Создать рассылку**. Откроется мастер **Новая рассылка**.
+### Напишите сообщение
 
-![Кнопка «Создать рассылку» в пустом списке](/help-center-preview/_next/static/media/d2729467c344be9a859ef76a.2b0hv2irqnwg9.png)
+На шаге **Контент** заполните **Название** и **Текст**. Текст может быть до 4096 символов, а если к нему прикреплён файл — до 1024.
 
-3. На шаге **Контент** заполните **Название** и **Текст**. Нужен текст или вложение. Текст — до 4096 символов, вместе с вложением — до 1024.
+Чтобы прикрепить файл, нажмите **Добавить**: откроется бот, отправьте файл ему с того же аккаунта Telegram. Загрузить файл прямо в кабинете нельзя.
 
 ![Шаг «Контент»: название, текст, вложения и кнопки](/help-center-preview/_next/static/media/d14ac121b6482396062eb598.1j8mwic-e1hc3.png)
 
-4. Файл в кабинет не загрузить. Нажмите **Добавить**: откроется бот, отправьте файл ему с того же аккаунта.
+**Защита контента** по умолчанию выключена, **Предпросмотр ссылок** включён. Нажмите **Сохранить и продолжить**, и рассылка сохранится как **Черновик**.
 
-5. Нажмите **Сохранить и продолжить**. Рассылка станет **Черновик**.
+### Выберите получателей
 
-**Защита контента** по умолчанию выключена. **Предпросмотр ссылок** включён.
+По умолчанию сообщение получат все активные подписчики бота, кроме тех, кто его заблокировал. Счётчик сразу показывает, сколько человек получат рассылку.
 
-![Настройки: защита контента выключена, предпросмотр ссылок включён](/help-center-preview/_next/static/media/d0cb8c5bd6247dffefa771bb.3mc850xr45rqi.png)
-
-## Шаг 2. Получатели
-
-1. На шаге **Получатели** оставьте всех или откройте **Фильтры**.
+Чтобы написать только части аудитории, откройте **Фильтры**. Удобнее всего поставить нужным подписчикам тег и отфильтровать по нему. Выбрать людей по одному нельзя, а одному человеку проще [написать в чат](/ru/chats/how-to-send-a-message-to-a-specific-subscriber/).
 
 ![Шаг «Получатели»: счётчик и фильтры](/help-center-preview/_next/static/media/c4a35c018271ed5fb97b1993.33dm10-0lg8hb.png)
 
-По умолчанию сообщение получат все активные подписчики. Кто заблокировал бота, его не получит. Счётчик показывает, сколько человек получат рассылку. Чтобы сузить список, поставьте тег и отфильтруйте по нему. Выбрать людей по одному нельзя.
+Рассылке нужен подключённый бот и хотя бы один активный подписчик. Если бота ещё нет, [создайте и добавьте его](/ru/bots/how-to-create-and-add-a-bot-in-zenedu/). Когда получатели выбраны, нажмите **Сохранить и продолжить**.
 
-2. Нажмите **Сохранить и продолжить**.
+### Отправьте или запланируйте
 
-## Шаг 3. Отправка
+Сначала нажмите **Предпросмотр**: тестовое сообщение придёт вам в Telegram, и вы увидите его так же, как подписчики.
 
-1. На шаге **Отправка** нажмите **Отправить сейчас** или **Запланировать**.
+Затем нажмите **Отправить сейчас**, чтобы поставить рассылку в очередь, или **Запланировать**. Время указывается в часовом поясе проекта.
 
 ![Шаг «Отправка»: отправить сейчас или запланировать](/help-center-preview/_next/static/media/758c23be9a42d62c2ce730c3.1arzm4bady_l6.png)
 
-**Отправить сейчас** ставит рассылку в очередь. **Запланировать** берёт время в часовом поясе проекта. Перед отправкой нажмите **Предпросмотр**: тестовое сообщение придёт вам в Telegram.
+Каждая рассылка уходит один раз, повтора по расписанию нет. Чтобы сообщения уходили сами по сценарию, настройте [автоматизацию](/ru/automations/how-to-set-up-automations/). Не готовы отправлять? Нажмите **Сохранить и выйти**, черновик останется в списке.
 
-2. Если пока не отправляете, нажмите **Сохранить и выйти**.
+## Как понять, что рассылка ушла
 
-## Как проверить, что всё работает
+В списке рассылок статус сменится на **Отправлена**, а подписчики увидят сообщение в чате с ботом. В колонке **Доставлено** «6 / 8» означает, что под фильтр подходили 8 человек и Telegram принял 6 сообщений. Это не число прочитавших.
 
-В списке статус **Отправлена**. В колонке **Доставлено** «6 / 8» значит: 8 человек подходили под фильтр, Telegram принял 6 сообщений. Это не «прочитано». **Кликнули** — процент тех, кто нажал хотя бы одну кнопку.
+**Кликнули** показывает процент тех, кто нажал хотя бы одну кнопку. Переходы по ссылке в режиме **Напрямую** сюда не попадают.
 
 ![Список рассылок: статус, доставлено и кликнули](/help-center-preview/_next/static/media/29375a8dc0ec6d46cd97ad65.2-77utgwg97nq.png)
 
-## Изменить или отменить
+## Как изменить или отменить рассылку
 
-Запланированную отмените кнопкой **Отменить**. Она снова станет **Черновик**, ничего не уйдёт. Отправленную изменить нельзя: нажмите **Дублировать**. **Удалить у подписчиков** можно 48 часов с начала отправки. После этого цифры статистики пропадут. Если останавливаете бота, сначала отмените запланированные рассылки.
+Запланированную рассылку отмените кнопкой **Отменить**: она вернётся в **Черновик**, и ничего не уйдёт. Если собираетесь остановить бота, сначала отмените запланированные рассылки.
 
-## Ограничения
-
-- Только личное сообщение в Telegram-боте. Не почта, не канал и не веб-платформа.
-- Одна рассылка — одна отправка. Повтора по расписанию нет.
-- Получателей по одному выбрать нельзя. Поставьте тег и фильтр или напишите одному в чат.
-- Ссылку в режиме **Напрямую** клики не считают.
+Отправленную рассылку изменить нельзя. Нажмите **Дублировать**, поправьте копию и отправьте её. **Удалить у подписчиков** можно в течение 48 часов с начала отправки, после этого цифры статистики пропадут.
 
 ## Похожие статьи
 
@@ -692,9 +679,7 @@ URL: /help-center-preview/ru/broadcasts/how-to-create-a-broadcast
 - [Как настроить автоматизацию](/ru/automations/how-to-set-up-automations/)
 - [Как добавить сотрудника](/ru/settings/how-to-add-an-employee/)
 
-## Не помогло? Напишите в поддержку
-
-Напишите в [поддержку Zenedu](https://t.me/zenedusupportbot).
+Не помогло? [Напишите в поддержку](https://t.me/zenedusupportbot).
 
 # Рассылки
 URL: /help-center-preview/ru/broadcasts
@@ -8527,69 +8512,61 @@ URL: /help-center-preview/uk/bots
 # Як створити розсилку
 URL: /help-center-preview/uk/broadcasts/how-to-create-a-broadcast
 
-Як надіслати розсилку підписникам бота в Telegram.
+Розсилка — це повідомлення, яке ви самі надсилаєте підписникам бота в Telegram. Так зручно нагадати про старт потоку, розповісти про новий курс або поділитися знижкою.
 
-Розсилка — це одне повідомлення, яке ви самі надсилаєте підписникам бота.
+Повідомлення приходить в особистий чат із ботом: не на пошту, не в канал і не на вебплатформу. Підготувати розсилку можна за кілька хвилин, а надіслати одразу або в обраний час.
 
-## Перед початком
+### Відкрийте розділ «Розсилки»
 
-- Потрібен тариф **Basic**, **Pro** або пробний період.
-- Власник і адміністратор заходять самі. Співробітнику потрібне право **«Доступ к разделу «Рассылки»»**. [Як додати співробітника](/uk/settings/how-to-add-an-employee/).
-- Потрібен підключений бот і хоча б один активний підписник. [Як створити та додати бота в Zenedu](/uk/bots/how-to-create-and-add-a-bot-in-zenedu/).
+Перейдіть у **Маркетинг** → **Розсилки** і натисніть **Нова розсилка**. Якщо список порожній, кнопка називається **Створити розсилку**. Розділ доступний на тарифах **Basic** і **Pro** та в пробному періоді.
 
-## Крок 1. Контент
-
-1. Відкрийте **Маркетинг** → **Розсилки**.
-2. Натисніть **Нова розсилка**. Відкриється майстер **Нова розсилка**. У порожньому списку кнопка називається **Створити розсилку**.
+Власник і адміністратор бачать розділ одразу. Співробітнику потрібне право **«Доступ до розділу «Розсилки»»**, якщо його немає — [надайте право в налаштуваннях співробітника](/uk/settings/how-to-add-an-employee/).
 
 ![Кнопка «Створити розсилку» в порожньому списку](/help-center-preview/_next/static/media/430227b07c1e8346379a01fa.02_85w4lo9as9.png)
 
-3. На кроці **Контент** заповніть **Назва** і **Текст**. Потрібен текст або вкладення. Текст — до 4096 символів, разом із вкладенням — до 1024.
+### Напишіть повідомлення
+
+На кроці **Контент** заповніть **Назва** і **Текст**. Текст може бути до 4096 символів, а якщо до нього прикріплено файл — до 1024.
+
+Щоб прикріпити файл, натисніть **Додати**: відкриється бот, надішліть файл йому з того самого акаунта Telegram. Завантажити файл просто в кабінеті не можна.
 
 ![Крок «Контент»: назва, текст, вкладення і кнопки](/help-center-preview/_next/static/media/edeab683d05374d00be14703.0rd6ce0fp-snq.png)
 
-4. Файл у кабінет не завантажити. Натисніть **Додати**: відкриється бот, надішліть файл йому з того самого акаунта.
+**Захист контенту** за замовчуванням вимкнений, **Перегляд посилань** увімкнений. Натисніть **Зберегти і продовжити**, і розсилка збережеться як **Чернетка**.
 
-5. Натисніть **Зберегти і продовжити**. Розсилка стане **Чернетка**.
+### Оберіть отримувачів
 
-**Захист контенту** за замовчуванням вимкнений. **Перегляд посилань** увімкнений.
+За замовчуванням повідомлення отримають усі активні підписники бота, крім тих, хто його заблокував. Лічильник одразу показує, скільки людей отримають розсилку.
 
-## Крок 2. Отримувачі
-
-1. На кроці **Отримувачі** залиште всіх або відкрийте **Фільтри**.
+Щоб написати лише частині аудиторії, відкрийте **Фільтри**. Найзручніше поставити потрібним підписникам тег і відфільтрувати за ним. Обрати людей по одному не можна, а одній людині простіше [написати в чат](/uk/chats/how-to-send-a-message-to-a-specific-subscriber/).
 
 ![Крок «Отримувачі»: лічильник і фільтри](/help-center-preview/_next/static/media/112d6855a9c633de7a8cd74f.457idtda8mgkb.png)
 
-За замовчуванням повідомлення отримають усі активні підписники. Хто заблокував бота, його не отримає. Лічильник показує, скільки людей отримають розсилку. Щоб звузити список, поставте тег і відфільтруйте за ним. Обрати людей по одному не можна.
+Розсилці потрібен підключений бот і хоча б один активний підписник. Якщо бота ще немає, [створіть і додайте його](/uk/bots/how-to-create-and-add-a-bot-in-zenedu/). Коли отримувачів обрано, натисніть **Зберегти і продовжити**.
 
-2. Натисніть **Зберегти і продовжити**.
+### Надішліть або заплануйте
 
-## Крок 3. Надсилання
+Спершу натисніть **Перегляд**: тестове повідомлення прийде вам у Telegram, і ви побачите його так само, як підписники.
 
-1. На кроці **Надсилання** натисніть **Надіслати зараз** або **Запланувати**.
+Потім натисніть **Надіслати зараз**, щоб поставити розсилку в чергу, або **Запланувати**. Час вказується в часовому поясі проєкту.
 
 ![Крок «Надсилання»: надіслати зараз або запланувати](/help-center-preview/_next/static/media/33bfc82d249aa8efe960ab31.10w6_lrozwh5w.png)
 
-**Надіслати зараз** ставить розсилку в чергу. **Запланувати** бере час у часовому поясі проєкту. Перед надсиланням натисніть **Перегляд**: тестове повідомлення прийде вам у Telegram.
+Кожна розсилка надсилається один раз, повтору за розкладом немає. Щоб повідомлення надходили самі за сценарієм, налаштуйте [автоматизацію](/uk/automations/how-to-set-up-automations/). Ще не готові надсилати? Натисніть **Зберегти і вийти**, чернетка залишиться в списку.
 
-2. Якщо поки не надсилаєте, натисніть **Зберегти і вийти**.
+## Як зрозуміти, що розсилка пішла
 
-## Як перевірити, що все працює
+У списку розсилок статус зміниться на **Відправлена**, а підписники побачать повідомлення в чаті з ботом. У колонці **Доставлено** «6 / 8» означає, що під фільтр підходили 8 людей і Telegram прийняв 6 повідомлень. Це не кількість тих, хто прочитав.
 
-У списку статус **Відправлена**. У колонці **Доставлено** «6 / 8» означає: 8 людей підходили під фільтр, Telegram прийняв 6 повідомлень. Це не «прочитано». **Клікнули** — відсоток тих, хто натиснув хоча б одну кнопку.
+**Клікнули** показує відсоток тих, хто натиснув хоча б одну кнопку. Переходи за посиланням у режимі напряму сюди не потрапляють.
 
 ![Список розсилок: статус, доставлено і клікнули](/help-center-preview/_next/static/media/480f1f830cf862577ebef860.3asxy8nxkpigu.png)
 
-## Змінити або скасувати
+## Як змінити або скасувати розсилку
 
-Заплановану скасуйте кнопкою **Скасувати**. Вона знову стане **Чернетка**, нічого не піде. Надіслану змінити не можна: натисніть **Дублювати**. **Видалити у підписників** можна 48 годин від початку надсилання. Після цього цифри статистики зникнуть. Якщо зупиняєте бота, спочатку скасуйте заплановані розсилки.
+Заплановану розсилку скасуйте кнопкою **Скасувати**: вона повернеться в **Чернетка**, і нічого не піде. Якщо збираєтеся зупинити бота, спершу скасуйте заплановані розсилки.
 
-## Обмеження
-
-- Лише особисте повідомлення в Telegram-боті. Не пошта, не канал і не вебплатформа.
-- Одна розсилка — одне надсилання. Повтору за розкладом немає.
-- Отримувачів по одному обрати не можна. Поставте тег і фільтр або напишіть одному в чат.
-- Посилання в режимі напряму кліки не рахують.
+Надіслану розсилку змінити не можна. Натисніть **Дублювати**, виправте копію й надішліть її. **Видалити у підписників** можна протягом 48 годин від початку надсилання, після цього цифри статистики зникнуть.
 
 ## Схожі статті
 
@@ -8599,9 +8576,7 @@ URL: /help-center-preview/uk/broadcasts/how-to-create-a-broadcast
 - [Як налаштувати автоматизацію](/uk/automations/how-to-set-up-automations/)
 - [Як додати співробітника](/uk/settings/how-to-add-an-employee/)
 
-## Не допомогло? Напишіть у підтримку
-
-Напишіть у [підтримку Zenedu](https://t.me/zenedusupportbot).
+Не допомогло? [Напишіть у підтримку](https://t.me/zenedusupportbot).
 
 # Розсилки
 URL: /help-center-preview/uk/broadcasts
@@ -16178,74 +16153,61 @@ URL: /help-center-preview/en/bots
 # How to create a broadcast
 URL: /help-center-preview/en/broadcasts/how-to-create-a-broadcast
 
-How to send a broadcast to subscribers of your Telegram bot.
+A broadcast is a message you send yourself to your bot's subscribers in Telegram. Use it to remind students that a new cohort starts, announce a new course, or share a discount.
 
-A broadcast is one message you send to your bot's subscribers yourself.
+The message arrives in the private chat with your bot, not by email, in a channel, or on the web platform. It takes a few minutes to prepare, and you can send it right away or at a time you choose.
 
-## Before you start
+### Open Broadcasts
 
-- You need the **Basic** plan, the **Pro** plan, or the trial.
-- The owner and an administrator can open it. An employee needs the permission **«Доступ к разделу «Рассылки»»**. [How to add an employee](/en/settings/how-to-add-an-employee/).
-- You need a connected bot and at least one active subscriber. [How to create and add a bot in Zenedu](/en/bots/how-to-create-and-add-a-bot-in-zenedu/).
+Go to **Marketing** → **Broadcasts** and click **New broadcast**. If the list is empty, the button is **Create broadcast**. Broadcasts are available on the **Basic** and **Pro** plans and during the trial.
 
-## Step 1. Content
-
-1. Open **Marketing** → **Broadcasts**.
+The owner and administrators see the section right away. An employee needs the **Access to the Broadcasts section** permission. If they don't have it, [grant it in the employee settings](/en/settings/how-to-add-an-employee/).
 
 ![Broadcasts in the Marketing menu](/help-center-preview/_next/static/media/7be7441b2f83aaa721217ada.2w66cqa4znb-3.png)
 
-2. Click **New broadcast**. The **New broadcast** wizard opens. In an empty list the button is **Create broadcast**.
+### Write the message
 
-![Create broadcast button in an empty list](/help-center-preview/_next/static/media/ffa07894d847150d80b00198.1su1284julq8e.png)
+On the **Content** step, fill in **Name** and **Text**. Text can be up to 4096 characters, or up to 1024 when a file is attached.
 
-3. On the **Content** step, fill in **Name** and **Text**. You need text or an attachment. Text is up to 4096 characters, or 1024 when it sits with an attachment.
+To attach a file, click **Add**: the bot opens, and you send the file to it from the same Telegram account. You can't upload a file in the cabinet itself.
 
 ![Content step: name, text, attachments, and buttons](/help-center-preview/_next/static/media/f71167336097dbab2ae7dbe8.01xnpjo6w9rxy.png)
 
-4. You cannot upload a file in the cabinet. Click **Add**: the bot opens, and you send the file from the same account.
+**Content protection** is off by default, and **Preview links** is on. Click **Save and continue**, and the broadcast is saved as a **Draft**.
 
-5. Click **Save and continue**. The broadcast becomes a **Draft**.
+### Choose recipients
 
-**Content protection** is off by default. **Preview links** is on.
+By default every active subscriber of the bot gets the message, except people who blocked it. The counter shows right away how many people will receive the broadcast.
 
-![Settings: content protection off, preview links on](/help-center-preview/_next/static/media/0545e346e5ecf5ec29b0707d.2dan18il7yymq.png)
-
-## Step 2. Recipients
-
-1. On the **Recipients** step, keep everyone or open **Filters**.
+To reach only part of your audience, open **Filters**. The easiest way is to tag the subscribers you need and filter by that tag. You can't pick people one by one, and for a single person it's easier to [write to them in the chat](/en/chats/how-to-send-a-message-to-a-specific-subscriber/).
 
 ![Recipients step: the counter and filters](/help-center-preview/_next/static/media/b8e54d78d7d9eed5747757e1.1y_z_1tuokt2z.png)
 
-By default every active subscriber gets the message. Someone who blocked the bot does not. The counter shows how many people will receive it. To narrow the list, add a tag and filter by it. You cannot pick people one by one.
+A broadcast needs a connected bot and at least one active subscriber. If you don't have a bot yet, [create and add one](/en/bots/how-to-create-and-add-a-bot-in-zenedu/). When the recipients are set, click **Save and continue**.
 
-2. Click **Save and continue**.
+### Send or schedule
 
-## Step 3. Send
+First click **Preview**: a test message arrives in your Telegram, so you see it the way subscribers will.
 
-1. On the **Send** step, click **Send now** or **Schedule**.
+Then click **Send now** to put the broadcast in the queue, or **Schedule**. The time is in the project's time zone.
 
 ![Send step: send now or schedule](/help-center-preview/_next/static/media/559319f7cf8af3059185b31a.30aa56iywe_hx.png)
 
-**Send now** puts the broadcast in the queue. **Schedule** uses the project time zone. Before you send, click **Preview**: a test message arrives in your Telegram.
+Each broadcast is sent once, and there is no repeat schedule. To send messages automatically in a scenario, set up an [automation](/en/automations/how-to-set-up-automations/). Not ready to send? Click **Save and exit**, and the draft stays in the list.
 
-2. If you are not sending yet, click **Save and exit**.
+## How to tell it was sent
 
-## How to check that it worked
+In the broadcast list the status changes to **Sent**, and subscribers see the message in the chat with your bot. In the **Delivered** column, "6 / 8" means 8 people matched the filter and Telegram accepted 6 messages. It is not the number of people who read it.
 
-In the list the status is **Sent**. In **Delivered**, "6 / 8" means 8 people matched the filter and Telegram accepted 6 messages. That is not "read". **Clicked** is the percentage of people who clicked at least one button.
+**Clicked** shows the percentage of people who clicked at least one button. Clicks on a link sent directly are not counted.
 
 ![Broadcast list: status, delivered, and clicked](/help-center-preview/_next/static/media/9faae36dc483201c1fa8ae3e.02vuxnf47j9z7.png)
 
-## Change or cancel
+## How to change or cancel a broadcast
 
-Cancel a scheduled broadcast with **Unschedule**. It becomes a **Draft** again, and nothing is sent. You cannot edit a sent broadcast: click **Duplicate**. **Delete from subscribers** is available for 48 hours from the start of sending. After that the statistic numbers are gone. If you stop the bot, cancel scheduled broadcasts first.
+Cancel a scheduled broadcast with **Unschedule**: it goes back to **Draft**, and nothing is sent. If you plan to stop the bot, cancel scheduled broadcasts first.
 
-## Limits
-
-- A personal message in the Telegram bot only. Not email, not a channel, and not the web platform.
-- One broadcast is one send. There is no repeat schedule.
-- You cannot pick recipients one by one. Add a tag and a filter, or write to one person in the chat.
-- A link sent directly is not counted in **Clicked**.
+You can't edit a broadcast after it's sent. Click **Duplicate**, fix the copy, and send it. **Delete from subscribers** is available for 48 hours from the start of sending, after which the statistics are gone.
 
 ## Related articles
 
@@ -16255,9 +16217,7 @@ Cancel a scheduled broadcast with **Unschedule**. It becomes a **Draft** again, 
 - [How to set up automations](/en/automations/how-to-set-up-automations/)
 - [How to add an employee](/en/settings/how-to-add-an-employee/)
 
-## Still stuck? Contact support
-
-Write to [Zenedu support](https://t.me/zenedusupportbot).
+Still stuck? [Contact support](https://t.me/zenedusupportbot).
 
 # Broadcasts
 URL: /help-center-preview/en/broadcasts
