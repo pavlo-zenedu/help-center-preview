@@ -30,7 +30,7 @@
 .kb-home-v2 .kbv2-title {
   margin: 0 0 12px; font-size: 40px !important; line-height: 1.1; letter-spacing: -0.02em; font-weight: 500; text-wrap: balance;
 }
-.kb-home-v2 .kb-home-intro > p { max-width: 560px; margin: 0 0 28px; color: var(--kbv2-muted); font-size: 16px; }
+.kb-home-v2 .kb-home-intro > p { max-width: 560px; margin: 12px 0 28px !important; color: var(--kbv2-muted); font-size: 16px; }
 
 .kb-home-v2 .kb-home-find { display: block !important; max-width: 560px; margin: 0; }
 .kb-home-v2 .kb-home-find .kb-catalog-link { display: none !important; }
@@ -60,7 +60,7 @@
 .kbv2-popular .kbv2-chip:hover { color: var(--kbv2-fg); }
 
 /* ---------- Section headings and spacing, as on Linear Docs ---------- */
-.kb-home-v2 .kb-task-home { margin-top: 40px; }
+.kb-home-v2 .kb-task-home { margin-top: 8px !important; }
 .kb-home-v2 .kb-task-home h2,
 .kbv2-help h2,
 .kbv2-sections h2 { font-size: 20px !important; font-weight: 500 !important; letter-spacing: -0.01em; margin-bottom: 16px !important; }
@@ -158,7 +158,7 @@
 @media (max-width: 767px) {
   .kb-home-v2 .kb-home-hero { padding: 24px 0 4px !important; }
   .kb-home-v2 .kbv2-title { font-size: 32px !important; }
-  .kb-home-v2 .kb-task-home { margin-top: 32px; }
+  .kb-home-v2 .kb-task-home { margin-top: 8px !important; }
   .kb-home-v2 .kbv2-help, .kb-home-v2 .kbv2-sections { margin-top: 40px !important; }
   .kb-home-v2 .kb-scenario-grid { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .kb-home-v2 .kb-task-card { flex-direction: row; gap: 12px; padding: 14px; }
