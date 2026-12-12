@@ -19,6 +19,6 @@ Choose a one-time payment for fixed-term or indefinite access. Use a subscriptio
 
 Open the link with a separate account, make a test purchase, and use the invitation to join. Check the order and access in the subscriber profile.
 
-For a subscription, [cancel from the bot menu](/en/students/cancel-subscription/). Cancellation stops future charges and keeps access open through the paid period. Use a short test period to check what happens when access expires. If a member also has access through another offer, check that offer’s expiration date.
+For a subscription, [cancel from the bot menu](/en/students/how-to-cancel-subscription/). Cancellation stops future charges and keeps access open through the paid period. Use a short test period to check what happens when access expires. If a member also has access through another offer, check that offer’s expiration date.
 
 If the invitation doesn’t arrive, [check the order and what the offer includes](/en/sales/orders/paid-no-access/).

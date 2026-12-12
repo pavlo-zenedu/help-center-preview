@@ -9,4 +9,4 @@ If a student can’t see a lesson, check access, sign-in, and the start date.
 
 ## If a student can’t see a lesson [#if-a-student-cant-see-a-lesson]
 
-If the course itself is missing, [check your access after payment](/en/students/access-after-payment/). If the lesson should already be open, send the course name and a screenshot to the author.
+If the course itself is missing, [check your access after payment](/en/students/paid-but-no-access/). If the lesson should already be open, send the course name and a screenshot to the author.

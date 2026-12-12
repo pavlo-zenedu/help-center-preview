@@ -32,7 +32,7 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 27:I[775459,["$4","$b","$c","$d","$e","$f","$10"],"TocRail"]
 28:I[897367,["$4"],"OutletBoundary"]
 :HL["/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css","style"]
-19:["$","$L18",null,{"href":"/uk/students/sign-in/","children":"інструкцію для входу"}]
+19:["$","$L18",null,{"href":"/uk/students/how-to-open-the-course-app/","children":"інструкцію для входу"}]
 1a:["$","$L27",null,{}]
 1b:["$","link","0",{"rel":"stylesheet","href":"/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css","precedence":"next"}]
 1c:["$","script","script-0",{"src":"/help-center-preview/_next/static/chunks/0ign8uxunlkea.js","async":true}]

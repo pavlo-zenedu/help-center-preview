@@ -4028,7 +4028,7 @@ URL: /help-center-preview/ru/guides/move-to-zenedu
 
 ## Сообщите остальным ученикам [#сообщите-остальным-ученикам]
 
-Когда пробная группа пройдёт проверку, отправьте остальным новую ссылку, дату перехода и [инструкцию по входу](/ru/students/sign-in/). Для подписчиков отдельно укажите, где теперь управлять продлением. Сохраните список проверенных материалов, выданных доступов и состояний оплат, чтобы разобрать обращения после переезда.
+Когда пробная группа пройдёт проверку, отправьте остальным новую ссылку, дату перехода и [инструкцию по входу](/ru/students/how-to-open-the-course-app/). Для подписчиков отдельно укажите, где теперь управлять продлением. Сохраните список проверенных материалов, выданных доступов и состояний оплат, чтобы разобрать обращения после переезда.
 
 # Как запустить новый поток
 URL: /help-center-preview/ru/guides/new-cohort
@@ -4105,7 +4105,7 @@ URL: /help-center-preview/ru/guides/paid-community
 
 Откройте ссылку с отдельного аккаунта, пройдите проверочную покупку и вступите по приглашению. В кабинете сверьте заказ и доступ в профиле подписчика.
 
-Для подписки проверьте [отмену в меню бота](/ru/students/cancel-subscription/). Будущие списания остановятся, а доступ сохранится до конца оплаченного периода. Проверьте окончание доступа отдельным коротким тестом. Если участник получил тот же ресурс по другому тарифу, проверьте и его срок действия.
+Для подписки проверьте [отмену в меню бота](/ru/students/how-to-cancel-subscription/). Будущие списания остановятся, а доступ сохранится до конца оплаченного периода. Проверьте окончание доступа отдельным коротким тестом. Если участник получил тот же ресурс по другому тарифу, проверьте и его срок действия.
 
 Если приглашение не пришло, [проверьте заказ и состав тарифа](/ru/sales/orders/paid-no-access/).
 
@@ -4218,7 +4218,7 @@ URL: /help-center-preview/ru/help
 
 ## Выберите, что произошло [#выберите-что-произошло]
 
-- **Оплата прошла, а курс не открылся.** Ученику поможет [проверка доступа после оплаты](/ru/students/access-after-payment/). Автору нужно [проверить заказ, состав тарифа и профиль подписчика](/ru/sales/orders/paid-no-access/). Если покупатель оплатил на другом сайте, [выдайте доступ по внешней оплате](/ru/sales/offers/access-after-external-payment/).
+- **Оплата прошла, а курс не открылся.** Ученику поможет [проверка доступа после оплаты](/ru/students/paid-but-no-access/). Автору нужно [проверить заказ, состав тарифа и профиль подписчика](/ru/sales/orders/paid-no-access/). Если покупатель оплатил на другом сайте, [выдайте доступ по внешней оплате](/ru/sales/offers/access-after-external-payment/).
 - **Курс виден, а урок закрыт.** Проверьте [дату старта и расписание уроков](/ru/students/open-first-lesson/).
 - **Шаг не пришёл в Telegram.** [Проверьте расписание и статус отправки](/ru/digital-products/steps/step-not-arriving/).
 - **Не получается оплатить платформу.** [Проверьте способ оплаты подписки Zenedu](/ru/zenedu-overview/zenedu-plans-and-pricing/#h_872c53f8f0). С вопросом об оплате курса обратитесь к его автору.
@@ -7266,28 +7266,6 @@ URL: /help-center-preview/ru/settings
 - [Как добавить сотрудника](/ru/settings/how-to-add-an-employee/)
 - [Как включить автоответ в нерабочее время](/ru/settings/how-to-enable-away-message/)
 
-# Получить доступ после оплаты
-URL: /help-center-preview/ru/students/access-after-payment
-
-Найдите приглашение, проверьте Telegram-аккаунт и сообщите автору, если курс не открылся.
-
-1. Проверьте, прошёл ли платёж. Найдите приглашение в почте, включая папку «Спам», или в чате с ботом.
-2. [Войдите](/ru/students/sign-in/) тем же Telegram-аккаунтом, на который оформляли доступ. Проверьте дату старта, если курс открывается позже.
-3. Если приглашения нет или курс не открылся, напишите автору. Укажите дату покупки, название курса, email из заказа и номер заказа, если он есть. Для этой проверки достаточно исходной оплаты.
-
-Если курс виден, а урок закрыт, [проверьте расписание урока](/ru/students/open-first-lesson/).
-
-# Отменить подписку на курс или клуб
-URL: /help-center-preview/ru/students/cancel-subscription
-
-Остановите будущие списания через Telegram-бота и проверьте дату окончания доступа.
-
-1. Откройте бота курса с Telegram-аккаунта, с которого оформляли подписку.
-2. Выберите команду **/subscriptions** в меню или отправьте её боту. Найдите нужную подписку и отмените её.
-3. Проверьте статус и дату окончания доступа. Будущие списания прекращаются, доступ остаётся до конца оплаченного периода.
-
-Если команда или подписка не отображается, напишите автору. Укажите название тарифа и аккаунт Telegram.
-
 # Я ученик
 URL: /help-center-preview/ru/students
 
@@ -7304,18 +7282,7 @@ URL: /help-center-preview/ru/students/open-first-lesson
 
 ## Если ученик не видит урок [#если-ученик-не-видит-урок]
 
-Если сам курс не виден, [проверьте доступ после оплаты](/ru/students/access-after-payment/). Если урок должен быть открыт, отправьте автору название курса и скриншот.
-
-# Войти в курс
-URL: /help-center-preview/ru/students/sign-in
-
-Откройте ссылку школы с аккаунта Telegram, на который выдан доступ.
-
-1. Откройте ссылку из письма, сообщения об оплате или приглашения. Если ссылки нет, запросите её у автора.
-2. Ссылка на бота откроется в Telegram. Нажмите **Старт**, если бот предлагает начать, и откройте приглашение или меню курса.
-3. Ссылка на веб-версию откроется в браузере. Выберите предложенный способ входа, подтвердите вход тем же Telegram-аккаунтом, которому выдали доступ, и вернитесь в браузер.
-
-[Откройте первый урок](/ru/students/open-first-lesson/). Если вы уже оплатили, но курс не виден, [проверьте доступ](/ru/students/access-after-payment/).
+Если сам курс не виден, [проверьте доступ после оплаты](/ru/students/paid-but-no-access/). Если урок должен быть открыт, отправьте автору название курса и скриншот.
 
 # Преимущества видеоплеера Telegram
 URL: /help-center-preview/ru/zenedu-overview/advantages-of-the-telegram-video-player
@@ -11896,7 +11863,7 @@ URL: /help-center-preview/uk/guides/move-to-zenedu
 
 ## Повідомте решту учнів [#повідомте-решту-учнів]
 
-Коли пробна група пройде перевірку, надішліть решті нове посилання, дату переходу й [інструкцію для входу](/uk/students/sign-in/). Для підписників окремо вкажіть, де тепер керувати продовженням. Збережіть список перевірених матеріалів, виданих доступів і станів оплат для звернень після переїзду.
+Коли пробна група пройде перевірку, надішліть решті нове посилання, дату переходу й [інструкцію для входу](/uk/students/how-to-open-the-course-app/). Для підписників окремо вкажіть, де тепер керувати продовженням. Збережіть список перевірених матеріалів, виданих доступів і станів оплат для звернень після переїзду.
 
 # Як запустити новий потік
 URL: /help-center-preview/uk/guides/new-cohort
@@ -11948,7 +11915,7 @@ URL: /help-center-preview/uk/guides/paid-community
 
 Відкрийте посилання з окремого акаунта, виконайте перевірочну покупку й приєднайтесь за запрошенням. У кабінеті звірте замовлення та доступ у профілі підписника.
 
-Для підписки перевірте [скасування в меню бота](/uk/students/cancel-subscription/). Майбутні списання припиняться, а доступ діятиме до кінця оплаченого періоду. Перевірте завершення доступу окремим коротким тестом. Якщо учасник отримав той самий ресурс за іншим тарифом, перевірте і його строк дії.
+Для підписки перевірте [скасування в меню бота](/uk/students/how-to-cancel-subscription/). Майбутні списання припиняться, а доступ діятиме до кінця оплаченого періоду. Перевірте завершення доступу окремим коротким тестом. Якщо учасник отримав той самий ресурс за іншим тарифом, перевірте і його строк дії.
 
 Якщо запрошення не надійшло, [перевірте замовлення й склад тарифу](/uk/sales/orders/paid-no-access/).
 
@@ -11959,7 +11926,7 @@ URL: /help-center-preview/uk/help
 
 ## Виберіть, що сталося [#виберіть-що-сталося]
 
-- **Оплата пройшла, а курс не відкрився.** Учневі допоможе [перевірка доступу після оплати](/uk/students/access-after-payment/). Автору варто [перевірити замовлення, склад тарифу й профіль підписника](/uk/sales/orders/paid-no-access/). Якщо покупець сплатив на іншому сайті, [видайте доступ після зовнішньої оплати](/uk/sales/offers/access-after-external-payment/).
+- **Оплата пройшла, а курс не відкрився.** Учневі допоможе [перевірка доступу після оплати](/uk/students/paid-but-no-access/). Автору варто [перевірити замовлення, склад тарифу й профіль підписника](/uk/sales/orders/paid-no-access/). Якщо покупець сплатив на іншому сайті, [видайте доступ після зовнішньої оплати](/uk/sales/offers/access-after-external-payment/).
 - **Курс видно, а урок закритий.** Перевірте [дату старту й розклад уроків](/uk/students/open-first-lesson/).
 - **Крок не надійшов у Telegram.** [Перевірте розклад і статус надсилання](/uk/digital-products/steps/step-not-arriving/).
 - **Не вдається оплатити платформу.** [Перевірте спосіб оплати підписки Zenedu](/uk/zenedu-overview/zenedu-plans-and-pricing/#h_561649496d). З питанням про оплату курсу зверніться до його автора.
@@ -14963,28 +14930,6 @@ URL: /help-center-preview/uk/settings
 - [Як додати співробітника](/uk/settings/how-to-add-an-employee/)
 - [Як увімкнути автовідповідь у неробочий час](/uk/settings/how-to-enable-away-message/)
 
-# Отримати доступ після оплати
-URL: /help-center-preview/uk/students/access-after-payment
-
-Знайдіть запрошення, перевірте акаунт Telegram і повідомте автору, якщо курс не відкрився.
-
-1. Перевірте, чи пройшла оплата. Знайдіть запрошення в пошті, зокрема в папці «Спам», або в чаті з ботом.
-2. [Увійдіть](/uk/students/sign-in/) тим самим акаунтом Telegram, на який оформлювали доступ. Перевірте дату старту, якщо курс відкривається пізніше.
-3. Якщо запрошення немає або курс не відкрився, напишіть автору. Вкажіть дату покупки, назву курсу, email із замовлення та номер замовлення, якщо він є. Для цієї перевірки достатньо початкової оплати.
-
-Якщо курс видно, а урок закритий, [перевірте розклад уроку](/uk/students/open-first-lesson/).
-
-# Скасувати підписку на курс або клуб
-URL: /help-center-preview/uk/students/cancel-subscription
-
-Зупиніть майбутні списання через Telegram-бота й перевірте дату завершення доступу.
-
-1. Відкрийте бота курсу з акаунта Telegram, з якого оформлювали підписку.
-2. Виберіть команду **/subscriptions** у меню або надішліть її боту. Знайдіть потрібну підписку й скасуйте її.
-3. Перевірте статус і дату завершення доступу. Майбутні списання припиняться, доступ залишиться до кінця оплаченого періоду.
-
-Якщо команди або підписки не видно, напишіть автору. Вкажіть назву тарифу й акаунт Telegram.
-
 # Я учень
 URL: /help-center-preview/uk/students
 
@@ -15001,18 +14946,7 @@ URL: /help-center-preview/uk/students/open-first-lesson
 
 ## Якщо учень не бачить урок [#якщо-учень-не-бачить-урок]
 
-Якщо самого курсу не видно, [перевірте доступ після оплати](/uk/students/access-after-payment/). Якщо урок мав відкритися, надішліть автору назву курсу й знімок екрана.
-
-# Увійти в курс
-URL: /help-center-preview/uk/students/sign-in
-
-Відкрийте посилання школи з акаунта Telegram, на який видано доступ.
-
-1. Відкрийте посилання з листа, повідомлення про оплату або запрошення. Якщо посилання немає, попросіть його в автора.
-2. Посилання на бота відкриється в Telegram. Натисніть **Старт**, якщо бот пропонує почати, і відкрийте запрошення або меню курсу.
-3. Посилання на вебверсію відкриється в браузері. Виберіть запропонований спосіб входу, підтвердьте вхід тим самим акаунтом Telegram, якому видали доступ, і поверніться в браузер.
-
-[Відкрийте перший урок](/uk/students/open-first-lesson/). Якщо ви вже оплатили, але курсу не видно, [перевірте доступ](/uk/students/access-after-payment/).
+Якщо самого курсу не видно, [перевірте доступ після оплати](/uk/students/paid-but-no-access/). Якщо урок мав відкритися, надішліть автору назву курсу й знімок екрана.
 
 # Переваги відеоплеєра Telegram
 URL: /help-center-preview/uk/zenedu-overview/advantages-of-the-telegram-video-player
@@ -19532,7 +19466,7 @@ Choose a small group with different arrangements, such as a one-time purchase an
 
 ## Notify the rest of the students [#notify-the-rest-of-the-students]
 
-After the pilot checks pass, send the new link, the changeover date, and [sign-in instructions](/en/students/sign-in/). Tell subscribers where to manage their renewals. Keep your record of verified materials, access, and payment statuses for questions after the move.
+After the pilot checks pass, send the new link, the changeover date, and [sign-in instructions](/en/students/how-to-open-the-course-app/). Tell subscribers where to manage their renewals. Keep your record of verified materials, access, and payment statuses for questions after the move.
 
 # How to start a new cohort
 URL: /help-center-preview/en/guides/new-cohort
@@ -19584,7 +19518,7 @@ Choose a one-time payment for fixed-term or indefinite access. Use a subscriptio
 
 Open the link with a separate account, make a test purchase, and use the invitation to join. Check the order and access in the subscriber profile.
 
-For a subscription, [cancel from the bot menu](/en/students/cancel-subscription/). Cancellation stops future charges and keeps access open through the paid period. Use a short test period to check what happens when access expires. If a member also has access through another offer, check that offer’s expiration date.
+For a subscription, [cancel from the bot menu](/en/students/how-to-cancel-subscription/). Cancellation stops future charges and keeps access open through the paid period. Use a short test period to check what happens when access expires. If a member also has access through another offer, check that offer’s expiration date.
 
 If the invitation doesn’t arrive, [check the order and what the offer includes](/en/sales/orders/paid-no-access/).
 
@@ -19595,7 +19529,7 @@ Check access, payments, and message delivery, or contact support.
 
 ## What happened? [#what-happened]
 
-- **Payment went through, but the course didn’t open.** Students can [check their access after payment](/en/students/access-after-payment/). Authors can [check the order, offer contents, and subscriber profile](/en/sales/orders/paid-no-access/). If the buyer paid on a different site, [grant access after external payment](/en/sales/offers/access-after-external-payment/).
+- **Payment went through, but the course didn’t open.** Students can [check their access after payment](/en/students/paid-but-no-access/). Authors can [check the order, offer contents, and subscriber profile](/en/sales/orders/paid-no-access/). If the buyer paid on a different site, [grant access after external payment](/en/sales/offers/access-after-external-payment/).
 - **The course appears, but a lesson is locked.** Check the [lesson schedule and start date](/en/students/open-first-lesson/).
 - **A Telegram step didn’t arrive.** [Check the schedule and delivery status](/en/digital-products/steps/step-not-arriving/).
 - **A payment for the Zenedu platform failed.** [Check your Zenedu subscription payment method](/en/zenedu-overview/zenedu-plans-and-pricing/#h_e6fdbdcf68). For questions about a course payment, contact the course author.
@@ -22306,28 +22240,6 @@ URL: /help-center-preview/en/settings
 - [How to add an employee](/en/settings/how-to-add-an-employee/)
 - [How to enable "Away message"](/en/settings/how-to-enable-away-message/)
 
-# Get access after payment
-URL: /help-center-preview/en/students/access-after-payment
-
-Find the invitation, check your Telegram account, and contact the author if the course is missing.
-
-1. Confirm the payment went through. Look for an invitation in your email, including spam, or in your chat with the bot.
-2. [Sign in](/en/students/sign-in/) with the Telegram account you used to get access. Check the start date if the course opens later.
-3. If you can’t find the invitation or open the course, contact the author with the purchase date, course name, email used to order, and order number if you have one. Use your original payment for this check.
-
-If you can see the course and the lesson is locked, [check when the lesson opens](/en/students/open-first-lesson/).
-
-# Cancel a course or club subscription
-URL: /help-center-preview/en/students/cancel-subscription
-
-Stop future charges in the Telegram bot and check when access ends.
-
-1. Open the course bot with the Telegram account you used to subscribe.
-2. Select **/subscriptions** in the menu or send it as a message. Find the subscription and cancel it.
-3. Check the subscription status and access expiration date. Future charges stop and your access continues until the end of the paid period.
-
-If you can’t find the command or subscription, contact the author with the offer name and your Telegram account.
-
 # I'm a student
 URL: /help-center-preview/en/students
 
@@ -22344,18 +22256,7 @@ If a student can’t see a lesson, check access, sign-in, and the start date.
 
 ## If a student can’t see a lesson [#if-a-student-cant-see-a-lesson]
 
-If the course itself is missing, [check your access after payment](/en/students/access-after-payment/). If the lesson should already be open, send the course name and a screenshot to the author.
-
-# Sign in to your course
-URL: /help-center-preview/en/students/sign-in
-
-Open the school’s link with the Telegram account that received access.
-
-1. Open the link from your email, confirmation message, or course invitation. Ask the author for a link if you don’t have one.
-2. A bot link opens in Telegram. Tap **Start** if the bot prompts you, then open the invitation or course menu.
-3. A web link opens in your browser. Choose an available sign-in option, confirm with the same Telegram account that received access, then return to the browser.
-
-[Open your first lesson](/en/students/open-first-lesson/). If you’ve paid and the course is missing, [check your access](/en/students/access-after-payment/).
+If the course itself is missing, [check your access after payment](/en/students/paid-but-no-access/). If the lesson should already be open, send the course name and a screenshot to the author.
 
 # Advantages of the Telegram video player
 URL: /help-center-preview/en/zenedu-overview/advantages-of-the-telegram-video-player
