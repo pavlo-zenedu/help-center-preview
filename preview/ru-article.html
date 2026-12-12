@@ -1,4 +1,159 @@
-<!DOCTYPE html><html class="sLJoNW_variable"><head><link id="kb-home-ui-css" rel="stylesheet" href="https://cdn.jsdelivr.net/gh/pavlo-zenedu/help-center-preview@f3175f4b7f345703ffa24dd667f327e054f41d19/assets/home-ui.css"/><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2" as="font" crossorigin="" type="font/woff2"/><link rel="preload" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/media/76b70a1dbe058eb5-s.p.1y4-pdgsjb-pw.woff2" as="font" crossorigin="" type="font/woff2"/><link rel="preload" as="image" href="https://cdn.jsdelivr.net/gh/pavlo-zenedu/help-center-preview@f3175f4b7f345703ffa24dd667f327e054f41d19/assets/img/logo.svg"/><link rel="preload" as="image" href="https://cdn.jsdelivr.net/gh/pavlo-zenedu/help-center-preview@f3175f4b7f345703ffa24dd667f327e054f41d19/assets/img/logo-white.svg"/><link rel="preload" as="image" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/media/f8b98042bc090f62e530ad09.3te6sm5n70_8e.png"/><link rel="preload" as="image" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/media/d2729467c344be9a859ef76a.2b0hv2irqnwg9.png"/><link rel="preload" as="image" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/media/d14ac121b6482396062eb598.1j8mwic-e1hc3.png"/><link rel="preload" as="image" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/media/d0cb8c5bd6247dffefa771bb.3mc850xr45rqi.png"/><link rel="preload" as="image" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/media/c4a35c018271ed5fb97b1993.33dm10-0lg8hb.png"/><link rel="preload" as="image" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/media/758c23be9a42d62c2ce730c3.1arzm4bady_l6.png"/><link rel="preload" as="image" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/media/29375a8dc0ec6d46cd97ad65.2-77utgwg97nq.png"/><link rel="stylesheet" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/chunks/42urjcw9083l5.css" data-precedence="next"/><link rel="stylesheet" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/chunks/29aplpmgypggf.css" data-precedence="next"/><link rel="stylesheet" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css" data-precedence="next"/><style data-precedence="base-ui:low" data-href="base-ui-disable-scrollbar">.base-ui-disable-scrollbar{scrollbar-width:none}.base-ui-disable-scrollbar::-webkit-scrollbar{display:none}</style><link rel="preload" as="script" fetchPriority="low" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/chunks/3uh0otvl5rml7.js"/><meta name="kb-commit" content="e50b3231946f6720cb1aed4dbee02a063884756d"/><meta name="next-size-adjust" content=""/><title>Как создать рассылку</title><meta name="description" content="Как отправить рассылку подписчикам бота в Telegram."/><meta property="og:description" content="Как отправить рассылку подписчикам бота в Telegram."/><meta name="twitter:description" content="Как отправить рассылку подписчикам бота в Telegram."/><link rel="manifest" href="/help-center-preview/manifest.webmanifest"/><meta name="robots" content="noindex, nofollow"/><link rel="alternate" type="text/markdown" href="https://pavlo-zenedu.github.io/help-center-preview/llms.mdx/ru/broadcasts/how-to-create-a-broadcast.md"/><meta property="og:title" content="Как создать рассылку"/><meta property="og:locale" content="ru_RU"/><meta property="og:image" content="https://pavlo-zenedu.github.io/help-center-preview/og/ru/broadcasts/how-to-create-a-broadcast.png"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="Как создать рассылку"/><meta property="og:type" content="article"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Как создать рассылку"/><meta name="twitter:image" content="https://pavlo-zenedu.github.io/help-center-preview/og/ru/broadcasts/how-to-create-a-broadcast.png"/><meta name="twitter:image:alt" content="Как создать рассылку"/><meta name="twitter:image:width" content="1200"/><meta name="twitter:image:height" content="630"/><link rel="icon" href="/help-center-preview/favicon.svg" type="image/svg+xml"/><link rel="icon" href="/help-center-preview/favicon.ico" sizes="48x48"/><link rel="apple-touch-icon" href="/help-center-preview/favicon-180.png" sizes="180x180" type="image/png"/><style>#nd-page-panel>header{background-color:#fff;background-color:oklch(1 0 0)}
+<!DOCTYPE html><html class="sLJoNW_variable"><head><style id="kb-home-ui-css">/* New home page layout (/ru/, /uk/, /en/). Applied by home-ui.js, which adds .kb-home-v2 to the home page.
+   Colors come from the Fumadocs theme variables, so light and dark themes follow the site. */
+
+.kb-home-v2 {
+  --kbv2-fg: var(--color-fd-foreground);
+  --kbv2-muted: var(--color-fd-muted-foreground);
+  --kbv2-border: var(--color-fd-border);
+  --kbv2-card: var(--color-fd-card);
+  --kbv2-soft: var(--color-fd-muted);
+  --kbv2-btn: var(--color-fd-foreground);
+  --kbv2-btn-fg: var(--color-fd-background);
+  --kbv2-shadow: 0 1px 2px rgb(0 0 0 / .04), 0 8px 24px rgb(0 0 0 / .06);
+}
+.dark .kb-home-v2 { --kbv2-shadow: 0 1px 2px rgb(0 0 0 / .4), 0 8px 24px rgb(0 0 0 / .4); }
+
+/* ---------- Top: a plain heading and a normal search field, no backdrop ---------- */
+.kb-home-v2 .kb-home-hero {
+  grid-template-columns: minmax(0, 1fr) !important;
+  padding: 8px 0 8px !important;
+  border: 0 !important; border-radius: 0 !important; background: none !important;
+  text-align: left;
+}
+.kb-home-v2 .kb-home-hero::before { display: none !important; }
+.kb-home-v2 .kb-home-resources { display: none !important; }
+.kb-home-v2 .kb-home-intro { width: 100%; max-width: 640px; margin: 0; }
+.kb-home-v2 .kb-home-intro > h1:not(.kbv2-title) { display: none !important; }
+.kb-home-v2 .kbv2-title {
+  margin: 0 0 8px; font-size: 32px; line-height: 1.15; letter-spacing: -0.015em; font-weight: 600; text-wrap: balance;
+}
+.kb-home-v2 .kb-home-intro > p { max-width: 560px; margin: 0 0 20px; color: var(--kbv2-muted); font-size: 16px; }
+
+.kb-home-v2 .kb-home-find { display: block !important; max-width: 560px; margin: 0; }
+.kb-home-v2 .kb-home-find .kb-catalog-link { display: none !important; }
+.kb-home-v2 .kb-home-search {
+  display: flex !important; align-items: center; gap: 10px;
+  width: 100% !important; height: 44px !important; padding: 0 8px 0 14px !important;
+  border-radius: 10px !important; border-color: var(--kbv2-border) !important;
+  background: var(--kbv2-card) !important; box-shadow: none !important;
+  font-size: 15px !important; text-align: left; cursor: text;
+  transition: border-color .15s;
+}
+.kb-home-v2 .kb-home-search:hover { border-color: var(--kbv2-muted) !important; }
+.kb-home-v2 .kb-home-search > span:first-of-type { flex: 1; min-width: 0; color: var(--kbv2-muted); }
+.kbv2-kbd {
+  flex: none; font: 500 12px/1 var(--font-sans, inherit); color: var(--kbv2-muted);
+  padding: 5px 7px; border-radius: 6px; border: 1px solid var(--kbv2-border); background: var(--kbv2-soft);
+}
+
+.kbv2-popular { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; }
+.kbv2-popular > span { color: var(--kbv2-muted); font-size: 13px; margin-right: 2px; }
+.kbv2-chip {
+  display: inline-flex; align-items: center; height: 30px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--kbv2-border);
+  background: var(--kbv2-card); color: var(--kbv2-fg); font-size: 13px; cursor: pointer; white-space: nowrap; text-decoration: none;
+}
+.kbv2-chip:hover { background: var(--kbv2-soft); }
+
+/* ---------- "Как настроить": link next to the heading ---------- */
+.kb-home-v2 section[aria-labelledby="home-guides"] {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; column-gap: 16px;
+}
+.kb-home-v2 section[aria-labelledby="home-guides"] > * { grid-column: 1 / -1; }
+.kb-home-v2 section[aria-labelledby="home-guides"] > #home-guides { grid-column: 1; }
+.kb-home-v2 section[aria-labelledby="home-guides"] > .kbv2-all { grid-column: 2; grid-row: 1; }
+.kb-home-v2 section[aria-labelledby="home-guides"] > div.kb-all-guides { display: none !important; }
+.kbv2-all a {
+  display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 500; color: var(--kbv2-muted);
+}
+.kbv2-all a:hover { color: var(--kbv2-fg); }
+
+/* ---------- "Нужна помощь?" ---------- */
+.kb-home-v2 .kb-shortcuts,
+.kb-home-v2 .kb-home-cta { display: none !important; }
+
+.kbv2-help { margin-top: 20px; }
+.kbv2-help h2 {
+  margin: 0 0 14px; font-family: "TT Travels Text", var(--font-sans, inherit); font-weight: 600; font-size: 18px; line-height: 1.5;
+}
+.kbv2-help-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.kbv2-community { margin: 16px 0 0; color: var(--kbv2-muted); font-size: 14px; }
+.kbv2-community a { color: var(--kbv2-fg); font-weight: 500; text-decoration: underline; text-decoration-color: var(--kbv2-border); text-underline-offset: 3px; }
+.kbv2-community a:hover { text-decoration-color: currentColor; }
+
+.kbv2-card {
+  position: relative; display: flex; flex-direction: column; padding: 16px 16px 18px;
+  border: 1px solid var(--kbv2-border); border-radius: 12px; background: var(--kbv2-card); color: var(--kbv2-fg);
+  transition: border-color .15s, box-shadow .15s;
+}
+.kbv2-card:hover { border-color: var(--kbv2-muted); box-shadow: var(--kbv2-shadow); }
+.kbv2-card .kbv2-row { display: flex; gap: 14px; padding-right: 26px; color: inherit; text-decoration: none; }
+.kbv2-card .kbv2-row::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
+.kbv2-card .kbv2-ic {
+  display: grid; place-items: center; flex: none; width: 36px; height: 36px; border-radius: 10px;
+  border: 1px solid var(--kbv2-border); background: var(--kbv2-soft);
+}
+.kbv2-card strong { display: block; margin-bottom: 4px; font-size: 15px; font-weight: 600; line-height: 1.35; }
+.kbv2-card .kbv2-desc { display: block; font-size: 14px; line-height: 1.5; color: var(--kbv2-muted); }
+.kbv2-card .kbv2-arrow { position: absolute; top: 18px; right: 16px; color: var(--kbv2-muted); transition: transform .15s, color .15s; }
+.kbv2-card:hover .kbv2-arrow { transform: translateX(2px); color: var(--kbv2-fg); }
+.kbv2-actions {
+  position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding: 16px 0 0 50px;
+}
+.kbv2-actions .kbv2-chip { display: inline-flex; align-items: center; text-decoration: none; }
+.kbv2-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 34px; padding: 0 14px;
+  border-radius: 8px; background: var(--kbv2-btn); color: var(--kbv2-btn-fg); font-size: 14px; font-weight: 500;
+  text-decoration: none; white-space: nowrap;
+}
+.kbv2-btn:hover { opacity: .88; }
+
+/* ---------- Sections: phones only, where the sidebar is behind the menu button ---------- */
+.kbv2-sections { display: none; }
+.kbv2-sections h2 {
+  margin: 0 0 14px; font-family: "TT Travels Text", var(--font-sans, inherit); font-weight: 600; font-size: 18px; line-height: 1.5;
+}
+.kbv2-section-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+.kbv2-section {
+  display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; border-radius: 12px;
+  border: 1px solid var(--kbv2-border); background: var(--kbv2-card); color: var(--kbv2-fg); text-decoration: none;
+}
+.kbv2-section:hover { border-color: var(--kbv2-muted); }
+.kbv2-section .kbv2-ic {
+  display: grid; place-items: center; flex: none; width: 32px; height: 32px; border-radius: 9px;
+  border: 1px solid var(--kbv2-border); background: var(--kbv2-soft);
+}
+.kbv2-section .kbv2-ic svg { width: 16px; height: 16px; }
+.kbv2-section strong { display: block; margin-bottom: 2px; font-size: 15px; font-weight: 600; line-height: 1.35; }
+.kbv2-section .kbv2-desc { display: block; font-size: 13px; line-height: 1.45; color: var(--kbv2-muted); }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 767px) {
+  .kb-home-v2 .kb-home-hero { padding: 4px 0 4px !important; }
+  .kb-home-v2 .kbv2-title { font-size: 26px; }
+  .kb-home-v2 .kb-home-intro > p { font-size: 15px; margin-bottom: 16px; }
+  .kbv2-kbd { display: none; }
+  .kbv2-popular { display: none; }
+  .kbv2-sections { display: block; margin-top: 8px; }
+  .kbv2-help-grid { grid-template-columns: minmax(0, 1fr); }
+  .kbv2-actions { padding-left: 0; }
+  .kbv2-actions .kbv2-btn { flex: 1; height: 40px; }
+}
+
+/* ---------- Menu (every page) ----------
+   «Все функции» repeats the «Функции» list right under it, and the phone menu repeated the
+   theme switch and the close button that the top bar already has. */
+#nd-sidebar a[href$="/functions/"],
+#nd-sidebar-mobile a[href$="/functions/"],
+#nd-sidebar-mobile [data-theme-toggle],
+#nd-sidebar-mobile button[aria-controls="nd-sidebar-mobile"] { display: none !important; }
+
+/* ---------- Screenshots (every page) ----------
+   A thin, barely visible edge so a white screenshot does not melt into the page. */
+img.kb-shot-img {
+  border: 1px solid color-mix(in oklab, var(--color-fd-foreground) 9%, transparent) !important;
+  border-radius: 10px;
+}
+</style><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2" as="font" crossorigin="" type="font/woff2"/><link rel="preload" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/media/76b70a1dbe058eb5-s.p.1y4-pdgsjb-pw.woff2" as="font" crossorigin="" type="font/woff2"/><link rel="preload" as="image" href="https://pavlo-zenedu.github.io/help-center-preview/assets/img/logo.svg"/><link rel="preload" as="image" href="https://pavlo-zenedu.github.io/help-center-preview/assets/img/logo-white.svg"/><link rel="preload" as="image" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/media/f8b98042bc090f62e530ad09.3te6sm5n70_8e.png"/><link rel="preload" as="image" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/media/d2729467c344be9a859ef76a.2b0hv2irqnwg9.png"/><link rel="preload" as="image" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/media/d14ac121b6482396062eb598.1j8mwic-e1hc3.png"/><link rel="preload" as="image" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/media/d0cb8c5bd6247dffefa771bb.3mc850xr45rqi.png"/><link rel="preload" as="image" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/media/c4a35c018271ed5fb97b1993.33dm10-0lg8hb.png"/><link rel="preload" as="image" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/media/758c23be9a42d62c2ce730c3.1arzm4bady_l6.png"/><link rel="preload" as="image" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/media/29375a8dc0ec6d46cd97ad65.2-77utgwg97nq.png"/><link rel="stylesheet" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/chunks/42urjcw9083l5.css" data-precedence="next"/><link rel="stylesheet" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/chunks/29aplpmgypggf.css" data-precedence="next"/><link rel="stylesheet" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/chunks/0iaxnelvtqw2u.css" data-precedence="next"/><style data-precedence="base-ui:low" data-href="base-ui-disable-scrollbar">.base-ui-disable-scrollbar{scrollbar-width:none}.base-ui-disable-scrollbar::-webkit-scrollbar{display:none}</style><link rel="preload" as="script" fetchPriority="low" href="https://pavlo-zenedu.github.io/help-center-preview/_next/static/chunks/3uh0otvl5rml7.js"/><meta name="kb-commit" content="e50b3231946f6720cb1aed4dbee02a063884756d"/><meta name="next-size-adjust" content=""/><title>Как создать рассылку</title><meta name="description" content="Как отправить рассылку подписчикам бота в Telegram."/><meta property="og:description" content="Как отправить рассылку подписчикам бота в Telegram."/><meta name="twitter:description" content="Как отправить рассылку подписчикам бота в Telegram."/><link rel="manifest" href="/help-center-preview/manifest.webmanifest"/><meta name="robots" content="noindex, nofollow"/><link rel="alternate" type="text/markdown" href="https://pavlo-zenedu.github.io/help-center-preview/llms.mdx/ru/broadcasts/how-to-create-a-broadcast.md"/><meta property="og:title" content="Как создать рассылку"/><meta property="og:locale" content="ru_RU"/><meta property="og:image" content="https://pavlo-zenedu.github.io/help-center-preview/og/ru/broadcasts/how-to-create-a-broadcast.png"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="Как создать рассылку"/><meta property="og:type" content="article"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Как создать рассылку"/><meta name="twitter:image" content="https://pavlo-zenedu.github.io/help-center-preview/og/ru/broadcasts/how-to-create-a-broadcast.png"/><meta name="twitter:image:alt" content="Как создать рассылку"/><meta name="twitter:image:width" content="1200"/><meta name="twitter:image:height" content="630"/><link rel="icon" href="/help-center-preview/favicon.svg" type="image/svg+xml"/><link rel="icon" href="/help-center-preview/favicon.ico" sizes="48x48"/><link rel="apple-touch-icon" href="/help-center-preview/favicon-180.png" sizes="180x180" type="image/png"/><style>#nd-page-panel>header{background-color:#fff;background-color:oklch(1 0 0)}
 html.dark #nd-page-panel>header{background-color:#18181b;background-color:oklch(0.141 0.005 285.823)}
 #nd-page-panel>header [data-kb-search="field"],#nd-page-panel>header [data-kb-search="compact"]{background-color:#fff;background-color:oklch(1 0 0)}
 html.dark #nd-page-panel>header [data-kb-search="field"],html.dark #nd-page-panel>header [data-kb-search="compact"]{background-color:#18181b;background-color:oklch(0.141 0.005 285.823)}
@@ -8,7 +163,7 @@ html.dark #nd-page-panel>header a[class*="border"],html.dark #nd-subnav a[class*
 html.dark #nd-sidebar [data-active="true"],html.dark #nd-sidebar div.absolute[aria-hidden="true"]{background-color:#27272a;background-color:oklch(0.2688 0.0034 286.171);color:#fff}
 #nd-toc svg,#nd-toc div.absolute{display:none!important}</style></head><body><div hidden=""><!--$--><!--/$--></div><!--$--><div data-closed="" role="presentation" hidden="" style="user-select:none;-webkit-user-select:none" class="fixed inset-0 z-50 backdrop-blur-xs data-open:animate-fd-fade-in data-closed:animate-fd-fade-out kb-search-overlay bg-black/10 duration-150 supports-backdrop-filter:backdrop-blur-xs data-open:animate-in data-open:fade-in-0 data-closed:animate-out data-closed:fade-out-0"></div><!--/$--><div id="fd-spacious-layout" class="relative grid min-h-(--fd-layout-height) bg-fd-card transition-[grid-template-columns] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none [--fd-layout-height:calc(100dvh-var(--fd-banner-height,0px))] [--fd-header-height:--spacing(14)] [--fd-page-width:760px] [--fd-sidebar-width:0px] [--fd-sidebar-col:var(--fd-sidebar-width)] [--fd-toc-width:0px] max-md:[--fd-docs-row-3:calc(var(--fd-banner-height,0px)+var(--fd-header-height)+var(--fd-toc-popover-height,0px))] md:[--fd-docs-row-3:calc(var(--fd-banner-height,0px)+--spacing(2)+1px+var(--fd-header-height))] md:[--fd-docs-height:calc(100dvh---spacing(2)-1px)]" style="grid-template:&quot;sidebar header right&quot; auto
 &quot;sidebar toc-popover right&quot; var(--fd-toc-popover-height, 0px)
-&quot;sidebar main right&quot; 1fr / var(--fd-sidebar-col) minmax(0, 1fr) auto"><a href="#nd-page" class="inline-flex items-center justify-center p-2 text-sm font-medium transition-colors duration-100 disabled:pointer-events-none disabled:opacity-50 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-fd-ring border bg-fd-secondary text-fd-secondary-foreground hover:bg-fd-accent hover:text-fd-accent-foreground fixed top-2 start-2 z-50 rounded-lg px-3 shadow-lg not-focus-visible:sr-only">Перейти к содержимому</a><aside id="nd-sidebar" data-collapsed="false" class="[grid-area:sidebar] sticky top-(--fd-banner-height,0px) z-20 flex h-(--fd-layout-height) overflow-clip text-sm md:layout:[--fd-sidebar-width:268px] max-md:hidden"><div class="flex flex-col shrink-0 w-(--fd-sidebar-width) transition-[opacity,translate] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none"><div class="flex items-center gap-2 h-(--fd-header-height) my-2 ps-5.5 pe-3"><a class="inline-flex items-center gap-2 min-w-0 me-auto text-[0.9375rem] font-semibold" href="/help-center-preview/ru/"><span class="flex items-center"><img src="https://cdn.jsdelivr.net/gh/pavlo-zenedu/help-center-preview@f3175f4b7f345703ffa24dd667f327e054f41d19/assets/img/logo.svg" alt="Zenedu" class="h-5 w-auto dark:hidden"/><img src="https://cdn.jsdelivr.net/gh/pavlo-zenedu/help-center-preview@f3175f4b7f345703ffa24dd667f327e054f41d19/assets/img/logo-white.svg" alt="Zenedu" class="hidden h-5 w-auto dark:block"/></span></a><button type="button" aria-label="Свернуть меню" aria-controls="nd-sidebar" aria-expanded="true" data-collapsed="false" class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors duration-100 disabled:pointer-events-none disabled:opacity-50 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-fd-ring hover:bg-fd-accent hover:text-fd-accent-foreground p-1.5 [&amp;_svg]:size-4.5 size-8 text-fd-muted-foreground"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-panel-left lucide-sidebar" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M9 3v18"></path></svg></button></div><div class="flex flex-col gap-2 px-3 empty:hidden"><button type="button" tabindex="0" data-base-ui-click-trigger="" id="base-ui-_R_2ilabtb_" aria-haspopup="dialog" aria-expanded="false" data-search-full="" class="inline-flex items-center border bg-fd-secondary/50 p-1.5 text-sm text-fd-muted-foreground transition-colors hover:bg-fd-accent hover:text-fd-accent-foreground h-10 gap-3 rounded-xl ps-[calc(--spacing(2.5)-1px)] pe-2 [&amp;_svg]:shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search size-4" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg>Поиск<div class="ms-auto inline-flex gap-0.5"><kbd class="rounded-md border bg-fd-background px-1.5">⌘</kbd><kbd class="rounded-md border bg-fd-background px-1.5">K</kbd></div></button></div><div role="presentation" style="position:relative;--scroll-area-corner-height:0px;--scroll-area-corner-width:0px" class="min-h-0 flex-1 mt-2"><div data-id="base-ui-_R_qlabtb_-viewport" tabindex="-1" class="size-full overscroll-contain px-3 pt-4 pb-8 mask-t-from-[calc(100%-16px)] mask-b-from-[calc(100%-32px)] base-ui-disable-scrollbar" style="overflow:scroll"><div role="presentation" style="min-width:fit-content" class="relative flex flex-col"><div aria-hidden="true" class="absolute top-0 left-0 py-0.5 rounded-lg bg-fd-accent/60 bg-clip-content opacity-0 pointer-events-none transition-opacity duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:transition-[translate,width,height,opacity]"></div><div class="flex flex-col"><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/guides/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-route kb-nav-icon" aria-hidden="true"><path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15"></path><circle cx="18" cy="19" r="3"></circle><circle cx="6" cy="5" r="3"></circle></svg>Как настроить<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/students/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap kb-nav-icon" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg>Я ученик<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground" href="/help-center-preview/ru/functions/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open kb-nav-icon" aria-hidden="true"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"></path></svg>Все функции</a><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground" href="/help-center-preview/ru/help/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-life-buoy kb-nav-icon" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m4.93 4.93 4.24 4.24"></path><path d="m14.83 9.17 4.24-4.24"></path><path d="m14.83 14.83 4.24 4.24"></path><path d="m9.17 14.83-4.24 4.24"></path><circle cx="12" cy="12" r="4"></circle></svg>Решить проблему</a><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/zenedu-overview/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open kb-nav-icon" aria-hidden="true"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"></path></svg>О Zenedu<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/get-started/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rocket kb-nav-icon" aria-hidden="true"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"></path><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"></path></svg>Начало работы<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/bots/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bot kb-nav-icon" aria-hidden="true"><path d="M12 8V4H8"></path><rect width="16" height="12" x="4" y="8" rx="2"></rect><path d="M2 14h2"></path><path d="M20 14h2"></path><path d="M15 13v2"></path><path d="M9 13v2"></path></svg>Боты<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/mini-app/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-smartphone kb-nav-icon" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg>Приложение<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/digital-products/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-package kb-nav-icon" aria-hidden="true"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"></path><path d="M12 22V12"></path><polyline points="3.29 7 12 12 20.71 7"></polyline><path d="m7.5 4.27 9 5.15"></path></svg>Цифровые продукты<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/chanels-groups/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users kb-nav-icon" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg>Каналы и группы<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/funnels/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-funnel lucide-filter kb-nav-icon" aria-hidden="true"><path d="M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z"></path></svg>Воронки<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-open=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/broadcasts/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-megaphone kb-nav-icon" aria-hidden="true"><path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"></path><path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14"></path><path d="M8 6v8"></path></svg>Рассылки<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a><div data-open="" id="base-ui-_R_1jdqlabtb_" style="--collapsible-panel-height:auto;--collapsible-panel-width:auto;animation-name:none" class="overflow-hidden [&amp;[hidden]:not([hidden=&#x27;until-found&#x27;])]:hidden h-(--collapsible-panel-height) transition-[height,opacity] data-starting-style:opacity-0 data-starting-style:h-0 data-ending-style:h-0 data-ending-style:opacity-0 relative flex flex-col ms-3 ps-1"><span class="absolute start-0 inset-y-1 w-px bg-fd-border"></span><a data-active="true" aria-current="page" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-fd-primary/10 text-fd-primary" href="/help-center-preview/ru/broadcasts/how-to-create-a-broadcast/"><span class="absolute -start-1 inset-y-2 w-px bg-fd-primary"></span>Как создать рассылку</a></div></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/affiliates/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-handshake kb-nav-icon" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"></path><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"></path><path d="m21 3 1 11h-2"></path><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"></path><path d="M3 4h8"></path></svg>Партнёрка<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/automations/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-workflow kb-nav-icon" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2"></rect><path d="M7 11v4a2 2 0 0 0 2 2h4"></path><rect width="8" height="8" x="13" y="13" rx="2"></rect></svg>Автоматизации<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/sales/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-dollar-sign kb-nav-icon" aria-hidden="true"><path d="M12 3v18"></path><path d="M17 5H9.5a1 1 0 0 0 0 7h5a1 1 0 0 1 0 7H6"></path></svg>Продажи<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/zenedu-web/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe kb-nav-icon" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>Zenedu Web<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/audience/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user kb-nav-icon" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>Аудитория<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/chats/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle kb-nav-icon" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg>Чаты<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/integrations/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-webhook kb-nav-icon" aria-hidden="true"><path d="M18 16.98h-5.99c-1.1 0-1.95.94-2.48 1.9A4 4 0 0 1 2 17c.01-.7.2-1.4.57-2"></path><path d="m6 17 3.13-5.78c.53-.97.1-2.18-.5-3.1a4 4 0 1 1 6.89-4.06"></path><path d="m12 6 3.13 5.73C15.66 12.7 16.9 13 18 13a4 4 0 0 1 0 8"></path></svg>Интеграции<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/settings/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings kb-nav-icon" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path><circle cx="12" cy="12" r="3"></circle></svg>Настройки<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div></div></div></div></div></div></aside><header id="nd-subnav" class="sticky top-(--fd-banner-height,0px) z-30 flex h-(--fd-header-height) items-center gap-1 bg-fd-card ps-3 pe-2 [grid-area:header] md:hidden "><a href="/help-center-preview/ru/" class="me-auto inline-flex min-w-0 items-center"><img src="https://cdn.jsdelivr.net/gh/pavlo-zenedu/help-center-preview@f3175f4b7f345703ffa24dd667f327e054f41d19/assets/img/logo.svg" alt="Zenedu" class="h-5 w-auto dark:hidden"/><img src="https://cdn.jsdelivr.net/gh/pavlo-zenedu/help-center-preview@f3175f4b7f345703ffa24dd667f327e054f41d19/assets/img/logo-white.svg" alt="Zenedu" class="hidden h-5 w-auto dark:block"/></a><button type="button" tabindex="0" data-base-ui-click-trigger="" id="base-ui-_R_jlabtb_" aria-haspopup="dialog" aria-expanded="false" aria-label="Поиск" data-kb-search="icon" class="inline-flex size-9 shrink-0 cursor-pointer items-center justify-center rounded-md border border-fd-border bg-transparent text-fd-foreground transition-colors hover:bg-fd-accent"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search size-4" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg></button><button type="button" aria-label="Тема" data-kb-theme="" class="relative inline-flex size-9 cursor-pointer items-center justify-center rounded-md text-fd-foreground transition-colors hover:bg-fd-accent"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun size-[18px] scale-100 rotate-0 transition-all duration-200 dark:scale-0 dark:-rotate-90" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon absolute size-[18px] scale-0 rotate-90 transition-all duration-200 dark:scale-100 dark:rotate-0" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg></button><a href="https://app.zenedu.io/login" class="inline-flex h-9 items-center rounded-md border border-fd-border bg-transparent px-3 text-sm font-medium whitespace-nowrap text-fd-foreground transition-colors hover:bg-fd-accent">Открыть Zenedu</a><button type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nd-sidebar-mobile" class="inline-flex size-11 shrink-0 items-center justify-center rounded-lg text-fd-muted-foreground"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-panel-left lucide-sidebar size-4" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M9 3v18"></path></svg></button></header><div class="sticky top-[calc(var(--fd-banner-height,0px)+var(--fd-header-height))] z-30 [grid-area:toc-popover] self-start md:hidden"><div data-closed="" class="max-md:layout:[--fd-toc-popover-height:--spacing(10)]"><header role="none" class="bg-fd-card"><button type="button" tabindex="0" aria-expanded="false" aria-label="В этой статье" class="flex w-full h-10 items-center gap-2.5 px-4 text-start text-sm text-fd-muted-foreground focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-fd-ring kb-toc-trigger"><svg role="progressbar" viewBox="0 0 18 18" width="18" height="18" aria-valuenow="0" aria-valuemin="0" aria-valuemax="1" class="shrink-0"><circle cx="9" cy="9" r="7.5" fill="none" stroke-width="1.5" class="stroke-current/25"></circle><circle cx="9" cy="9" r="7.5" fill="none" stroke-width="1.5" stroke="currentColor" stroke-linecap="round" stroke-dasharray="47.12388980384689" stroke-dashoffset="47.12388980384689" transform="rotate(-90 9 9)" class="transition-[stroke-dashoffset] duration-300"></circle></svg><span class="flex min-w-0 overflow-hidden flex-1 transition-colors"><span class="truncate motion-safe:animate-fd-roll-in" style="--fd-roll:1">Как создать рассылку</span></span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down size-4 shrink-0 mx-0.5 transition-transform" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></header></div><div class="absolute inset-x-2 top-full h-[calc(var(--fd-layout-height)-var(--fd-header-height)-100%)] rounded-t-2xl border-x border-t outline-8 outline-fd-card [clip-path:inset(0_-8px_-8px)] bg-origin-border bg-linear-to-b from-fd-background to-transparent to-[16px] pointer-events-none"></div></div><main id="nd-page-panel" class="@container flex flex-col min-w-0 [grid-area:main] mx-2 bg-fd-background md:ms-0 md:my-2 md:border"><header class="sticky top-[calc(var(--fd-banner-height,0px)+--spacing(2)+1px)] z-10 flex items-center gap-1.5 h-(--fd-header-height) ps-6 pe-4 bg-linear-to-b from-fd-background to-transparent pointer-events-none *:pointer-events-auto max-md:hidden before:absolute before:-inset-x-px before:-top-px before:h-[calc(var(--fd-layout-height)---spacing(4))] before:rounded-2xl before:shadow-[inset_0_0_0_1px_var(--color-fd-border),inset_0_0_0_1px_var(--color-fd-background),var(--shadow-sm),0_0_0_--spacing(4)_var(--color-fd-card)] from-50%"><div class="flex items-center gap-1.5 min-w-0 transition-[opacity,visibility] duration-300 motion-reduce:transition-none invisible opacity-0 @max-5xl:visible @max-5xl:opacity-100 @max-5xl:transition-none"><button type="button" tabindex="0" data-base-ui-click-trigger="" id="base-ui-_R_1udinpfdlabtb_" aria-haspopup="dialog" aria-expanded="false" aria-label="В этой статье" class="flex items-center gap-2 min-w-0 h-8 px-1.5 -mx-1.5 rounded-lg text-start text-sm transition-colors text-fd-muted-foreground hover:bg-fd-accent/60 hover:text-fd-accent-foreground kb-toc-trigger"><svg role="progressbar" viewBox="0 0 16 16" width="16" height="16" aria-valuenow="0" aria-valuemin="0" aria-valuemax="1" class="shrink-0"><circle cx="8" cy="8" r="6.5" fill="none" stroke-width="1.5" class="stroke-current/25"></circle><circle cx="8" cy="8" r="6.5" fill="none" stroke-width="1.5" stroke="currentColor" stroke-linecap="round" stroke-dasharray="40.840704496667314" stroke-dashoffset="40.840704496667314" transform="rotate(-90 8 8)" class="transition-[stroke-dashoffset] duration-300"></circle></svg><span class="flex min-w-0 overflow-hidden"><span class="truncate motion-safe:animate-fd-roll-in" style="--fd-roll:1">На этой странице</span></span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down size-3.5 shrink-0 transition-transform" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></div><div class="flex flex-1 items-center gap-1.5 ms-auto"><button type="button" tabindex="0" data-base-ui-click-trigger="" id="base-ui-_R_1hinpfdlabtb_" aria-haspopup="dialog" aria-expanded="false" aria-label="Поиск" data-kb-search="field" class="pointer-events-auto inline-flex h-9 cursor-pointer items-center gap-2 rounded-md border border-fd-border bg-transparent px-3 text-sm text-fd-muted-foreground transition-colors hover:bg-fd-accent hover:text-fd-foreground"><span>Поиск</span><span class="ms-auto inline-flex items-center gap-0.5"><kbd class="rounded-md border bg-fd-background px-1.5">⌘</kbd><kbd class="rounded-md border bg-fd-background px-1.5">K</kbd></span></button><button type="button" aria-label="Тема" data-kb-theme="" class="relative inline-flex size-9 cursor-pointer items-center justify-center rounded-md text-fd-foreground transition-colors hover:bg-fd-accent"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun size-[18px] scale-100 rotate-0 transition-all duration-200 dark:scale-0 dark:-rotate-90" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon absolute size-[18px] scale-0 rotate-90 transition-all duration-200 dark:scale-100 dark:rotate-0" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg></button><button type="button" tabindex="0" data-base-ui-click-trigger="" id="base-ui-_R_3rhinpfdlabtb_" aria-haspopup="dialog" aria-expanded="false" data-kb-lang="" aria-label="Язык" class="kb-lang"><span>Русский</span><svg viewBox="0 0 24 24" aria-hidden="true" class="size-3.5"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button><a href="https://app.zenedu.io/login" class="inline-flex h-9 items-center rounded-md border border-fd-border bg-transparent px-4 text-sm font-medium whitespace-nowrap text-fd-foreground transition-colors hover:bg-fd-accent">Открыть Zenedu</a></div></header><div class="flex flex-1 items-start px-4 md:px-[max(--spacing(6),calc((100%-var(--fd-page-width)-var(--fd-toc-width))/2))]"><article data-full="false" class="flex flex-col gap-4 w-full min-w-0 max-w-(--fd-page-width) pt-6 pb-8" id="nd-page"><div class="kb-path"><nav class="kb-crumbs kb-path-crumbs" aria-label="Путь до раздела"><span class="kb-crumb"><a href="/help-center-preview/ru/">Главная</a></span><span class="kb-crumb"><svg viewBox="0 0 16 16" aria-hidden="true" class="kb-crumb-sep"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg><a href="/help-center-preview/ru/broadcasts/">Рассылки</a></span><span class="kb-crumb kb-crumb-last"><svg viewBox="0 0 16 16" aria-hidden="true" class="kb-crumb-sep"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="kb-path-current" title="Как создать рассылку">Как создать рассылку</span></span></nav><div class="kb-path-split"><button type="button" class="kb-path-ctl"><span class="kb-copy-swap" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" class="kb-path-icon"><rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"></rect><path d="M4 16V6a2 2 0 0 1 2-2h10" fill="none" stroke="currentColor" stroke-width="2"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true" class="kb-path-icon"><path d="M5 12.5 9.2 17 19 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span>Копировать для LLM</span><span class="sr-only" aria-live="polite"></span></button><button type="button" tabindex="0" data-base-ui-click-trigger="" id="base-ui-_R_3t36inpfdlabtb_" aria-haspopup="dialog" aria-expanded="false" aria-label="Открыть как Markdown" class="kb-path-ctl kb-path-more"><svg viewBox="0 0 24 24" aria-hidden="true" class="kb-path-chevron"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div></div><h1 class="text-[1.75em] font-semibold kb-display">Как создать рассылку</h1><div class="prose flex-1"><p>Рассылка — это сообщение, которое вы сами отправляете подписчикам бота в Telegram. Так удобно напомнить о старте потока, рассказать о новом курсе или поделиться скидкой.</p>
+&quot;sidebar main right&quot; 1fr / var(--fd-sidebar-col) minmax(0, 1fr) auto"><a href="#nd-page" class="inline-flex items-center justify-center p-2 text-sm font-medium transition-colors duration-100 disabled:pointer-events-none disabled:opacity-50 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-fd-ring border bg-fd-secondary text-fd-secondary-foreground hover:bg-fd-accent hover:text-fd-accent-foreground fixed top-2 start-2 z-50 rounded-lg px-3 shadow-lg not-focus-visible:sr-only">Перейти к содержимому</a><aside id="nd-sidebar" data-collapsed="false" class="[grid-area:sidebar] sticky top-(--fd-banner-height,0px) z-20 flex h-(--fd-layout-height) overflow-clip text-sm md:layout:[--fd-sidebar-width:268px] max-md:hidden"><div class="flex flex-col shrink-0 w-(--fd-sidebar-width) transition-[opacity,translate] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none"><div class="flex items-center gap-2 h-(--fd-header-height) my-2 ps-5.5 pe-3"><a class="inline-flex items-center gap-2 min-w-0 me-auto text-[0.9375rem] font-semibold" href="/help-center-preview/ru/"><span class="flex items-center"><img src="https://pavlo-zenedu.github.io/help-center-preview/assets/img/logo.svg" alt="Zenedu" class="h-5 w-auto dark:hidden"/><img src="https://pavlo-zenedu.github.io/help-center-preview/assets/img/logo-white.svg" alt="Zenedu" class="hidden h-5 w-auto dark:block"/></span></a><button type="button" aria-label="Свернуть меню" aria-controls="nd-sidebar" aria-expanded="true" data-collapsed="false" class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors duration-100 disabled:pointer-events-none disabled:opacity-50 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-fd-ring hover:bg-fd-accent hover:text-fd-accent-foreground p-1.5 [&amp;_svg]:size-4.5 size-8 text-fd-muted-foreground"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-panel-left lucide-sidebar" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M9 3v18"></path></svg></button></div><div class="flex flex-col gap-2 px-3 empty:hidden"><button type="button" tabindex="0" data-base-ui-click-trigger="" id="base-ui-_R_2ilabtb_" aria-haspopup="dialog" aria-expanded="false" data-search-full="" class="inline-flex items-center border bg-fd-secondary/50 p-1.5 text-sm text-fd-muted-foreground transition-colors hover:bg-fd-accent hover:text-fd-accent-foreground h-10 gap-3 rounded-xl ps-[calc(--spacing(2.5)-1px)] pe-2 [&amp;_svg]:shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search size-4" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg>Поиск<div class="ms-auto inline-flex gap-0.5"><kbd class="rounded-md border bg-fd-background px-1.5">⌘</kbd><kbd class="rounded-md border bg-fd-background px-1.5">K</kbd></div></button></div><div role="presentation" style="position:relative;--scroll-area-corner-height:0px;--scroll-area-corner-width:0px" class="min-h-0 flex-1 mt-2"><div data-id="base-ui-_R_qlabtb_-viewport" tabindex="-1" class="size-full overscroll-contain px-3 pt-4 pb-8 mask-t-from-[calc(100%-16px)] mask-b-from-[calc(100%-32px)] base-ui-disable-scrollbar" style="overflow:scroll"><div role="presentation" style="min-width:fit-content" class="relative flex flex-col"><div aria-hidden="true" class="absolute top-0 left-0 py-0.5 rounded-lg bg-fd-accent/60 bg-clip-content opacity-0 pointer-events-none transition-opacity duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:transition-[translate,width,height,opacity]"></div><div class="flex flex-col"><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/guides/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-route kb-nav-icon" aria-hidden="true"><path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15"></path><circle cx="18" cy="19" r="3"></circle><circle cx="6" cy="5" r="3"></circle></svg>Как настроить<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/students/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap kb-nav-icon" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg>Я ученик<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground" href="/help-center-preview/ru/functions/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open kb-nav-icon" aria-hidden="true"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"></path></svg>Все функции</a><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground" href="/help-center-preview/ru/help/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-life-buoy kb-nav-icon" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m4.93 4.93 4.24 4.24"></path><path d="m14.83 9.17 4.24-4.24"></path><path d="m14.83 14.83 4.24 4.24"></path><path d="m9.17 14.83-4.24 4.24"></path><circle cx="12" cy="12" r="4"></circle></svg>Решить проблему</a><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/zenedu-overview/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open kb-nav-icon" aria-hidden="true"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"></path></svg>О Zenedu<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/get-started/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rocket kb-nav-icon" aria-hidden="true"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"></path><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"></path></svg>Начало работы<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/bots/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bot kb-nav-icon" aria-hidden="true"><path d="M12 8V4H8"></path><rect width="16" height="12" x="4" y="8" rx="2"></rect><path d="M2 14h2"></path><path d="M20 14h2"></path><path d="M15 13v2"></path><path d="M9 13v2"></path></svg>Боты<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/mini-app/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-smartphone kb-nav-icon" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg>Приложение<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/digital-products/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-package kb-nav-icon" aria-hidden="true"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"></path><path d="M12 22V12"></path><polyline points="3.29 7 12 12 20.71 7"></polyline><path d="m7.5 4.27 9 5.15"></path></svg>Цифровые продукты<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/chanels-groups/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users kb-nav-icon" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg>Каналы и группы<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/funnels/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-funnel lucide-filter kb-nav-icon" aria-hidden="true"><path d="M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z"></path></svg>Воронки<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-open=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/broadcasts/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-megaphone kb-nav-icon" aria-hidden="true"><path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"></path><path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14"></path><path d="M8 6v8"></path></svg>Рассылки<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a><div data-open="" id="base-ui-_R_1jdqlabtb_" style="--collapsible-panel-height:auto;--collapsible-panel-width:auto;animation-name:none" class="overflow-hidden [&amp;[hidden]:not([hidden=&#x27;until-found&#x27;])]:hidden h-(--collapsible-panel-height) transition-[height,opacity] data-starting-style:opacity-0 data-starting-style:h-0 data-ending-style:h-0 data-ending-style:opacity-0 relative flex flex-col ms-3 ps-1"><span class="absolute start-0 inset-y-1 w-px bg-fd-border"></span><a data-active="true" aria-current="page" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-fd-primary/10 text-fd-primary" href="/help-center-preview/ru/broadcasts/how-to-create-a-broadcast/"><span class="absolute -start-1 inset-y-2 w-px bg-fd-primary"></span>Как создать рассылку</a></div></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/affiliates/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-handshake kb-nav-icon" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"></path><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"></path><path d="m21 3 1 11h-2"></path><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"></path><path d="M3 4h8"></path></svg>Партнёрка<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/automations/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-workflow kb-nav-icon" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2"></rect><path d="M7 11v4a2 2 0 0 0 2 2h4"></path><rect width="8" height="8" x="13" y="13" rx="2"></rect></svg>Автоматизации<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/sales/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-dollar-sign kb-nav-icon" aria-hidden="true"><path d="M12 3v18"></path><path d="M17 5H9.5a1 1 0 0 0 0 7h5a1 1 0 0 1 0 7H6"></path></svg>Продажи<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/zenedu-web/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe kb-nav-icon" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>Zenedu Web<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/audience/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user kb-nav-icon" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>Аудитория<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/chats/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle kb-nav-icon" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg>Чаты<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/integrations/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-webhook kb-nav-icon" aria-hidden="true"><path d="M18 16.98h-5.99c-1.1 0-1.95.94-2.48 1.9A4 4 0 0 1 2 17c.01-.7.2-1.4.57-2"></path><path d="m6 17 3.13-5.78c.53-.97.1-2.18-.5-3.1a4 4 0 1 1 6.89-4.06"></path><path d="m12 6 3.13 5.73C15.66 12.7 16.9 13 18 13a4 4 0 0 1 0 8"></path></svg>Интеграции<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div><div data-closed=""><a data-active="false" class="relative flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start wrap-anywhere outline-hidden transition-colors focus-visible:ring-2 focus-visible:ring-fd-ring [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 text-fd-muted-foreground hover:text-fd-accent-foreground [&amp;&gt;[data-icon]]:size-3.5" href="/help-center-preview/ru/settings/"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings kb-nav-icon" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path><circle cx="12" cy="12" r="3"></circle></svg>Настройки<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down ms-auto transition-transform -rotate-90 rtl:rotate-90" aria-hidden="true" data-icon="true"><path d="m6 9 6 6 6-6"></path></svg></a></div></div></div></div></div></div></aside><header id="nd-subnav" class="sticky top-(--fd-banner-height,0px) z-30 flex h-(--fd-header-height) items-center gap-1 bg-fd-card ps-3 pe-2 [grid-area:header] md:hidden "><a href="/help-center-preview/ru/" class="me-auto inline-flex min-w-0 items-center"><img src="https://pavlo-zenedu.github.io/help-center-preview/assets/img/logo.svg" alt="Zenedu" class="h-5 w-auto dark:hidden"/><img src="https://pavlo-zenedu.github.io/help-center-preview/assets/img/logo-white.svg" alt="Zenedu" class="hidden h-5 w-auto dark:block"/></a><button type="button" tabindex="0" data-base-ui-click-trigger="" id="base-ui-_R_jlabtb_" aria-haspopup="dialog" aria-expanded="false" aria-label="Поиск" data-kb-search="icon" class="inline-flex size-9 shrink-0 cursor-pointer items-center justify-center rounded-md border border-fd-border bg-transparent text-fd-foreground transition-colors hover:bg-fd-accent"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search size-4" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg></button><button type="button" aria-label="Тема" data-kb-theme="" class="relative inline-flex size-9 cursor-pointer items-center justify-center rounded-md text-fd-foreground transition-colors hover:bg-fd-accent"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun size-[18px] scale-100 rotate-0 transition-all duration-200 dark:scale-0 dark:-rotate-90" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon absolute size-[18px] scale-0 rotate-90 transition-all duration-200 dark:scale-100 dark:rotate-0" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg></button><a href="https://app.zenedu.io/login" class="inline-flex h-9 items-center rounded-md border border-fd-border bg-transparent px-3 text-sm font-medium whitespace-nowrap text-fd-foreground transition-colors hover:bg-fd-accent">Открыть Zenedu</a><button type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nd-sidebar-mobile" class="inline-flex size-11 shrink-0 items-center justify-center rounded-lg text-fd-muted-foreground"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-panel-left lucide-sidebar size-4" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M9 3v18"></path></svg></button></header><div class="sticky top-[calc(var(--fd-banner-height,0px)+var(--fd-header-height))] z-30 [grid-area:toc-popover] self-start md:hidden"><div data-closed="" class="max-md:layout:[--fd-toc-popover-height:--spacing(10)]"><header role="none" class="bg-fd-card"><button type="button" tabindex="0" aria-expanded="false" aria-label="В этой статье" class="flex w-full h-10 items-center gap-2.5 px-4 text-start text-sm text-fd-muted-foreground focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-fd-ring kb-toc-trigger"><svg role="progressbar" viewBox="0 0 18 18" width="18" height="18" aria-valuenow="0" aria-valuemin="0" aria-valuemax="1" class="shrink-0"><circle cx="9" cy="9" r="7.5" fill="none" stroke-width="1.5" class="stroke-current/25"></circle><circle cx="9" cy="9" r="7.5" fill="none" stroke-width="1.5" stroke="currentColor" stroke-linecap="round" stroke-dasharray="47.12388980384689" stroke-dashoffset="47.12388980384689" transform="rotate(-90 9 9)" class="transition-[stroke-dashoffset] duration-300"></circle></svg><span class="flex min-w-0 overflow-hidden flex-1 transition-colors"><span class="truncate motion-safe:animate-fd-roll-in" style="--fd-roll:1">Как создать рассылку</span></span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down size-4 shrink-0 mx-0.5 transition-transform" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></header></div><div class="absolute inset-x-2 top-full h-[calc(var(--fd-layout-height)-var(--fd-header-height)-100%)] rounded-t-2xl border-x border-t outline-8 outline-fd-card [clip-path:inset(0_-8px_-8px)] bg-origin-border bg-linear-to-b from-fd-background to-transparent to-[16px] pointer-events-none"></div></div><main id="nd-page-panel" class="@container flex flex-col min-w-0 [grid-area:main] mx-2 bg-fd-background md:ms-0 md:my-2 md:border"><header class="sticky top-[calc(var(--fd-banner-height,0px)+--spacing(2)+1px)] z-10 flex items-center gap-1.5 h-(--fd-header-height) ps-6 pe-4 bg-linear-to-b from-fd-background to-transparent pointer-events-none *:pointer-events-auto max-md:hidden before:absolute before:-inset-x-px before:-top-px before:h-[calc(var(--fd-layout-height)---spacing(4))] before:rounded-2xl before:shadow-[inset_0_0_0_1px_var(--color-fd-border),inset_0_0_0_1px_var(--color-fd-background),var(--shadow-sm),0_0_0_--spacing(4)_var(--color-fd-card)] from-50%"><div class="flex items-center gap-1.5 min-w-0 transition-[opacity,visibility] duration-300 motion-reduce:transition-none invisible opacity-0 @max-5xl:visible @max-5xl:opacity-100 @max-5xl:transition-none"><button type="button" tabindex="0" data-base-ui-click-trigger="" id="base-ui-_R_1udinpfdlabtb_" aria-haspopup="dialog" aria-expanded="false" aria-label="В этой статье" class="flex items-center gap-2 min-w-0 h-8 px-1.5 -mx-1.5 rounded-lg text-start text-sm transition-colors text-fd-muted-foreground hover:bg-fd-accent/60 hover:text-fd-accent-foreground kb-toc-trigger"><svg role="progressbar" viewBox="0 0 16 16" width="16" height="16" aria-valuenow="0" aria-valuemin="0" aria-valuemax="1" class="shrink-0"><circle cx="8" cy="8" r="6.5" fill="none" stroke-width="1.5" class="stroke-current/25"></circle><circle cx="8" cy="8" r="6.5" fill="none" stroke-width="1.5" stroke="currentColor" stroke-linecap="round" stroke-dasharray="40.840704496667314" stroke-dashoffset="40.840704496667314" transform="rotate(-90 8 8)" class="transition-[stroke-dashoffset] duration-300"></circle></svg><span class="flex min-w-0 overflow-hidden"><span class="truncate motion-safe:animate-fd-roll-in" style="--fd-roll:1">На этой странице</span></span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down size-3.5 shrink-0 transition-transform" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></div><div class="flex flex-1 items-center gap-1.5 ms-auto"><button type="button" tabindex="0" data-base-ui-click-trigger="" id="base-ui-_R_1hinpfdlabtb_" aria-haspopup="dialog" aria-expanded="false" aria-label="Поиск" data-kb-search="field" class="pointer-events-auto inline-flex h-9 cursor-pointer items-center gap-2 rounded-md border border-fd-border bg-transparent px-3 text-sm text-fd-muted-foreground transition-colors hover:bg-fd-accent hover:text-fd-foreground"><span>Поиск</span><span class="ms-auto inline-flex items-center gap-0.5"><kbd class="rounded-md border bg-fd-background px-1.5">⌘</kbd><kbd class="rounded-md border bg-fd-background px-1.5">K</kbd></span></button><button type="button" aria-label="Тема" data-kb-theme="" class="relative inline-flex size-9 cursor-pointer items-center justify-center rounded-md text-fd-foreground transition-colors hover:bg-fd-accent"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun size-[18px] scale-100 rotate-0 transition-all duration-200 dark:scale-0 dark:-rotate-90" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon absolute size-[18px] scale-0 rotate-90 transition-all duration-200 dark:scale-100 dark:rotate-0" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg></button><button type="button" tabindex="0" data-base-ui-click-trigger="" id="base-ui-_R_3rhinpfdlabtb_" aria-haspopup="dialog" aria-expanded="false" data-kb-lang="" aria-label="Язык" class="kb-lang"><span>Русский</span><svg viewBox="0 0 24 24" aria-hidden="true" class="size-3.5"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button><a href="https://app.zenedu.io/login" class="inline-flex h-9 items-center rounded-md border border-fd-border bg-transparent px-4 text-sm font-medium whitespace-nowrap text-fd-foreground transition-colors hover:bg-fd-accent">Открыть Zenedu</a></div></header><div class="flex flex-1 items-start px-4 md:px-[max(--spacing(6),calc((100%-var(--fd-page-width)-var(--fd-toc-width))/2))]"><article data-full="false" class="flex flex-col gap-4 w-full min-w-0 max-w-(--fd-page-width) pt-6 pb-8" id="nd-page"><div class="kb-path"><nav class="kb-crumbs kb-path-crumbs" aria-label="Путь до раздела"><span class="kb-crumb"><a href="/help-center-preview/ru/">Главная</a></span><span class="kb-crumb"><svg viewBox="0 0 16 16" aria-hidden="true" class="kb-crumb-sep"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg><a href="/help-center-preview/ru/broadcasts/">Рассылки</a></span><span class="kb-crumb kb-crumb-last"><svg viewBox="0 0 16 16" aria-hidden="true" class="kb-crumb-sep"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="kb-path-current" title="Как создать рассылку">Как создать рассылку</span></span></nav><div class="kb-path-split"><button type="button" class="kb-path-ctl"><span class="kb-copy-swap" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" class="kb-path-icon"><rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"></rect><path d="M4 16V6a2 2 0 0 1 2-2h10" fill="none" stroke="currentColor" stroke-width="2"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true" class="kb-path-icon"><path d="M5 12.5 9.2 17 19 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span>Копировать для LLM</span><span class="sr-only" aria-live="polite"></span></button><button type="button" tabindex="0" data-base-ui-click-trigger="" id="base-ui-_R_3t36inpfdlabtb_" aria-haspopup="dialog" aria-expanded="false" aria-label="Открыть как Markdown" class="kb-path-ctl kb-path-more"><svg viewBox="0 0 24 24" aria-hidden="true" class="kb-path-chevron"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div></div><h1 class="text-[1.75em] font-semibold kb-display">Как создать рассылку</h1><div class="prose flex-1"><p>Рассылка — это сообщение, которое вы сами отправляете подписчикам бота в Telegram. Так удобно напомнить о старте потока, рассказать о новом курсе или поделиться скидкой.</p>
 <p>Сообщение приходит в личный чат с ботом: не на почту, не в канал и не на веб-платформу. Подготовить рассылку можно за несколько минут, а отправить сразу или в выбранное время.</p>
 <div class="fd-steps"><div class="fd-step"><h3 id="откройте-раздел-рассылки" class="group/heading flex scroll-m-28 flex-row items-center gap-1"><a data-card="" href="#откройте-раздел-рассылки">Откройте раздел «Рассылки»</a><button aria-live="polite" class="inline-flex items-center justify-center rounded-md text-sm font-medium duration-100 disabled:pointer-events-none disabled:opacity-50 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-fd-ring hover:bg-fd-accent hover:text-fd-accent-foreground p-1 [&amp;_svg]:size-4 not-prose shrink-0 text-fd-muted-foreground opacity-0 transition-opacity group-hover/heading:opacity-100 focus-visible:opacity-100"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-link" aria-hidden="true"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13"></path><path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11"></path><path d="m9 15 6-6"></path></svg><span class="sr-only">Копировать ссылку на заголовок</span></button></h3>
 <p>Перейдите в <strong>Маркетинг</strong> → <strong>Рассылки</strong> и нажмите <strong>Создать рассылку</strong>. Раздел доступен на тарифах <strong>Basic</strong> и <strong>Pro</strong> и в пробном периоде.</p>
@@ -35,4 +190,868 @@ html.dark #nd-sidebar [data-active="true"],html.dark #nd-sidebar div.absolute[ar
 <p>Отправленную рассылку изменить нельзя. Нажмите <strong>Дублировать</strong>, поправьте копию и отправьте её. <strong>Удалить у подписчиков</strong> можно в течение 48 часов с начала отправки, после этого цифры статистики пропадут.</p>
 <h2 id="похожие-статьи" class="group/heading flex scroll-m-28 flex-row items-center gap-1"><a data-card="" href="#похожие-статьи">Похожие статьи</a><button aria-live="polite" class="inline-flex items-center justify-center rounded-md text-sm font-medium duration-100 disabled:pointer-events-none disabled:opacity-50 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-fd-ring hover:bg-fd-accent hover:text-fd-accent-foreground p-1 [&amp;_svg]:size-4 not-prose shrink-0 text-fd-muted-foreground opacity-0 transition-opacity group-hover/heading:opacity-100 focus-visible:opacity-100"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-link" aria-hidden="true"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13"></path><path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11"></path><path d="m9 15 6-6"></path></svg><span class="sr-only">Копировать ссылку на заголовок</span></button></h2>
 <ul><li><a href="/help-center-preview/ru/audience/how-to-do-mass-actions-with-subscribers/">Как выполнять массовые действия с подписчиками</a></li><li><a href="/help-center-preview/ru/chats/how-to-send-a-message-to-a-specific-subscriber/">Как написать сообщение подписчику</a></li><li><a href="/help-center-preview/ru/funnels/how-to-work-with-funnels/">Как работать с воронками</a></li><li><a href="/help-center-preview/ru/automations/how-to-set-up-automations/">Как настроить автоматизацию</a></li><li><a href="/help-center-preview/ru/settings/how-to-add-an-employee/">Как добавить сотрудника</a></li></ul>
-<p>Не помогло? <a href="https://t.me/zenedusupportbot">Напишите в поддержку</a>.</p></div><nav aria-label="Далее" class="kb-pager"><a data-dir="prev" class="kb-pager-card" href="/help-center-preview/ru/broadcasts/"><span class="kb-pager-label"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-left" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>Назад</span><span class="kb-pager-title">Рассылки</span></a><a data-dir="next" class="kb-pager-card" href="/help-center-preview/ru/affiliates/"><span class="kb-pager-label">Далее<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span><span class="kb-pager-title">Партнёрка</span></a></nav></article><div id="nd-toc" class="sticky top-(--fd-docs-row-3) flex flex-col shrink-0 w-(--fd-toc-width) h-[calc(var(--fd-docs-height)-var(--fd-docs-row-3))] ps-16 pt-8 pb-4 overflow-clip *:min-w-[calc(var(--fd-toc-width)---spacing(16))] layout:[--fd-toc-width:--spacing(76)] transition-[width,padding,opacity,visibility] duration-300 ease-in-out motion-reduce:transition-none max-md:hidden @max-5xl:invisible @max-5xl:w-0 @max-5xl:ps-0 @max-5xl:opacity-0 @max-5xl:transition-none"><h3 class="inline-flex items-center gap-1.5 text-sm text-fd-muted-foreground"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-text-align-start lucide-text lucide-align-left size-4" aria-hidden="true"><path d="M21 5H3"></path><path d="M15 12H3"></path><path d="M17 19H3"></path></svg>На этой странице</h3><div class="relative min-h-0 text-sm overflow-x-clip overflow-y-auto overscroll-contain [scrollbar-width:none] mask-[linear-gradient(to_bottom,transparent,white_16px,white_calc(100%-16px),transparent)] py-3"><div class="relative flex flex-col"><div class="absolute top-0 inset-s-0 origin-center rtl:-scale-x-100"><svg aria-hidden="true" class="absolute size-full [clip-path:polygon(0_0,100%_0,100%_0,0_0)] transition-[clip-path]"><path class="stroke-fd-primary" stroke-width="1" fill="none"></path></svg><div class="absolute left-0 size-1 bg-fd-primary rounded-full opacity-0 transition-[opacity,offset-distance]"></div></div><a data-active="false" href="#как-понять-что-рассылка-ушла" class="prose prose-sm relative py-1.5 scroll-m-4 text-fd-muted-foreground hover:text-fd-accent-foreground transition-colors wrap-anywhere data-[active=true]:text-fd-primary pt-0" style="padding-inline-start:20px"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="absolute -top-1.5 inset-s-0 bottom-0 h-[calc(100%+--spacing(1.5))] -z-1 rtl:-scale-x-100" style="width:17px"><line x1="8.5" y1="6" x2="8.5" y2="100%" stroke-width="1" class="stroke-fd-foreground/10"></line></svg>Как понять, что рассылка ушла</a><a data-active="false" href="#как-изменить-или-отменить-рассылку" class="prose prose-sm relative py-1.5 scroll-m-4 text-fd-muted-foreground hover:text-fd-accent-foreground transition-colors wrap-anywhere data-[active=true]:text-fd-primary" style="padding-inline-start:20px"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="absolute -top-1.5 inset-s-0 bottom-0 h-[calc(100%+--spacing(1.5))] -z-1 rtl:-scale-x-100" style="width:17px"><line x1="8.5" y1="6" x2="8.5" y2="100%" stroke-width="1" class="stroke-fd-foreground/10"></line></svg>Как изменить или отменить рассылку</a><a data-active="false" href="#похожие-статьи" class="prose prose-sm relative py-1.5 scroll-m-4 text-fd-muted-foreground hover:text-fd-accent-foreground transition-colors wrap-anywhere data-[active=true]:text-fd-primary pb-0" style="padding-inline-start:20px"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="absolute -top-1.5 inset-s-0 bottom-0 h-[calc(100%+--spacing(1.5))] -z-1 rtl:-scale-x-100" style="width:17px"><line x1="8.5" y1="6" x2="8.5" y2="100%" stroke-width="1" class="stroke-fd-foreground/10"></line></svg>Похожие статьи</a></div></div></div></div></main><!--$--><!--/$--></div><script src="https://cdn.jsdelivr.net/gh/pavlo-zenedu/help-center-preview@f3175f4b7f345703ffa24dd667f327e054f41d19/assets/guides-labels.js"></script><script src="https://cdn.jsdelivr.net/gh/pavlo-zenedu/help-center-preview@f3175f4b7f345703ffa24dd667f327e054f41d19/assets/guides-ui.js"></script><script src="https://cdn.jsdelivr.net/gh/pavlo-zenedu/help-center-preview@f3175f4b7f345703ffa24dd667f327e054f41d19/assets/home-ui.js"></script></body></html>
+<p>Не помогло? <a href="https://t.me/zenedusupportbot">Напишите в поддержку</a>.</p></div><nav aria-label="Далее" class="kb-pager"><a data-dir="prev" class="kb-pager-card" href="/help-center-preview/ru/broadcasts/"><span class="kb-pager-label"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-left" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>Назад</span><span class="kb-pager-title">Рассылки</span></a><a data-dir="next" class="kb-pager-card" href="/help-center-preview/ru/affiliates/"><span class="kb-pager-label">Далее<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span><span class="kb-pager-title">Партнёрка</span></a></nav></article><div id="nd-toc" class="sticky top-(--fd-docs-row-3) flex flex-col shrink-0 w-(--fd-toc-width) h-[calc(var(--fd-docs-height)-var(--fd-docs-row-3))] ps-16 pt-8 pb-4 overflow-clip *:min-w-[calc(var(--fd-toc-width)---spacing(16))] layout:[--fd-toc-width:--spacing(76)] transition-[width,padding,opacity,visibility] duration-300 ease-in-out motion-reduce:transition-none max-md:hidden @max-5xl:invisible @max-5xl:w-0 @max-5xl:ps-0 @max-5xl:opacity-0 @max-5xl:transition-none"><h3 class="inline-flex items-center gap-1.5 text-sm text-fd-muted-foreground"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-text-align-start lucide-text lucide-align-left size-4" aria-hidden="true"><path d="M21 5H3"></path><path d="M15 12H3"></path><path d="M17 19H3"></path></svg>На этой странице</h3><div class="relative min-h-0 text-sm overflow-x-clip overflow-y-auto overscroll-contain [scrollbar-width:none] mask-[linear-gradient(to_bottom,transparent,white_16px,white_calc(100%-16px),transparent)] py-3"><div class="relative flex flex-col"><div class="absolute top-0 inset-s-0 origin-center rtl:-scale-x-100"><svg aria-hidden="true" class="absolute size-full [clip-path:polygon(0_0,100%_0,100%_0,0_0)] transition-[clip-path]"><path class="stroke-fd-primary" stroke-width="1" fill="none"></path></svg><div class="absolute left-0 size-1 bg-fd-primary rounded-full opacity-0 transition-[opacity,offset-distance]"></div></div><a data-active="false" href="#как-понять-что-рассылка-ушла" class="prose prose-sm relative py-1.5 scroll-m-4 text-fd-muted-foreground hover:text-fd-accent-foreground transition-colors wrap-anywhere data-[active=true]:text-fd-primary pt-0" style="padding-inline-start:20px"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="absolute -top-1.5 inset-s-0 bottom-0 h-[calc(100%+--spacing(1.5))] -z-1 rtl:-scale-x-100" style="width:17px"><line x1="8.5" y1="6" x2="8.5" y2="100%" stroke-width="1" class="stroke-fd-foreground/10"></line></svg>Как понять, что рассылка ушла</a><a data-active="false" href="#как-изменить-или-отменить-рассылку" class="prose prose-sm relative py-1.5 scroll-m-4 text-fd-muted-foreground hover:text-fd-accent-foreground transition-colors wrap-anywhere data-[active=true]:text-fd-primary" style="padding-inline-start:20px"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="absolute -top-1.5 inset-s-0 bottom-0 h-[calc(100%+--spacing(1.5))] -z-1 rtl:-scale-x-100" style="width:17px"><line x1="8.5" y1="6" x2="8.5" y2="100%" stroke-width="1" class="stroke-fd-foreground/10"></line></svg>Как изменить или отменить рассылку</a><a data-active="false" href="#похожие-статьи" class="prose prose-sm relative py-1.5 scroll-m-4 text-fd-muted-foreground hover:text-fd-accent-foreground transition-colors wrap-anywhere data-[active=true]:text-fd-primary pb-0" style="padding-inline-start:20px"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="absolute -top-1.5 inset-s-0 bottom-0 h-[calc(100%+--spacing(1.5))] -z-1 rtl:-scale-x-100" style="width:17px"><line x1="8.5" y1="6" x2="8.5" y2="100%" stroke-width="1" class="stroke-fd-foreground/10"></line></svg>Похожие статьи</a></div></div></div></div></main><!--$--><!--/$--></div><script>/* Section, group, and guide labels. Change section and group titles here.
+   guides-ui.js applies them in the sidebar, on the home page, and on the section page.
+   Article URLs stay /guides/… */
+window.KB_GUIDE_LABELS = {
+  "ru": {
+    "section": "Как настроить",
+    "features": "Функции",
+    "catalog": "Все функции",
+    "support": "Написать в поддержку",
+    "groups": [
+      {
+        "id": "start",
+        "title": "Запуск и первые шаги",
+        "slugs": [
+          "first-course",
+          "choose-course-format",
+          "collect-contacts",
+          "move-to-zenedu"
+        ],
+        "items": [
+          {
+            "slug": "first-course",
+            "title": "Как запустить первый курс",
+            "description": "Подготовьте один урок и пройдите путь от ссылки до обучения с аккаунта покупателя."
+          },
+          {
+            "slug": "choose-course-format",
+            "title": "Как выбрать формат курса",
+            "description": "Сравните библиотеку уроков в кабинете и сообщения в Telegram."
+          },
+          {
+            "slug": "collect-contacts",
+            "title": "Как собрать контакты клиентов",
+            "description": "Выдайте PDF после регистрации и остановите серию для тех, кто купил курс."
+          },
+          {
+            "slug": "move-to-zenedu",
+            "title": "Как перенести проект на Zenedu",
+            "description": "Разделите контент, аудиторию, доступ и платежи, затем проверьте переезд на небольшой группе."
+          }
+        ]
+      },
+      {
+        "id": "pay",
+        "title": "Оплата и доступ",
+        "slugs": [
+          "paid-community",
+          "monthly-club-prelaunch",
+          "club-access-periods",
+          "paid-course-extension",
+          "zoom-invitations-after-renewal"
+        ],
+        "items": [
+          {
+            "slug": "paid-community",
+            "title": "Как запустить платный клуб",
+            "description": "Настройте оплату клуба и проверьте вступление и окончание доступа."
+          },
+          {
+            "slug": "monthly-club-prelaunch",
+            "title": "Как открыть набор в клуб",
+            "description": "Выдайте бонус сразу после оплаты, а доступ к клубу откройте нужному набору в день старта."
+          },
+          {
+            "slug": "club-access-periods",
+            "title": "Как продавать доступ на разные сроки",
+            "description": "Покажите в одном сообщении несколько тарифов с доступом к одному каналу или группе."
+          },
+          {
+            "slug": "paid-course-extension",
+            "title": "Как продлить доступ к курсу",
+            "description": "Настройте напоминание об окончании доступа с кнопкой на отдельный тариф продления."
+          },
+          {
+            "slug": "zoom-invitations-after-renewal",
+            "title": "Как отправлять приглашения на Zoom",
+            "description": "Добавляйте участника в воронку после продления и прекращайте приглашения по окончании клубного доступа."
+          }
+        ]
+      },
+      {
+        "id": "funnel",
+        "title": "Воронки и рассылки",
+        "slugs": [
+          "new-cohort",
+          "offer-after-questionnaire",
+          "follow-up-funnel",
+          "survey-reminders"
+        ],
+        "items": [
+          {
+            "slug": "new-cohort",
+            "title": "Как запустить новый поток",
+            "description": "Задайте расписание для новичков и проверьте доступ и прогресс предыдущей группы."
+          },
+          {
+            "slug": "offer-after-questionnaire",
+            "title": "Как отправить предложение после анкеты",
+            "description": "Запустите отдельную воронку после ответа на последний вопрос и отправьте кнопку оплаты через сутки."
+          },
+          {
+            "slug": "follow-up-funnel",
+            "title": "Как напомнить тем, кто не купил",
+            "description": "Выберите, когда начать следующую серию сообщений, и свяжите её с основной воронкой."
+          },
+          {
+            "slug": "survey-reminders",
+            "title": "Как напомнить об опросе",
+            "description": "Повторите приглашение после эфира или настройте автонапоминание по конкретному вопросу."
+          }
+        ]
+      },
+      {
+        "id": "integ",
+        "title": "Интеграции и аналитика",
+        "slugs": [
+          "connect-ai",
+          "track-consultation-requests"
+        ],
+        "items": [
+          {
+            "slug": "connect-ai",
+            "title": "Как подключить ИИ",
+            "description": "Подключите Claude (claude.ai), ChatGPT, Cursor, VS Code или Windsurf через MCP, чтобы создавать курсы и управлять проектом из чата."
+          },
+          {
+            "slug": "track-consultation-requests",
+            "title": "Как собирать заявки на разбор",
+            "description": "Добавьте общий тег заявки и отдельные теги для кнопок из разных сообщений."
+          }
+        ]
+      }
+    ]
+  },
+  "uk": {
+    "section": "Як налаштувати",
+    "features": "Функції",
+    "catalog": "Усі функції",
+    "support": "Написати в підтримку",
+    "groups": [
+      {
+        "id": "start",
+        "title": "Запуск і перші кроки",
+        "slugs": [
+          "first-course",
+          "choose-course-format",
+          "collect-contacts",
+          "move-to-zenedu"
+        ],
+        "items": [
+          {
+            "slug": "first-course",
+            "title": "Як запустити перший курс",
+            "description": "Підготуйте один урок і пройдіть шлях від посилання до навчання з акаунта покупця."
+          },
+          {
+            "slug": "choose-course-format",
+            "title": "Як вибрати формат курсу",
+            "description": "Порівняйте бібліотеку уроків у кабінеті та повідомлення в Telegram."
+          },
+          {
+            "slug": "collect-contacts",
+            "title": "Як зібрати контакти клієнтів",
+            "description": "Видайте PDF після реєстрації та зупиніть серію для тих, хто купив курс."
+          },
+          {
+            "slug": "move-to-zenedu",
+            "title": "Як перенести проєкт на Zenedu",
+            "description": "Розділіть контент, аудиторію, доступ і платежі, а потім перевірте переїзд із малою групою."
+          }
+        ]
+      },
+      {
+        "id": "pay",
+        "title": "Оплата і доступ",
+        "slugs": [
+          "paid-community",
+          "monthly-club-prelaunch",
+          "club-access-periods",
+          "paid-course-extension",
+          "zoom-invitations-after-renewal"
+        ],
+        "items": [
+          {
+            "slug": "paid-community",
+            "title": "Як запустити платний клуб",
+            "description": "Налаштуйте оплату клубу й перевірте вступ і завершення доступу."
+          },
+          {
+            "slug": "monthly-club-prelaunch",
+            "title": "Як відкрити набір у клуб",
+            "description": "Видайте бонус одразу після оплати, а доступ до клубу відкрийте потрібному набору в день старту."
+          },
+          {
+            "slug": "club-access-periods",
+            "title": "Як продавати доступ на різні строки",
+            "description": "Покажіть в одному повідомленні кілька тарифів із доступом до одного каналу або групи."
+          },
+          {
+            "slug": "paid-course-extension",
+            "title": "Як продовжити доступ до курсу",
+            "description": "Налаштуйте нагадування про закінчення доступу з кнопкою на окремий тариф продовження."
+          },
+          {
+            "slug": "zoom-invitations-after-renewal",
+            "title": "Як надсилати запрошення на Zoom",
+            "description": "Додавайте учасника у воронку після продовження й зупиняйте запрошення, коли доступ закрився."
+          }
+        ]
+      },
+      {
+        "id": "funnel",
+        "title": "Воронки і розсилки",
+        "slugs": [
+          "new-cohort",
+          "offer-after-questionnaire",
+          "follow-up-funnel",
+          "survey-reminders"
+        ],
+        "items": [
+          {
+            "slug": "new-cohort",
+            "title": "Як запустити новий потік",
+            "description": "Задайте розклад для новачків і перевірте доступ та прогрес попередньої групи."
+          },
+          {
+            "slug": "offer-after-questionnaire",
+            "title": "Як надіслати пропозицію після анкети",
+            "description": "Запустіть окрему воронку після відповіді на останнє питання й надішліть кнопку оплати за добу."
+          },
+          {
+            "slug": "follow-up-funnel",
+            "title": "Як нагадати тим, хто не купив",
+            "description": "Виберіть, коли почати наступну серію повідомлень, і зв’яжіть її з основною воронкою."
+          },
+          {
+            "slug": "survey-reminders",
+            "title": "Як нагадати про опитування",
+            "description": "Повторіть запрошення після ефіру або налаштуйте автонагадування за конкретним питанням."
+          }
+        ]
+      },
+      {
+        "id": "integ",
+        "title": "Інтеграції та аналітика",
+        "slugs": [
+          "connect-ai",
+          "track-consultation-requests"
+        ],
+        "items": [
+          {
+            "slug": "connect-ai",
+            "title": "Як підключити ШІ",
+            "description": "Підключіть Claude (claude.ai), ChatGPT, Cursor, VS Code або Windsurf через MCP, щоб створювати курси й керувати проєктом із чату."
+          },
+          {
+            "slug": "track-consultation-requests",
+            "title": "Як збирати заявки на розбір",
+            "description": "Додайте спільний тег заявки й окремі теги для кнопок із різних повідомлень."
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "section": "How to set up",
+    "features": "Features",
+    "catalog": "All features",
+    "support": "Contact support",
+    "groups": [
+      {
+        "id": "start",
+        "title": "Getting started",
+        "slugs": [
+          "first-course",
+          "choose-course-format",
+          "collect-contacts",
+          "move-to-zenedu"
+        ],
+        "items": [
+          {
+            "slug": "first-course",
+            "title": "How to launch your first course",
+            "description": "Prepare one lesson and test the path from the link to the lesson as a buyer."
+          },
+          {
+            "slug": "choose-course-format",
+            "title": "How to choose a course format",
+            "description": "Compare a lesson library in the portal with messages in Telegram."
+          },
+          {
+            "slug": "collect-contacts",
+            "title": "How to collect customer contacts",
+            "description": "Send a PDF after signup and stop the sequence for people who buy the course."
+          },
+          {
+            "slug": "move-to-zenedu",
+            "title": "How to move a project to Zenedu",
+            "description": "Plan content, audience, access, and payments separately, then test with a small group."
+          }
+        ]
+      },
+      {
+        "id": "pay",
+        "title": "Payments and access",
+        "slugs": [
+          "paid-community",
+          "monthly-club-prelaunch",
+          "club-access-periods",
+          "paid-course-extension",
+          "zoom-invitations-after-renewal"
+        ],
+        "items": [
+          {
+            "slug": "paid-community",
+            "title": "How to launch a paid club",
+            "description": "Set up club payments and test how members join and when access ends."
+          },
+          {
+            "slug": "monthly-club-prelaunch",
+            "title": "How to open a club intake",
+            "description": "Give the bonus right after payment, and open the club for the right intake on the start date."
+          },
+          {
+            "slug": "club-access-periods",
+            "title": "How to sell access for different periods",
+            "description": "Show several offers for the same channel or group in one message."
+          },
+          {
+            "slug": "paid-course-extension",
+            "title": "How to extend course access",
+            "description": "Remind people before access ends, with a button to a separate extension offer."
+          },
+          {
+            "slug": "zoom-invitations-after-renewal",
+            "title": "How to send Zoom invitations",
+            "description": "Add a member to the invitation funnel after renewal and stop invitations when access closes."
+          }
+        ]
+      },
+      {
+        "id": "funnel",
+        "title": "Funnels and broadcasts",
+        "slugs": [
+          "new-cohort",
+          "offer-after-questionnaire",
+          "follow-up-funnel",
+          "survey-reminders"
+        ],
+        "items": [
+          {
+            "slug": "new-cohort",
+            "title": "How to start a new cohort",
+            "description": "Set the schedule for new students and check the previous group’s access and progress."
+          },
+          {
+            "slug": "offer-after-questionnaire",
+            "title": "How to send an offer after a questionnaire",
+            "description": "Start a separate funnel after the last answer and send the payment button a day later."
+          },
+          {
+            "slug": "follow-up-funnel",
+            "title": "How to follow up with people who didn't buy",
+            "description": "Choose when the next message series starts and connect it to the main funnel."
+          },
+          {
+            "slug": "survey-reminders",
+            "title": "How to remind people about a survey",
+            "description": "Resend the invitation after a live session, or remind people who have not answered a question."
+          }
+        ]
+      },
+      {
+        "id": "integ",
+        "title": "Integrations and analytics",
+        "slugs": [
+          "connect-ai",
+          "track-consultation-requests"
+        ],
+        "items": [
+          {
+            "slug": "connect-ai",
+            "title": "How to connect AI",
+            "description": "Connect Claude (claude.ai), ChatGPT, Cursor, VS Code, or Windsurf through MCP to create courses and manage your project from a chat."
+          },
+          {
+            "slug": "track-consultation-requests",
+            "title": "How to track consultation requests",
+            "description": "Add one shared request tag and a separate tag for each button."
+          }
+        ]
+      }
+    ]
+  }
+};
+</script><script>/* Loads the new home page layout (home-ui.css + home-ui.js). It only acts on the /ru/, /uk/ and /en/ home pages. */
+(function () {
+  if (document.getElementById("kb-home-ui-css")) return;
+  var v = "3";
+  var css = document.createElement("link");
+  css.id = "kb-home-ui-css";
+  css.rel = "stylesheet";
+  css.href = "/help-center-preview/assets/home-ui.css?v=" + v;
+  document.head.appendChild(css);
+  var js = document.createElement("script");
+  js.src = "/help-center-preview/assets/home-ui.js?v=" + v;
+  js.async = true;
+  document.head.appendChild(js);
+})();
+(function () {
+  var SUPPORT_URL = "https://t.me/zenedusupportbot";
+  function lang() {
+    var m = location.pathname.match(/\/(ru|uk|en)(\/|$)/);
+    return m ? m[1] : "ru";
+  }
+  function labels() {
+    return (window.KB_GUIDE_LABELS || {})[lang()];
+  }
+  function setText(el, value) {
+    if (!el || el.textContent.trim() === value) return;
+    var done = false;
+    for (var i = 0; i < el.childNodes.length; i++) {
+      var n = el.childNodes[i];
+      if (n.nodeType === 3 && n.nodeValue.trim()) {
+        var lead = (n.nodeValue.match(/^\s*/) || [""])[0];
+        n.nodeValue = lead + value;
+        done = true;
+      }
+    }
+    if (!done) el.textContent = value;
+  }
+  function apply() {
+    var L = labels();
+    if (!L) return;
+    document.querySelectorAll("#home-guides").forEach(function (el) { setText(el, L.section); });
+    if (/\/guides\/?$/.test(location.pathname)) {
+      document.querySelectorAll("h1").forEach(function (el) { setText(el, L.section); });
+      document.querySelectorAll(".kb-path-current").forEach(function (el) { setText(el, L.section); });
+    }
+    document.querySelectorAll('a[href$="/guides/"]').forEach(function (a) {
+      if (a.closest(".kb-all-guides")) return;
+      setText(a, L.section);
+    });
+    document.querySelectorAll("[data-kb-group]").forEach(function (el) {
+      L.groups.forEach(function (g) {
+        if (el.getAttribute("data-kb-group") === g.id) setText(el, g.title);
+      });
+    });
+    groupCollection(L);
+    placeCatalog(L);
+    placeSupport(L);
+    placeFeatures(L);
+    orderSidebar(L);
+  }
+  function groupCollection(L) {
+    if (!/\/guides\/?$/.test(location.pathname)) return;
+    var box = document.querySelector(".kb-collection");
+    if (!box) return;
+    var links = Array.prototype.slice.call(box.querySelectorAll("a"));
+    if (!links.length) return;
+    var sig = L.groups.map(function (g) { return g.id + ":" + g.title; }).join("|");
+    if (box.getAttribute("data-kb-grouped") === sig) return;
+    var frag = document.createDocumentFragment();
+    L.groups.forEach(function (g) {
+      var h = document.createElement("h2");
+      h.className = "kb-guide-group";
+      h.setAttribute("data-kb-group", g.id);
+      h.textContent = g.title;
+      frag.appendChild(h);
+      g.slugs.forEach(function (slug) {
+        var end = "/" + lang() + "/guides/" + slug + "/";
+        var a = links.find(function (el) { return (el.getAttribute("href") || "").endsWith(end); });
+        if (a) frag.appendChild(a);
+      });
+    });
+    box.textContent = "";
+    box.appendChild(frag);
+    box.setAttribute("data-kb-grouped", sig);
+  }
+  function placeCatalog(L) {
+    var search = document.querySelector('[data-kb-search="hero"]');
+    if (!search) return;
+    var parent = search.parentElement;
+    if (parent && parent.querySelector(".kb-catalog-link")) {
+      parent.classList.add("kb-home-find");
+      return;
+    }
+    var row = document.createElement("div");
+    row.className = "kb-home-find";
+    search.parentElement.insertBefore(row, search);
+    row.appendChild(search);
+    var a = document.createElement("a");
+    a.className = "kb-catalog-link";
+    a.href = "/help-center-preview/" + lang() + "/functions/";
+    a.textContent = L.catalog;
+    row.appendChild(a);
+  }
+  function placeSupport(L) {
+    document.querySelectorAll('.kb-shortcuts a[href*="/help/"]').forEach(function (card) {
+      card.classList.add("kb-task-card-help");
+      if (card.parentElement.querySelector(".kb-support-btn")) return;
+      var b = document.createElement("a");
+      b.className = "kb-support-btn";
+      b.href = SUPPORT_URL;
+      b.target = "_blank";
+      b.rel = "noreferrer noopener";
+      b.textContent = L.support;
+      card.insertAdjacentElement("afterend", b);
+    });
+  }
+  function placeFeatures(L) {
+    document.querySelectorAll('#nd-sidebar a[href*="/zenedu-overview/"]').forEach(function (a) {
+      var block = a.closest("[data-closed],[data-open]") || a;
+      var prev = block.previousElementSibling;
+      if (prev && prev.textContent.trim() === L.features) return;
+      var p = document.createElement("p");
+      p.className = "kb-nav-features";
+      p.textContent = L.features;
+      block.parentElement.insertBefore(p, block);
+    });
+  }
+  function orderSidebar(L) {
+    var sample = document.querySelector('#nd-sidebar a[href*="/guides/"][href*="-"]');
+    // pick a known article link
+    var known = document.querySelector('#nd-sidebar a[href$="/guides/first-course/"]');
+    if (!known) return;
+    var box = known.parentElement;
+    var anchors = Array.prototype.filter.call(box.children, function (el) { return el.tagName === "A"; });
+    if (anchors.length < 2) return;
+    var slugs = [];
+    L.groups.forEach(function (g) { slugs = slugs.concat(g.slugs); });
+    var sig = slugs.join(",");
+    if (box.getAttribute("data-kb-order") === sig) return;
+    slugs.forEach(function (slug) {
+      var end = "/" + lang() + "/guides/" + slug + "/";
+      var a = Array.prototype.find.call(anchors, function (el) {
+        return (el.getAttribute("href") || "").endsWith(end);
+      });
+      if (a) box.appendChild(a);
+    });
+    box.setAttribute("data-kb-order", sig);
+  }
+  var queued = false;
+  var applying = false;
+  function schedule() {
+    if (queued || applying) return;
+    queued = true;
+    requestAnimationFrame(function () {
+      queued = false;
+      applying = true;
+      try { apply(); } catch (e) {}
+      applying = false;
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", schedule);
+  else schedule();
+  new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true });
+})();
+</script><script>/* New home page layout for /ru/, /uk/ and /en/.
+   Loaded by guides-ui.js on every page; acts only on the home pages.
+   It does not remove anything React renders: it hides old blocks with CSS (home-ui.css)
+   and adds its own blocks next to them, so client-side navigation keeps working. */
+(function () {
+  if (window.__kbHomeV2) return;
+  window.__kbHomeV2 = true;
+
+  var SUPPORT_URL = "https://t.me/zenedusupportbot";
+  var COMMUNITY_URL = "https://t.me/zeneducommunity";
+
+  // popular: [label shown on the chip, article it opens]
+  var T = {
+    ru: {
+      popularLabel: "Часто ищут:",
+      popular: [
+        ["Выдать доступ ученику", "sales/offers/access-links/"],
+        ["Подключить оплату", "sales/payment-method/article-16800448/"],
+        ["Создать бота", "bots/how-to-create-and-add-a-bot-in-zenedu/"],
+        ["Создать рассылку", "broadcasts/how-to-create-a-broadcast/"]
+      ],
+      allGuides: "Все инструкции",
+      help: "Нужна помощь?",
+      student: "Я ученик",
+      studentText: "Вход, первый урок, доступ после оплаты и управление подпиской.",
+      studentLinks: [
+        ["Нет доступа после оплаты", "students/paid-but-no-access/"],
+        ["Отменить подписку", "students/how-to-cancel-subscription/"]
+      ],
+      problem: "Решить проблему",
+      problemText: "Проверьте доступ, оплату и доставку сообщений по шагам. Не помогло — напишите нам.",
+      support: "Написать в поддержку",
+      community: "Хотите спросить других авторов?",
+      communityLink: "Сообщество Zenedu в Telegram",
+      title: "Чем можем помочь?",
+      sections: "Разделы"
+    },
+    uk: {
+      popularLabel: "Часто шукають:",
+      popular: [
+        ["Надати доступ учню", "sales/offers/access-links/"],
+        ["Підключити оплату", "sales/payment-method/article-16800448/"],
+        ["Створити бота", "bots/how-to-create-and-add-a-bot-in-zenedu/"],
+        ["Створити розсилку", "broadcasts/how-to-create-a-broadcast/"]
+      ],
+      allGuides: "Усі інструкції",
+      help: "Потрібна допомога?",
+      student: "Я учень",
+      studentText: "Вхід, перший урок, доступ після оплати й керування підпискою.",
+      studentLinks: [
+        ["Немає доступу після оплати", "students/paid-but-no-access/"],
+        ["Скасувати підписку", "students/how-to-cancel-subscription/"]
+      ],
+      problem: "Розв’язати проблему",
+      problemText: "Перевірте доступ, оплату й доставку повідомлень покроково. Не допомогло — напишіть нам.",
+      support: "Написати в підтримку",
+      community: "Хочете запитати інших авторів?",
+      communityLink: "Спільнота Zenedu в Telegram",
+      title: "Чим можемо допомогти?",
+      sections: "Розділи"
+    },
+    en: {
+      popularLabel: "Popular:",
+      popular: [
+        ["Grant student access", "sales/offers/access-links/"],
+        ["Accept payments", "sales/payment-method/article-16800448/"],
+        ["Create a bot", "bots/how-to-create-and-add-a-bot-in-zenedu/"],
+        ["Send a broadcast", "broadcasts/how-to-create-a-broadcast/"]
+      ],
+      allGuides: "All guides",
+      help: "Need help?",
+      student: "I'm a student",
+      studentText: "Sign in, open a lesson, get access after payment, or manage a subscription.",
+      studentLinks: [
+        ["No access after payment", "students/paid-but-no-access/"],
+        ["Cancel a subscription", "students/how-to-cancel-subscription/"]
+      ],
+      problem: "Troubleshooting",
+      problemText: "Check access, payments, and message delivery step by step. Still stuck? Write to us.",
+      support: "Contact support",
+      community: "Want to ask other creators?",
+      communityLink: "Zenedu community in Telegram",
+      title: "How can we help?",
+      sections: "Sections"
+    }
+  };
+
+  // Sections for the phone grid: [folder, name, description]. Icons are the sidebar icons (Lucide, ISC).
+  var SECTIONS = {
+    ru: [
+      ["zenedu-overview", "О Zenedu", "Как устроена база и чем Zenedu отличается от других платформ."],
+      ["get-started", "Начало работы", "Запустите курс или платный канал и доведите ученика до первого урока."],
+      ["bots", "Боты", "Подключите Telegram-бота и выдайте его студенту как личный кабинет."],
+      ["mini-app", "Приложение", "Приложение внутри Telegram, где ученик открывает уроки и продукты."],
+      ["digital-products", "Цифровые продукты", "Уроки, шаги, задания и настройки продукта в кабинете или в боте."],
+      ["chanels-groups", "Каналы и группы", "Закрытые каналы и группы Telegram: подключение, приглашения и срок доступа."],
+      ["funnels", "Воронки", "Путь от первого касания до покупки: лендинги, шаги и контакты."],
+      ["broadcasts", "Рассылки", "Сообщения выбранной аудитории: анонсы, допродажи и напоминания."],
+      ["affiliates", "Партнёрка", "Партнёрская программа: запуск, ссылки и начисления."],
+      ["automations", "Автоматизации", "Сценарии, которые сами отправляют сообщения и открывают доступ."],
+      ["sales", "Продажи", "Оплата, заказы, офферы и доступ, который открывается после покупки."],
+      ["zenedu-web", "Zenedu Web", "Веб-платформа для учеников, которые заходят не из Telegram."],
+      ["audience", "Аудитория", "Профили подписчиков, сегменты и данные вашей аудитории."],
+      ["chats", "Чаты", "Переписка с подписчиками прямо из кабинета Zenedu."],
+      ["integrations", "Интеграции", "Аналитика, таблицы, вебхуки и другие внешние сервисы."],
+      ["settings", "Настройки", "Команда, уведомления и параметры аккаунта."]
+    ],
+    uk: [
+      ["zenedu-overview", "Про Zenedu", "Як влаштована база і чим Zenedu відрізняється від інших платформ."],
+      ["get-started", "Початок роботи", "Запустіть курс або платний канал і доведіть учня до першого уроку."],
+      ["bots", "Боти", "Підключіть Telegram-бота і видайте його студенту як особистий кабінет."],
+      ["mini-app", "Додаток", "Застосунок у Telegram, де учень відкриває уроки та продукти."],
+      ["digital-products", "Цифрові продукти", "Уроки, кроки, завдання й налаштування продукту в кабінеті або в боті."],
+      ["chanels-groups", "Канали і групи", "Закриті канали й групи Telegram: підключення, запрошення і строк доступу."],
+      ["funnels", "Воронки", "Шлях від першого дотику до покупки: лендінги, кроки й контакти."],
+      ["broadcasts", "Розсилки", "Повідомлення обраній аудиторії: анонси, допродажі й нагадування."],
+      ["affiliates", "Партнерка", "Партнерська програма: запуск, посилання й нарахування."],
+      ["automations", "Автоматизації", "Сценарії, які самі надсилають повідомлення й відкривають доступ."],
+      ["sales", "Продажі", "Оплата, замовлення, офери й доступ, що відкривається після покупки."],
+      ["zenedu-web", "Zenedu Web", "Вебплатформа для учнів, які заходять не з Telegram."],
+      ["audience", "Аудиторія", "Профілі підписників, сегменти й дані вашої аудиторії."],
+      ["chats", "Чати", "Листування з підписниками просто з кабінету Zenedu."],
+      ["integrations", "Інтеграції", "Аналітика, таблиці, вебхуки та інші зовнішні сервіси."],
+      ["settings", "Налаштування", "Команда, сповіщення й параметри акаунта."]
+    ],
+    en: [
+      ["zenedu-overview", "Zenedu overview", "How the help center is organized and what Zenedu is for."],
+      ["get-started", "Get started", "Launch a course or paid channel and get a student to the first lesson."],
+      ["bots", "Bots", "Connect a Telegram bot and give each student a personal cabinet."],
+      ["mini-app", "Mini App", "The Telegram app where a student opens lessons and products."],
+      ["digital-products", "Digital products", "Lessons, steps, assignments, and product settings in the cabinet or bot."],
+      ["chanels-groups", "Channels & groups", "Private Telegram channels and groups: connecting, invites, and access time."],
+      ["funnels", "Funnels", "The path from the first visit to a purchase: landings, steps, and contacts."],
+      ["broadcasts", "Broadcasts", "Messages to a chosen audience: announcements, offers, and reminders."],
+      ["affiliates", "Affiliates", "The partner program: launch, links, and payouts."],
+      ["automations", "Automations", "Scenarios that send messages and open access on their own."],
+      ["sales", "Sales", "Payments, orders, offers, and the access that opens after a purchase."],
+      ["zenedu-web", "Zenedu Web", "The web platform for students who are not coming from Telegram."],
+      ["audience", "Audience", "Subscriber profiles, segments, and the data you have on your audience."],
+      ["chats", "Chats", "Conversations with subscribers from the Zenedu cabinet."],
+      ["integrations", "Integrations", "Analytics, spreadsheets, webhooks, and other outside services."],
+      ["settings", "Settings", "Team, notifications, and account settings."]
+    ]
+  };
+  var SECTION_ICONS = {
+    "zenedu-overview": "<path d=\"M12 5v16\"></path><path d=\"M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z\"></path>",
+    "get-started": "<path d=\"M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5\"></path><path d=\"M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09\"></path><path d=\"M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z\"></path><path d=\"M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05\"></path>",
+    "bots": "<path d=\"M12 8V4H8\"></path><rect width=\"16\" height=\"12\" x=\"4\" y=\"8\" rx=\"2\"></rect><path d=\"M2 14h2\"></path><path d=\"M20 14h2\"></path><path d=\"M15 13v2\"></path><path d=\"M9 13v2\"></path>",
+    "mini-app": "<rect x=\"6\" y=\"2\" width=\"12\" height=\"20\" rx=\"2\" ry=\"2\"></rect><path d=\"M12 18h.01\"></path>",
+    "digital-products": "<path d=\"M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z\"></path><path d=\"M12 22V12\"></path><polyline points=\"3.29 7 12 12 20.71 7\"></polyline><path d=\"m7.5 4.27 9 5.15\"></path>",
+    "chanels-groups": "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"></path><path d=\"M16 3.128a4 4 0 0 1 0 7.744\"></path><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"></path><circle cx=\"9\" cy=\"7\" r=\"4\"></circle>",
+    "funnels": "<path d=\"M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z\"></path>",
+    "broadcasts": "<path d=\"M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z\"></path><path d=\"M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14\"></path><path d=\"M8 6v8\"></path>",
+    "affiliates": "<path d=\"m11 17 2 2a1 1 0 1 0 3-3\"></path><path d=\"m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4\"></path><path d=\"m21 3 1 11h-2\"></path><path d=\"M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3\"></path><path d=\"M3 4h8\"></path>",
+    "automations": "<rect width=\"8\" height=\"8\" x=\"3\" y=\"3\" rx=\"2\"></rect><path d=\"M7 11v4a2 2 0 0 0 2 2h4\"></path><rect width=\"8\" height=\"8\" x=\"13\" y=\"13\" rx=\"2\"></rect>",
+    "sales": "<path d=\"M12 3v18\"></path><path d=\"M17 5H9.5a1 1 0 0 0 0 7h5a1 1 0 0 1 0 7H6\"></path>",
+    "zenedu-web": "<circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"></path><path d=\"M2 12h20\"></path>",
+    "audience": "<path d=\"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2\"></path><circle cx=\"12\" cy=\"7\" r=\"4\"></circle>",
+    "chats": "<path d=\"M7.9 20A9 9 0 1 0 4 16.1L2 22Z\"></path>",
+    "integrations": "<path d=\"M18 16.98h-5.99c-1.1 0-1.95.94-2.48 1.9A4 4 0 0 1 2 17c.01-.7.2-1.4.57-2\"></path><path d=\"m6 17 3.13-5.78c.53-.97.1-2.18-.5-3.1a4 4 0 1 1 6.89-4.06\"></path><path d=\"m12 6 3.13 5.73C15.66 12.7 16.9 13 18 13a4 4 0 0 1 0 8\"></path>",
+    "settings": "<path d=\"M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z\"></path><circle cx=\"12\" cy=\"12\" r=\"3\"></circle>"
+  };
+
+  // Lucide icons (ISC)
+  function icon(body, size) {
+    var s = size || 18;
+    return '<svg xmlns="http://www.w3.org/2000/svg" width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + body + "</svg>";
+  }
+  var I = {
+    arrow: '<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>',
+    cap: '<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>',
+    buoy: '<circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 9.17 4.24-4.24"/><path d="m14.83 14.83 4.24 4.24"/><path d="m9.17 14.83-4.24 4.24"/><circle cx="12" cy="12" r="4"/>',
+    send: '<path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/>',
+  };
+
+  // Returns "ru" | "uk" | "en" on a home page, otherwise null.
+  function homeLang() {
+    var m = location.pathname.match(/\/help-center-preview\/(ru|uk|en)\/?$/);
+    return m ? m[1] : null;
+  }
+  function isMac() {
+    return /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
+  }
+  function el(html, lang) {
+    var t = document.createElement("template");
+    t.innerHTML = html.trim();
+    var node = t.content.firstChild;
+    node.setAttribute("data-kbv2", lang);
+    return node;
+  }
+
+  function popularHTML(L, base) {
+    var chips = L.popular.map(function (p) {
+      return '<a class="kbv2-chip" href="' + base + p[1] + '">' + p[0] + "</a>";
+    }).join("");
+    return '<div class="kbv2-popular"><span>' + L.popularLabel + "</span>" + chips + "</div>";
+  }
+
+  // Shown on phones only (home-ui.css): there the sidebar is hidden behind the menu button.
+  function sectionsHTML(L, lang, base) {
+    var cards = SECTIONS[lang].map(function (s) {
+      return (
+        '<a class="kbv2-section" href="' + base + s[0] + '/">' +
+          '<span class="kbv2-ic">' + icon(SECTION_ICONS[s[0]]) + "</span>" +
+          "<span><strong>" + s[1] + '</strong><span class="kbv2-desc">' + s[2] + "</span></span>" +
+        "</a>"
+      );
+    }).join("");
+    return '<section class="kbv2-sections" aria-labelledby="kbv2-sections-title"><h2 id="kbv2-sections-title">' + L.sections + "</h2>" +
+      '<div class="kbv2-section-grid">' + cards + "</div></section>";
+  }
+
+  function helpHTML(L, base) {
+    var a = icon(I.arrow, 16);
+    var quick = L.studentLinks.map(function (item) {
+      return '<a class="kbv2-chip" href="' + base + item[1] + '">' + item[0] + "</a>";
+    }).join("");
+    return (
+      '<section class="kbv2-help" aria-labelledby="kbv2-help-title">' +
+        '<h2 id="kbv2-help-title">' + L.help + "</h2>" +
+        '<div class="kbv2-help-grid">' +
+          '<div class="kbv2-card">' +
+            '<a class="kbv2-row" href="' + base + 'students/">' +
+              '<span class="kbv2-ic">' + icon(I.cap) + "</span>" +
+              "<span><strong>" + L.student + '</strong><span class="kbv2-desc">' + L.studentText + "</span></span>" +
+            "</a>" +
+            '<span class="kbv2-arrow">' + a + "</span>" +
+            '<div class="kbv2-actions">' + quick + "</div>" +
+          "</div>" +
+          '<div class="kbv2-card">' +
+            '<a class="kbv2-row" href="' + base + 'help/">' +
+              '<span class="kbv2-ic">' + icon(I.buoy) + "</span>" +
+              "<span><strong>" + L.problem + '</strong><span class="kbv2-desc">' + L.problemText + "</span></span>" +
+            "</a>" +
+            '<span class="kbv2-arrow">' + a + "</span>" +
+            '<div class="kbv2-actions">' +
+              '<a class="kbv2-btn" href="' + SUPPORT_URL + '" target="_blank" rel="noreferrer noopener">' + icon(I.send, 16) + L.support + "</a>" +
+            "</div>" +
+          "</div>" +
+        "</div>" +
+        '<p class="kbv2-community">' + L.community + ' <a href="' + COMMUNITY_URL + '" target="_blank" rel="noreferrer noopener">' + L.communityLink + "</a></p>" +
+      "</section>"
+    );
+  }
+
+  function apply() {
+    var lang = homeLang();
+    var home = document.querySelector(".kb-help-home");
+    if (!home || !lang) return;
+    var L = T[lang];
+    var base = "/help-center-preview/" + lang + "/";
+    home.classList.add("kb-home-v2");
+
+    // After a language switch React may keep the same page: drop blocks added for another language.
+    home.querySelectorAll("[data-kbv2]").forEach(function (n) {
+      if (n.getAttribute("data-kbv2") !== lang) n.remove();
+    });
+
+    // The old h1 repeats the site name from the header; home-ui.css hides it and this one takes its place.
+    var h1 = home.querySelector(".kb-home-intro h1");
+    if (h1 && !home.querySelector(".kbv2-title")) {
+      h1.insertAdjacentElement("afterend", el('<h1 class="kbv2-title">' + L.title + "</h1>", lang));
+    }
+
+    var search = home.querySelector('[data-kb-search="hero"]');
+    if (search && !search.querySelector(".kbv2-kbd")) {
+      search.appendChild(el('<kbd class="kbv2-kbd">' + (isMac() ? "⌘K" : "Ctrl K") + "</kbd>", lang));
+    }
+
+    var find = home.querySelector(".kb-home-find");
+    if (find && !home.querySelector(".kbv2-popular")) {
+      find.insertAdjacentElement("afterend", el(popularHTML(L, base), lang));
+    }
+
+    var section = home.querySelector('section[aria-labelledby="home-guides"]');
+    var heading = section && section.querySelector("#home-guides");
+    if (heading && !section.querySelector(".kbv2-all")) {
+      // .kb-all-guides keeps guides-ui.js from renaming this link
+      heading.insertAdjacentElement(
+        "afterend",
+        el('<span class="kb-all-guides kbv2-all"><a href="' + base + 'guides/">' + L.allGuides + " " + icon(I.arrow, 14) + "</a></span>", lang)
+      );
+    }
+    if (section && !home.querySelector(".kbv2-sections")) {
+      section.insertAdjacentElement("afterend", el(sectionsHTML(L, lang, base), lang));
+    }
+
+    var shortcuts = home.querySelector(".kb-shortcuts");
+    if (shortcuts && !home.querySelector(".kbv2-help")) {
+      shortcuts.insertAdjacentElement("afterend", el(helpHTML(L, base), lang));
+    }
+  }
+
+  var queued = false;
+  function schedule() {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(function () {
+      queued = false;
+      try { apply(); } catch (e) {}
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", schedule);
+  else schedule();
+  new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true });
+})();
+</script></body></html>
