@@ -1,7 +1,7 @@
 /* Loads the new home page layout (home-ui.css + home-ui.js). It only acts on the /ru/, /uk/ and /en/ home pages. */
 (function () {
   if (document.getElementById("kb-home-ui-css")) return;
-  var v = "2";
+  var v = "3";
   var css = document.createElement("link");
   css.id = "kb-home-ui-css";
   css.rel = "stylesheet";
