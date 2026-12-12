@@ -22,4 +22,4 @@ Choose a small group with different arrangements, such as a one-time purchase an
 
 ## Notify the rest of the students [#notify-the-rest-of-the-students]
 
-After the pilot checks pass, send the new link, the changeover date, and [sign-in instructions](/en/students/sign-in/). Tell subscribers where to manage their renewals. Keep your record of verified materials, access, and payment statuses for questions after the move.
+After the pilot checks pass, send the new link, the changeover date, and [sign-in instructions](/en/students/how-to-open-the-course-app/). Tell subscribers where to manage their renewals. Keep your record of verified materials, access, and payment statuses for questions after the move.
